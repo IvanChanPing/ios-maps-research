@@ -12,6 +12,7 @@ SHA-256 values, plus explicit exclusions. Fetch with
 | claude-scratch | `.research/scratch/claude/`: experiments, oracle results, decompiles, render/debug scripts and intermediate findings that had lived outside the main project |
 | tools-linux-x64 | `.research/toolchain/`: versioned native tools and portable launch instructions |
 | supplement | `.research/supplement/lane-resources/`: later extracted lane resources; also restores the source Cargo.lock under the original project path |
+| comparisons | `.research/comparisons/`: previously evaluated external VMP4 decoder, older macOS decompiles, current-tile outputs, function comparison and additional project notes |
 
 ## Historical notes
 
@@ -46,6 +47,9 @@ contributor's unrelated home memory to compensate for an incomplete handoff.
 Search these indexes and prior PRs by image, symbol, address and format name before
 opening a new analysis. A missing name in one search is not proof no work exists.
 The full member inventories make every archived file discoverable.
+
+Also read [saved external comparisons](COMPARISONS.md) before repeating a decoder
+search or treating an older-build decompile as current iOS authority.
 
 Exclusions are recorded rather than hidden: reinstallable dependency caches,
 live IPC/process state, local credentials, generated Android outputs and the

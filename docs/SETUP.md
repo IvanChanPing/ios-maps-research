@@ -10,6 +10,8 @@ do not pretend a Linux executable works there. See [TOOLCHAIN.md](TOOLCHAIN.md).
    `python3 scripts/research.py fetch claude-scratch`.
    Also run `python3 scripts/research.py fetch supplement` for the additional
    lane resources and preserved source dependency lockfile.
+   Run `python3 scripts/research.py fetch comparisons` to restore the previously
+   evaluated external decoder, older decompiles, comparison outputs and notes.
 3. Run `python3 scripts/research.py fetch tools-linux-x64` for the supplied native
    tool profile. Run `python3 scripts/research.py doctor` again.
 4. Run `python3 scripts/research.py smoke`. This performs a host C++ check, never

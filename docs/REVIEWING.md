@@ -35,3 +35,7 @@ delta matches accepted findings. If any changed, re-review affected scope.
 Merge evidence and state/task/README updates together. Preserve failed and
 superseded approaches with links. Do not equate a research merge with complete
 runtime parity. Return to [TASKS](TASKS.md).
+
+Before integration, check that the next ready task has an actual linked task file,
+source inputs, acceptance criteria, and a matching `artifacts/tasks.json` entry.
+A title without execution instructions is not a sufficient continuation handoff.

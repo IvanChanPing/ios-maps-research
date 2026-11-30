@@ -10,6 +10,7 @@ links into the full preserved research. No chat history is required.
 | [State](STATE.md) | Every start/resume | Setup or current task |
 | [Setup](SETUP.md) | Every environment start | Prior work |
 | [Prior work](PRIOR_WORK.md) | Before choosing work or re-exporting | Tasks |
+| [External comparisons](COMPARISONS.md) | Reusing older decompiles or decoder evaluations | Prior work/task |
 | [Tasks](TASKS.md) | Choosing work | Selected task |
 | [Workflow](WORKFLOW.md) | Before claiming or handing over | Decompilation |
 | [Decompilation](DECOMPILATION.md) | Any original-code investigation | Evidence |

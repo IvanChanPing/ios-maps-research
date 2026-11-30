@@ -7,6 +7,18 @@ If the returned list hits the limit, retrieve subsequent pages with the GitHub
 API; do not treat a limit as exhaustive coverage. Read the matching PR bodies,
 diffs and reviews. Record the date, query and relevant results in your task file.
 
+Use the CLI's repository flag for searches, keeping the search term separate:
+
+```sh
+gh search issues RE-001 --repo IvanChanPing/ios-maps-research --include-prs --limit 1000 --json number,title,state,url
+gh search prs hp_readLabel --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url
+```
+
+Repeat with the selected task's image, names and addresses. Do not place a whole
+`repo:owner/name search-term` expression inside one quoted positional argument:
+the CLI can quote the entire value as a repository name. Inspect the emitted
+request/error before treating a malformed query as missing repository access.
+
 Create or reuse the task's issue, state your bounded scope, and create a draft PR
 early. Check the issue's current owner and related drafts before beginning. If
 someone else owns overlapping work, choose another task or arrange an explicit

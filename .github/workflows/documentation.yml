@@ -1,0 +1,22 @@
+name: Documentation and contribution format
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Check README routes and syntax
+        run: |
+          python3 scripts/research.py docs
+          python3 -m py_compile scripts/research.py scripts/smoke_xy.py
+      - name: Check contribution records
+        run: |
+          for record in research/*/verification.json; do
+            [ -f "$record" ] || continue
+            python3 scripts/research.py validate "${record%/verification.json}"
+          done

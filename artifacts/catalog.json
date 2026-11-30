@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "repository": "IvanChanPing/ios-maps-research",
+  "release": "research-snapshot-2026-11-30",
+  "packs": {
+    "research": {
+      "name": "research",
+      "file": "research.tar.zst",
+      "bytes": 996648470,
+      "sha256": "d6abb96fec6dd7cc6b290d4fd648a49ab0662cca0a28e602b2e4a860f353331c",
+      "members": 134812,
+      "source_bytes": 2127839747,
+      "inventory": "research.inventory.json",
+      "inventory_sha256": "6f16705e3fcd28859041a269ccade97fd6a5638a3451fec19f648390dd70c44c",
+      "exclusions": 1279,
+      "parts": [
+        {
+          "file": "research.tar.zst",
+          "bytes": 996648470,
+          "sha256": "d6abb96fec6dd7cc6b290d4fd648a49ab0662cca0a28e602b2e4a860f353331c"
+        }
+      ]
+    },
+    "original-inputs": {
+      "name": "original-inputs",
+      "file": "original-inputs.tar.zst",
+      "bytes": 2604835835,
+      "sha256": "d58d96fd11783af050ddd1e4e48955182c949e687fa212ef48c3fcc0440ebf49",
+      "members": 638,
+      "source_bytes": 8219739262,
+      "inventory": "original-inputs.inventory.json",
+      "inventory_sha256": "f33e9474aed8661c586dba7e14cd5d7c9131ffb4df931ed825fa4f0fa8c52f52",
+      "exclusions": 1,
+      "parts": [
+        {
+          "file": "original-inputs.tar.zst.part-01",
+          "bytes": 2147483647,
+          "sha256": "c5d1a863b51289b1339fa92cb71cdd0f12c5d76fa2c4e06321f907adf9d75bc6"
+        },
+        {
+          "file": "original-inputs.tar.zst.part-02",
+          "bytes": 457352188,
+          "sha256": "f9814f855d68dfb6d83593fbe14648ceb5f6804ae8593ce59217cd3923dd36b1"
+        }
+      ]
+    },
+    "claude-scratch": {
+      "name": "claude-scratch",
+      "file": "claude-scratch.tar.zst",
+      "bytes": 7701796,
+      "sha256": "dda1219bb053d95de3332b33626f2f839d7f89949a65c60549e2ac099bcb79d0",
+      "members": 313,
+      "source_bytes": 59993982,
+      "inventory": "claude-scratch.inventory.json",
+      "inventory_sha256": "f4d3dd25891fec8576260546f9cad3ef05971b936223a73927fb59883d5759f0",
+      "exclusions": 3,
+      "parts": [
+        {
+          "file": "claude-scratch.tar.zst",
+          "bytes": 7701796,
+          "sha256": "dda1219bb053d95de3332b33626f2f839d7f89949a65c60549e2ac099bcb79d0"
+        }
+      ]
+    },
+    "supplement": {
+      "name": "supplement",
+      "file": "supplement.tar.zst",
+      "bytes": 2079661,
+      "sha256": "961ae4ce00b595c2088cc438865c3706f660c73ef3d62e0e48ceadd945540fb8",
+      "members": 48,
+      "source_bytes": 4606552,
+      "inventory": "supplement.inventory.json",
+      "inventory_sha256": "fe91fbc236a591e565114c2f8c865eaeed3b2faf3de7a7452048b5e85ae48e3d",
+      "exclusions": 0,
+      "parts": [
+        {
+          "file": "supplement.tar.zst",
+          "bytes": 2079661,
+          "sha256": "961ae4ce00b595c2088cc438865c3706f660c73ef3d62e0e48ceadd945540fb8"
+        }
+      ]
+    },
+    "tools-linux-x64": {
+      "name": "tools-linux-x64",
+      "file": "tools-linux-x64.tar.zst",
+      "bytes": 887477586,
+      "sha256": "91cf994a98fb7c837a39bc429f38eca8a6348436a25351cd7b332eac4704bf6a",
+      "members": 18207,
+      "source_bytes": 1698957033,
+      "inventory": "tools-linux-x64.inventory.json",
+      "inventory_sha256": "fb2f95f720c941a7970a62c38e7e341ec8057f7d78ce849ee17cac15366caacc",
+      "exclusions": 1,
+      "parts": [
+        {
+          "file": "tools-linux-x64.tar.zst",
+          "bytes": 887477586,
+          "sha256": "91cf994a98fb7c837a39bc429f38eca8a6348436a25351cd7b332eac4704bf6a"
+        }
+      ]
+    }
+  }
+}

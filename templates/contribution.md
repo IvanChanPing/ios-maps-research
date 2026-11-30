@@ -1,0 +1,17 @@
+# TASK-ID — research question
+
+Updated: YYYY-MM-DD HH:MM UTC
+Base commit:
+Current branch/commit:
+Target build/image/UUID/SHA-256:
+Tools and versions:
+Issue / PR:
+
+## Objective and acceptance criteria
+## Prior work searched and reused
+## Original evidence and new findings
+## Verification: commands, inputs, expected and actual results
+## Failed approaches, contradictions and limitations
+## Current stopping point
+## Exact next action and its expected result
+## Proposed state/documentation update

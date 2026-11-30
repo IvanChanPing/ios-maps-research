@@ -1,0 +1,14 @@
+{
+  "task_id": "RE-001",
+  "target_sha256": "REPLACE_WITH_FULL_INPUT_SHA256",
+  "base_commit": "REPLACE_WITH_FULL_BASE_COMMIT",
+  "criteria": {
+    "C1": {"status": "not_run", "evidence": []},
+    "C2": {"status": "not_run", "evidence": []},
+    "C3": {"status": "not_run", "evidence": []},
+    "C4": {"status": "not_run", "evidence": []},
+    "C5": {"status": "not_run", "evidence": []}
+  },
+  "commands": [],
+  "remaining": ["Replace this template with actual results; it intentionally does not pass validation."]
+}

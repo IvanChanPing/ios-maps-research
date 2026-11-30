@@ -1,0 +1,5 @@
+.research/
+.work/
+.tools/
+*.partial
+__pycache__/

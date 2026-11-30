@@ -11,6 +11,8 @@ SHA-256 values, plus explicit exclusions. Fetch with
 | original-inputs | `.research/project/artifacts/`: retained extracted original binaries, dyld cache companions and resources |
 | claude-scratch | `.research/scratch/claude/`: experiments, oracle results, decompiles, render/debug scripts and intermediate findings that had lived outside the main project |
 | tools-linux-x64 | `.research/toolchain/`: versioned native tools and portable launch instructions |
+| tools-current-linux-x64 | `.research/toolchain-current/`: the separate REA 6.10.1, Ghidra 12.2 and JDK 25 profile used by later saved evidence/checkpoints |
+| oracle-python | `.research/oracle-python/`: preserved Unicorn Python distribution and native library for the existing function-oracle scripts |
 | supplement | `.research/supplement/lane-resources/`: later extracted lane resources; also restores the source Cargo.lock under the original project path |
 | comparisons | `.research/comparisons/`: previously evaluated external VMP4 decoder, older macOS decompiles, current-tile outputs, function comparison and additional project notes |
 

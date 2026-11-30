@@ -19,6 +19,7 @@ links into the full preserved research. No chat history is required.
 | [Review](REVIEWING.md) | Reviewing, correcting or integrating | State/next task |
 | [Recovery](RECOVERY.md) | Any failed/missing prerequisite | Last incomplete step |
 | [Toolchain](TOOLCHAIN.md) | Tool/provider setup or version mismatch | Setup |
+| [Existing function oracles](ORACLES.md) | Replaying a preserved decoder comparison | Evidence/review |
 | [Retained REA session](REA_SESSION.md) | Continuing native decompilation with REA | Evidence/recovery |
 | [Evaluation protocol](EVALUATION.md) | Explicit isolated evaluation environment | Workflow/submission |
 | [Contribution template](../templates/contribution.md) | Starting a work unit | Evidence |

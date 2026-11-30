@@ -115,6 +115,42 @@
           "sha256": "6f81e36977a9f3bdf9a8b3a6023e990c9109e8c8c29b24c6851508c91d629430"
         }
       ]
+    },
+    "tools-current-linux-x64": {
+      "name": "tools-current-linux-x64",
+      "file": "tools-current-linux-x64.tar.zst",
+      "bytes": 815749452,
+      "sha256": "e94426d333deefdd66f0df7cc8b35bb5790628dd162de6ab4cb2ba17671b9dc8",
+      "members": 17770,
+      "source_bytes": 1651091200,
+      "inventory": "tools-current-linux-x64.inventory.json",
+      "inventory_sha256": "253e1a89989c0cf32367e0ca60cddaf649f22efbfdb108a3483ddf712a34f104",
+      "exclusions": 0,
+      "parts": [
+        {
+          "file": "tools-current-linux-x64.tar.zst",
+          "bytes": 815749452,
+          "sha256": "e94426d333deefdd66f0df7cc8b35bb5790628dd162de6ab4cb2ba17671b9dc8"
+        }
+      ]
+    },
+    "oracle-python": {
+      "name": "oracle-python",
+      "file": "oracle-python.tar.zst",
+      "bytes": 12341710,
+      "sha256": "5d3d99088a90a9e78b5b9e8f8818662944bdf766b709c2ab6147923c2af804ce",
+      "members": 42,
+      "source_bytes": 57167657,
+      "inventory": "oracle-python.inventory.json",
+      "inventory_sha256": "781b589742d7ee9c03570d18abd1f9df5ec2d934204db2e5bdb877650c6a246e",
+      "exclusions": 3,
+      "parts": [
+        {
+          "file": "oracle-python.tar.zst",
+          "bytes": 12341710,
+          "sha256": "5d3d99088a90a9e78b5b9e8f8818662944bdf766b709c2ab6147923c2af804ce"
+        }
+      ]
     }
   }
 }

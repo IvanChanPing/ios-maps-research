@@ -18,8 +18,10 @@ instructions are reachable through [docs/INDEX.md](docs/INDEX.md).
 6. Retain one local analysis session per artifact/version. Check its ownership and
    status before reconnecting. A request timeout is not proof of a dead session.
    Never close/reset a retained session merely because a query or turn ended.
-7. Do not execute the original Apple binaries. Host-side analysis and decoder
-   comparisons are allowed. APK compilation and installation are separate work.
+7. Do not launch original Apple applications or contact their live services as
+   part of a static task. Host-side analysis and the preserved isolated function
+   oracles are research tools; follow [ORACLES](docs/ORACLES.md) for a declared
+   original-input comparison. APK compilation and installation are separate work.
 8. Report all expected/retrieved counts and missing coverage. Missing names do not
    mean missing functions. Symbol tables are not recovered implementations.
 9. Save work as you go using [EVIDENCE.md](docs/EVIDENCE.md). Before stopping,

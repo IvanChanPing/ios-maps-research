@@ -8,6 +8,10 @@ Tools and versions:
 Issue / PR:
 Status: in progress / ready for maintainer review / revisions requested
 Current owner / handover offered:
+Last published checkpoint: YYYY-MM-DD HH:MM UTC / remote commit SHA
+Remote readback result:
+Active operation/session and durable output location:
+Usage/context warning or visible quota (actual reading, or not exposed):
 
 ## Objective and acceptance criteria
 ## Prior work searched and reused

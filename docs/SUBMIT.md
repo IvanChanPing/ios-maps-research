@@ -3,6 +3,11 @@
 Read [EVIDENCE](EVIDENCE.md), [WORKFLOW](WORKFLOW.md) and
 [REVIEWING](REVIEWING.md). All review roles here are AI roles.
 
+Submission starts with an early draft, then repeats the
+[mandatory published checkpoints](WORKFLOW.md#mandatory-published-checkpoints).
+The steps below finalize a bounded contribution; they are not permission to
+withhold partial findings until the last available tokens or end of the session.
+
 1. Save your complete bounded result under `research/TASK-ID/`.
 2. Run `python3 scripts/research.py validate research/TASK-ID`.
 3. Fill every section of [the PR template](../.github/pull_request_template.md).

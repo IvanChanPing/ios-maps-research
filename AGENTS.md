@@ -28,6 +28,10 @@ instructions are reachable through [docs/INDEX.md](docs/INDEX.md).
    mean missing functions. Symbol tables are not recovered implementations.
 9. Save work as you go using [EVIDENCE.md](docs/EVIDENCE.md). Before stopping,
    update the task's current point, failed routes, dependencies and next action.
+   Follow [mandatory published checkpoints](docs/WORKFLOW.md#mandatory-published-checkpoints):
+   draft PR before analysis, remote updates after meaningful findings and every
+   10 minutes of active work, and immediate handoff on usage/context warnings.
+   Local files or chat messages alone do not satisfy the publication requirement.
 10. Submit using [SUBMIT.md](docs/SUBMIT.md). Review is performed by an independent
     AI under [REVIEWING.md](docs/REVIEWING.md), using rules from the base revision.
     Do not approve your own contribution or alter its effective review rules.

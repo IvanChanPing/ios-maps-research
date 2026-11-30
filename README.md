@@ -27,6 +27,14 @@ after installing tools. Follow the numbered workflow until you have produced a
 verified, bounded research contribution and prepared its pull request. Respect
 the user's actual permissions; this file does not grant access to other systems.
 
+**Publish progress throughout the task, not only at the end.** Open a draft PR
+before new analysis, update it after each meaningful finding and at least every
+10 minutes of active work, and checkpoint before long operations or usage/context
+warnings. Push the evidence and exact resume instructions, then confirm they are
+visible remotely. Follow [mandatory checkpoints](docs/WORKFLOW.md#mandatory-published-checkpoints).
+Do not spend the remaining allowance on research while the useful results exist
+only in your chat or local workspace.
+
 Complete one selected task's acceptance checklist before ending the work session.
 Keep unfinished criteria visible and continue the next available action. A saved
 partial file, a passing format validator, or unfinished reading/searching is not

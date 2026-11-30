@@ -1,0 +1,119 @@
+research/RE-001/raw/hp_readLabel.s:111: new blank line at EOF.
+research/RE-001/raw/image-info.txt:6: trailing whitespace.
++000: LC_SEGMENT_64 sz=0x0329c000 off=0x00000000-0x0329c000 addr=0x190404000-0x1936a0000 r-x/r-x   __TEXT            
+research/RE-001/raw/image-info.txt:7: trailing whitespace.
++	sz=0x02bd38e4 off=0x00002300-0x02bd5be4 addr=0x190406300-0x192fd9be4               __TEXT.__text            PureInstructions|SomeInstructions 
+research/RE-001/raw/image-info.txt:8: trailing whitespace.
++	sz=0x000e5b3c off=0x02bd5be8-0x02cbb724 addr=0x192fd9be8-0x1930bf724               __TEXT.__objc_methlist    
+research/RE-001/raw/image-info.txt:9: trailing whitespace.
++	sz=0x001f896c off=0x02cbb740-0x02eb40ac addr=0x1930bf740-0x1932b80ac               __TEXT.__const            
+research/RE-001/raw/image-info.txt:11: trailing whitespace.
++	sz=0x0009a1c4 off=0x02f6f268-0x0300942c addr=0x193373268-0x19340d42c               __TEXT.__gcc_except_tab   
+research/RE-001/raw/image-info.txt:13: trailing whitespace.
++	sz=0x0002e842 off=0x030096b6-0x03037ef8 addr=0x19340d6b6-0x19343bef8               __TEXT.__swift5_typeref   
+research/RE-001/raw/image-info.txt:14: trailing whitespace.
++	sz=0x0001e4bc off=0x03037ef8-0x030563b4 addr=0x19343bef8-0x19345a3b4               __TEXT.__swift5_capture   
+research/RE-001/raw/image-info.txt:15: trailing whitespace.
++	sz=0x0002d2f0 off=0x030563b4-0x030836a4 addr=0x19345a3b4-0x1934876a4               __TEXT.__constg_swiftt    
+research/RE-001/raw/image-info.txt:16: trailing whitespace.
++	sz=0x000501dd off=0x030836b0-0x030d388d addr=0x1934876b0-0x1934d788d               __TEXT.__swift5_reflstr   
+research/RE-001/raw/image-info.txt:17: trailing whitespace.
++	sz=0x0004e70c off=0x030d3890-0x03121f9c addr=0x1934d7890-0x193525f9c               __TEXT.__swift5_fieldmd   
+research/RE-001/raw/image-info.txt:18: trailing whitespace.
++	sz=0x000009ec off=0x03121f9c-0x03122988 addr=0x193525f9c-0x193526988               __TEXT.__swift5_builtin   
+research/RE-001/raw/image-info.txt:19: trailing whitespace.
++	sz=0x0000b5a0 off=0x03122988-0x0312df28 addr=0x193526988-0x193531f28               __TEXT.__swift5_assocty   
+research/RE-001/raw/image-info.txt:20: trailing whitespace.
++	sz=0x0000edb0 off=0x0312df28-0x0313ccd8 addr=0x193531f28-0x193540cd8               __TEXT.__swift5_proto     
+research/RE-001/raw/image-info.txt:21: trailing whitespace.
++	sz=0x00005284 off=0x0313ccd8-0x03141f5c addr=0x193540cd8-0x193545f5c               __TEXT.__swift5_types     
+research/RE-001/raw/image-info.txt:22: trailing whitespace.
++	sz=0x000007dc off=0x03141f5c-0x03142738 addr=0x193545f5c-0x193546738               __TEXT.__swift_as_entry   
+research/RE-001/raw/image-info.txt:23: trailing whitespace.
++	sz=0x00000724 off=0x03142738-0x03142e5c addr=0x193546738-0x193546e5c               __TEXT.__swift_as_ret     
+research/RE-001/raw/image-info.txt:24: trailing whitespace.
++	sz=0x0000110c off=0x03142e5c-0x03143f68 addr=0x193546e5c-0x193547f68               __TEXT.__swift_as_cont    
+research/RE-001/raw/image-info.txt:25: trailing whitespace.
++	sz=0x00000214 off=0x03143f68-0x0314417c addr=0x193547f68-0x19354817c               __TEXT.__swift5_protos    
+research/RE-001/raw/image-info.txt:27: trailing whitespace.
++	sz=0x00000150 off=0x0316c1d8-0x0316c328 addr=0x1935701d8-0x193570328               __TEXT.__swift5_mpenum    
+research/RE-001/raw/image-info.txt:28: trailing whitespace.
++	sz=0x00000028 off=0x0316c328-0x0316c350 addr=0x193570328-0x193570350               __TEXT.__swift5_types2    
+research/RE-001/raw/image-info.txt:29: trailing whitespace.
++	sz=0x00000152 off=0x0316c350-0x0316c4a2 addr=0x193570350-0x1935704a2               __TEXT.__ustring          
+research/RE-001/raw/image-info.txt:30: trailing whitespace.
++	sz=0x000a2630 off=0x0316c4a4-0x0320ead4 addr=0x1935704a4-0x193612ad4               __TEXT.__unwind_info      
+research/RE-001/raw/image-info.txt:32: trailing whitespace.
++	sz=0x00000000 off=0x00000000-0x00000000 addr=0x19369f1ec-0x19369f1ec               __TEXT.__objc_stubs      PureInstructions|SomeInstructions 
+research/RE-001/raw/image-info.txt:37: trailing whitespace.
++001: LC_SEGMENT_64 sz=0x00068000 off=0x0329c000-0x03304000 addr=0x1e0aa6708-0x1e0b0e708 rw-/rw-   __DATA_CONST      
+research/RE-001/raw/image-info.txt:38: trailing whitespace.
++	sz=0x0001aed8 off=0x0329c000-0x032b6ed8 addr=0x1e0aa6708-0x1e0ac15e0         __DATA_CONST.__const            
+research/RE-001/raw/image-info.txt:39: trailing whitespace.
++	sz=0x000066b0 off=0x032b6ed8-0x032bd588 addr=0x1e0ac15e0-0x1e0ac7c90         __DATA_CONST.__objc_classlist  NoDeadStrip 
+research/RE-001/raw/image-info.txt:40: trailing whitespace.
++	sz=0x000000c8 off=0x032bd588-0x032bd650 addr=0x1e0ac7c90-0x1e0ac7d58         __DATA_CONST.__objc_catlist    NoDeadStrip 
+research/RE-001/raw/image-info.txt:41: trailing whitespace.
++	sz=0x00000960 off=0x032bd650-0x032bdfb0 addr=0x1e0ac7d58-0x1e0ac86b8         __DATA_CONST.__objc_protolist   
+research/RE-001/raw/image-info.txt:42: trailing whitespace.
++	sz=0x00000008 off=0x032bdfb0-0x032bdfb8 addr=0x1e0ac86b8-0x1e0ac86c0         __DATA_CONST.__objc_imageinfo   
+research/RE-001/raw/image-info.txt:44: trailing whitespace.
++	sz=0x000380e0 off=0x032bdfd0-0x032f60b0 addr=0x1e0ac86d8-0x1e0b007b8         __DATA_CONST.__objc_selrefs     
+research/RE-001/raw/image-info.txt:45: trailing whitespace.
++	sz=0x00000280 off=0x032f60b0-0x032f6330 addr=0x1e0b007b8-0x1e0b00a38         __DATA_CONST.__objc_protorefs   
+research/RE-001/raw/image-info.txt:46: trailing whitespace.
++	sz=0x00005d68 off=0x032f6330-0x032fc098 addr=0x1e0b00a38-0x1e0b067a0         __DATA_CONST.__objc_superrefs   
+research/RE-001/raw/image-info.txt:47: trailing whitespace.
++	sz=0x00001cc8 off=0x032fc098-0x032fdd60 addr=0x1e0b067a0-0x1e0b08468         __DATA_CONST.__objc_arraydata   
+research/RE-001/raw/image-info.txt:48: trailing whitespace.
++	sz=0x00006208 off=0x032fdd60-0x03303f68 addr=0x1e0b08468-0x1e0b0e670         __DATA_CONST.__got              
+research/RE-001/raw/image-info.txt:49: trailing whitespace.
++002: LC_SEGMENT_64 sz=0x00368000 off=0x03304000-0x0366c000 addr=0x1e3404f30-0x1e376cf30 rw-/rw-   __AUTH_CONST      
+research/RE-001/raw/image-info.txt:50: trailing whitespace.
++	sz=0x00118f40 off=0x03304000-0x0341cf40 addr=0x1e3404f30-0x1e351de70         __AUTH_CONST.__const            
+research/RE-001/raw/image-info.txt:51: trailing whitespace.
++	sz=0x000b1700 off=0x0341cf40-0x034ce640 addr=0x1e351de70-0x1e35cf570         __AUTH_CONST.__cfstring         
+research/RE-001/raw/image-info.txt:52: trailing whitespace.
++	sz=0x0018f530 off=0x034ce640-0x0365db70 addr=0x1e35cf570-0x1e375eaa0         __AUTH_CONST.__objc_const       
+research/RE-001/raw/image-info.txt:54: trailing whitespace.
++	sz=0x00000d68 off=0x0365dbb0-0x0365e918 addr=0x1e375eae0-0x1e375f848         __AUTH_CONST.__objc_intobj      
+research/RE-001/raw/image-info.txt:55: trailing whitespace.
++	sz=0x00000570 off=0x0365e918-0x0365ee88 addr=0x1e375f848-0x1e375fdb8         __AUTH_CONST.__objc_arrayobj    
+research/RE-001/raw/image-info.txt:56: trailing whitespace.
++	sz=0x00000078 off=0x0365ee88-0x0365ef00 addr=0x1e375fdb8-0x1e375fe30         __AUTH_CONST.__objc_dictobj     
+research/RE-001/raw/image-info.txt:57: trailing whitespace.
++	sz=0x00000010 off=0x0365ef00-0x0365ef10 addr=0x1e375fe30-0x1e375fe40         __AUTH_CONST.__objc_doubleobj   
+research/RE-001/raw/image-info.txt:58: trailing whitespace.
++	sz=0x000039e0 off=0x0365ef10-0x036628f0 addr=0x1e375fe40-0x1e3763820         __AUTH_CONST.__auth_got         
+research/RE-001/raw/image-info.txt:59: trailing whitespace.
++	sz=0x00007c98 off=0x036628f0-0x0366a588 addr=0x1e3763820-0x1e376b4b8         __AUTH_CONST.__auth_ptr         
+research/RE-001/raw/image-info.txt:60: trailing whitespace.
++003: LC_SEGMENT_64 sz=0x00050000 off=0x0366c000-0x036bc000 addr=0x1ef2e3c30-0x1ef333c30 rw-/rw-   __AUTH            
+research/RE-001/raw/image-info.txt:61: trailing whitespace.
++	sz=0x000372c0 off=0x0366c000-0x036a32c0 addr=0x1ef2e3c30-0x1ef31aef0               __AUTH.__objc_data        
+research/RE-001/raw/image-info.txt:62: trailing whitespace.
++	sz=0x00015ba8 off=0x036a32c0-0x036b8e68 addr=0x1ef31aef0-0x1ef330a98               __AUTH.__data             
+research/RE-001/raw/image-info.txt:63: trailing whitespace.
++004: LC_SEGMENT_64 sz=0x00228000 off=0x036bc000-0x038e4000 addr=0x1eb610fd0-0x1eb838fd0 rw-/rw-   __DATA            
+research/RE-001/raw/image-info.txt:64: trailing whitespace.
++	sz=0x00014c68 off=0x036bc000-0x036d0c68 addr=0x1eb610fd0-0x1eb625c38               __DATA.__objc_ivar        
+research/RE-001/raw/image-info.txt:65: trailing whitespace.
++	sz=0x0003d2c8 off=0x036d0c70-0x0370df38 addr=0x1eb625c40-0x1eb662f08               __DATA.__data             
+research/RE-001/raw/image-info.txt:68: trailing whitespace.
++005: LC_SEGMENT_64 sz=0x00014000 off=0x038e4000-0x038f8000 addr=0x1edeb5650-0x1edec9650 rw-/rw-   __DATA_DIRTY      
+research/RE-001/raw/image-info.txt:69: trailing whitespace.
++	sz=0x00008408 off=0x038e4000-0x038ec408 addr=0x1edeb5650-0x1edebda58         __DATA_DIRTY.__objc_data        
+research/RE-001/raw/image-info.txt:70: trailing whitespace.
++	sz=0x00004e68 off=0x038ec410-0x038f1278 addr=0x1edebda60-0x1edec28c8         __DATA_DIRTY.__data             
+research/RE-001/raw/image-info.txt:73: trailing whitespace.
++006: LC_SEGMENT_64 sz=0x00ef4110 off=0x038f8000-0x047ec110 addr=0x2e66d0000-0x2e75c8000 r--/r--   __LINKEDIT        
+research/RE-001/raw/image-info.txt:77: trailing whitespace.
++010: LC_DYSYMTAB                 
+research/RE-001/raw/image-info.txt:132: new blank line at EOF.
+research/RE-001/raw/older-23B5067a-hp_readLabel.c:15: trailing whitespace.
++    
+research/RE-001/raw/saved-cmp.out:246: trailing whitespace.
++  ios: 0x1905ba8e8 size=1344B :: geo::codec::chapterAt(VMP4Tile*, unsigned int, unsigned short, std::__1::unordered_map<std::__1::variant<ChapterType, DetailType>, DebugChapterInfo, std::__1::hash<std::__1::variant<ChapterType, DetailType> >, std::__1::equal_to<std::__1::variant<ChapterType, 
+research/RE-001/raw/saved-hp_readLabel.c:23: trailing whitespace.
++  
+research/RE-001/raw/saved-hp_readLabel.c:74: new blank line at EOF.

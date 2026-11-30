@@ -1,0 +1,2 @@
+XY: 14893 vertices and 963 shape ranges match retained real data
+{"command": ["c++", "-std=c++17", "-O2", "/workspace/.research/project/renderer-core/native_tile.cpp", "/workspace/.research/project/renderer-core/inspect_xy.cpp", "-o", "/workspace/.work/smoke/inspect_xy"], "exit_status": 0, "xy_vertices": 14893, "status": "pass", "scope": "retained XY fixtures only"}

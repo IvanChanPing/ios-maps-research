@@ -1,0 +1,350 @@
+### DepthDequantizer_readInfo  mac_lines=32
+  mac: ulong geo::codec::DepthDequantizer::readInfo(VMP4Chapter*)(uint *param_1, int64_t param_2)
+  ios: 0x192f8f3a4 size=124B :: geo::codec::DepthDequantizer::readInfo(VMP4Chapter*)
+  ios named callees: 0  shared-with-mac: []
+  ios-only callees: []
+### ECEFDequantizer_readInfo  mac_lines=102
+  mac: ulong geo::codec::ECEFDequantizer::readInfo(VMP4Chapter*, bool)(ushort *param_1, int64_t param_2, int32_t param_3)
+  ios: 0x192f8f244 size=352B :: geo::codec::ECEFDequantizer::readInfo(VMP4Chapter*, bool)
+  ios named callees: 0  shared-with-mac: []
+  ios-only callees: []
+### MercatorDequantizer_readInfo  mac_lines=111
+  mac: ulong geo::codec::MercatorDequantizer::readInfo(VMP4Chapter*)(ushort *param_1, int64_t param_2)
+  ios: 0x19060fb34 size=364B :: geo::codec::MercatorDequantizer::readInfo(VMP4Chapter*)
+  ios named callees: 0  shared-with-mac: []
+  ios-only callees: []
+### _decodeDaVinciRenderables  mac_lines=989
+  mac: ulong geo::codec::_decodeDaVinciRenderables(VMP4Chapter*, std::__1::unordered_map<unsigned int, std::__1::vector<geo::Transform<float>, geo::StdAllocator<geo::Transform<float>, geo::codec::Allocator> >, std::__1::hash<unsigned int>, std::__1::equal_to<unsigned
+  ios: 0x190615ebc size=2596B :: geo::codec::_decodeDaVinciRenderables(VMP4Chapter*, std::__1::unordered_map<unsigned int, std::__1::vector<geo::Transform<float>, geo::allocator_adapter<geo::Transform<float>, geo::codec::zone_mallocator> >, std::__1::hash<unsigned int>, std::__1::equal_to<uns
+  ios named callees: 8  shared-with-mac: ['instance']
+  ios-only callees: ['__emplace_back_slow_path<unsigned long long&>', '__emplace_back_slow_path<unsigned short&>', 'callocate<GeoCodecsMatrix4x3>', 'logFailure', 'reserve', 'tuple<> >', '~read_lock_guard']
+### _decodeMaterialModifiers  mac_lines=219
+  mac: ulong geo::codec::_decodeMaterialModifiers(VMP4Chapter*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x190615a68 size=1108B :: geo::codec::_decodeMaterialModifiers(VMP4Chapter*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 5  shared-with-mac: ['chapterReadVarUint32']
+  ios-only callees: ['deallocate<GeoCodecsDaVinciMaterialModifier>', 'instance', 'logFailure', '~read_lock_guard']
+### _readAnnotationLabels  mac_lines=837
+  mac: uint32_t geo::codec::_readAnnotationLabels(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905e0760 size=4768B :: geo::codec::_readAnnotationLabels(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 16  shared-with-mac: ['_makeSpaceForLabels', '_readAnnotationLabels', 'chapterAt', 'chapterReadVarUint32', 'instance', 'resize']
+  ios-only callees: ['FixedBuffer', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeIntCompressorArray<long long>', 'decodeIntCompressorArray<unsigned char>', 'decodeIntCompressorArray<unsigned int>', 'decodeIntCompressorArray<unsigned short>', 'vector[abi:fqe220106]', '~IntDecompressor', '~vector[abi:fqe220106]']
+### _readChapter3DBuildings  mac_lines=551
+  mac: ulong geo::codec::_readChapter3DBuildings(VMP4Tile*, unsigned short, std::__1::vector<GeoCodecs3DBuildingFeature, geo::StdAllocator<GeoCodecs3DBuildingFeature, geo::codec::Allocator> >&, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905b1684 size=1932B :: geo::codec::_readChapter3DBuildings(VMP4Tile*, unsigned short, std::__1::vector<GeoCodecs3DBuildingFeature, geo::allocator_adapter<GeoCodecs3DBuildingFeature, geo::codec::zone_mallocator> >&, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 16  shared-with-mac: ['accumulateStyleAttributes', 'chapterAt', 'chapterReadVarUint32', 'insert', 'instance']
+  ios-only callees: ['__destroy_at[abi:fqe220106]<GeoCodecs3DBuildingFeature>', 'attributesForFeatureType', 'deallocate<GeoCodecs3DBuildingFeature>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'logFailure', 'resize', 'tuple<> >', '~ChapterDecodeTimer', '~read_lock_guard', '~shared_ptr[abi:fqe220106]']
+### _readCoastlines  mac_lines=1102
+  mac: ulong geo::codec::_readCoastlines(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192f9cda8 size=4376B :: geo::codec::_readCoastlines(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 29  shared-with-mac: ['_createLOD', 'accumulateStyleAttributes', 'chapterAt', 'chapterReadVarUint32', 'decodeVertices', 'insert', 'instance']
+  ios-only callees: ['attributesForFeatureType', 'callocate<GeoCodecsCurveVertexPool>', 'callocate<GeoCodecsGhostPoint>', 'callocate<GeoCodecsRange>', 'callocate<GeoCodecsTileCurveVertex>', 'callocate<GeoCodecsVectorTilePoint>', 'callocate<GeoCodecsVertexPool>', 'deallocate<GeoCodecsCurveVertexPool>', 'deallocate<GeoCodecsGhostPoint>', 'deallocate<GeoCodecsRange>', 'deallocate<GeoCodecsTileCurveVertex>', 'deallocate<GeoCodecsVectorTilePoint>', 'deallocate<GeoCodecsVertexPool>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'operator=[abi:fqe220106]', 'operator=[abi:fqe220106]<FeatureStyleAttributes, 0>', 'reallocate<GeoCodecsGhostPoint>', 'resize', 'tuple<> >', '~ChapterDecodeTimer', '~shared_ptr[abi:fqe220106]']
+### _readCompressedPolygons  mac_lines=834
+  mac: uint32_t geo::codec::_readCompressedPolygons(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905d5904 size=4924B :: geo::codec::_readCompressedPolygons(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 27  shared-with-mac: ['Decoder', 'VertexPoolDealloc', 'chapterAt', 'chapterReadVarUint32', 'decompressPositions', 'getPositionsInfo', 'instance', 'push_back', 'reserve', 'resize']
+  ios-only callees: ['__emplace_back_slow_path<unsigned short const&>', 'allocate<GeoCodecsRange>', 'allocate<GeoCodecsVectorTilePoint>', 'allocate<float>', 'callocate<GeoCodecsVertexPool>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'deallocate<unsigned short>', 'decodeIntCompressorArray<unsigned char>', 'decodeIntCompressorArray<unsigned int>', 'decodeIntCompressorArray<unsigned long long>', 'decodeIntCompressorArray<unsigned short>', 'push_back[abi:fqe220106]', 'vector[abi:fqe220106]', '~Decoder', '~IntDecompressor', '~vector[abi:fqe220106]']
+### _readConnectivity  mac_lines=432
+  mac: uint32_t geo::codec::_readConnectivity(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fb2398 size=2772B :: geo::codec::_readConnectivity(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 14  shared-with-mac: ['BitstreamUnpack', 'chapterAt', 'chapterReadVarUint32', 'decompress', 'instance']
+  ios-only callees: ['allocate<GeoCodecsConnectivityPointOnRoad*>', 'callocate<GeoCodecsConnectivityJunction>', 'callocate<GeoCodecsConnectivityPointOnRoad>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'tuple<> >', 'vector[abi:fqe220106]', '~ChapterDecodeTimer', '~IntDecompressor']
+### _readContourLines  mac_lines=806
+  mac: uint32_t geo::codec::_readContourLines(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&, GeoCodecsContourLineUnits)
+  ios: 0x1905d6c40 size=4548B :: geo::codec::_readContourLines(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&, GeoCodecsContourLineUnits, GeoCodecsContourLineRegion)
+  ios named callees: 29  shared-with-mac: ['Decoder', 'VertexPoolDealloc', 'chapterAt', 'chapterReadVarUint32', 'decompressPositions', 'getPositionsInfo', 'instance', 'replaceAttributes', 'resize']
+  ios-only callees: ['allocate<GeoCodecsRange>', 'allocate<GeoCodecsVectorTilePoint>', 'allocate<float>', 'allocator<FeatureStyleAttributes>, , 0>', 'callocate<GeoCodecsVertexPool>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeIntCompressorArray<int>', 'decodeIntCompressorArray<unsigned char>', 'decodeIntCompressorArray<unsigned int>', 'decodeIntCompressorArray<unsigned short>', 'freeChapter', 'operator=[abi:fqe220106]', 'reserve', 'shared_ptr<FeatureStyleAttributes> >', 'vector[abi:fqe220106]', '~Decoder', '~IntDecompressor', '~shared_ptr[abi:fqe220106]', '~vector[abi:fqe220106]']
+### _readCoverage  mac_lines=97
+  mac: ulong geo::codec::_readCoverage(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa17b4 size=516B :: geo::codec::_readCoverage(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 6  shared-with-mac: ['chapterAt', 'instance']
+  ios-only callees: ['deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'tuple<> >', '~ChapterDecodeTimer']
+### _readDaVinciAssetMetadata  mac_lines=661
+  mac: uint64_t geo::codec::_readDaVinciAssetMetadata(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa9308 size=2688B :: geo::codec::_readDaVinciAssetMetadata(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 19  shared-with-mac: ['chapterAt', 'chapterReadVarUint32', 'instance', 'resize']
+  ios-only callees: ['FixedBuffer', '__emplace_back_slow_path<unsigned long long const&>', 'deallocate<GeoCodecsDaVinciAssetMetaData>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeIntCompressorArray<unsigned char>', 'decodeIntCompressorArray<unsigned long long>', 'decodeIntCompressorArray<unsigned short>', 'logFailure', 'operator', 'tuple<> >', '~ChapterDecodeTimer', '~IntDecompressor', '~read_lock_guard', '~vector[abi:fqe220106]']
+### _readDaVinciBuildings  mac_lines=706
+  mac: ulong geo::codec::_readDaVinciBuildings(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa43b4 size=652B :: geo::codec::_readDaVinciBuildings(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 7  shared-with-mac: ['instance']
+  ios-only callees: ['__vdeallocate', '_readDaVinciBuildingsChapter', '_tileBoundsForBuildings', 'deallocate<GeoCodecsDaVinciBuildingColor>', 'deallocate<GeoCodecsVectorTilePoint3D>', '~BuildingVectorTileData']
+### _readDaVinciLandmarks  mac_lines=341
+  mac: uint64_t geo::codec::_readDaVinciLandmarks(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa4640 size=1540B :: geo::codec::_readDaVinciLandmarks(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 13  shared-with-mac: ['_decodeDaVinciRenderables', '_decodeMaterialModifiers', 'chapterAt', 'instance']
+  ios-only callees: ['allocate<unsigned long long>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'deallocate<unsigned int>', 'deallocate<unsigned long long>', 'tuple<> >', '~ChapterDecodeTimer', '~unordered_map[abi:fqe220106]', '~vector[abi:fqe220106]']
+### _readDaVinciMetadata  mac_lines=311
+  mac: int32_t geo::codec::_readDaVinciMetadata(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa4c44 size=1608B :: geo::codec::_readDaVinciMetadata(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 13  shared-with-mac: ['chapterAt', 'instance']
+  ios-only callees: ['DaVinciMetaDataDealloc', 'allocate<GeoCodecsPackedElevationRange>', 'callocate<GeoCodecsDaVinciMetaDataFlags>', 'deallocate<GeoCodecsDaVinciMetaDataFlags>', 'deallocate<GeoCodecsPackedElevationRange>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'logFailure', 'tuple<> >', '~ChapterDecodeTimer', '~read_lock_guard']
+### _readDaVinciTrafficSkeleton  mac_lines=1166
+  mac: uint64_t geo::codec::_readDaVinciTrafficSkeleton(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa528c size=4324B :: geo::codec::_readDaVinciTrafficSkeleton(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 17  shared-with-mac: ['chapterAt', 'chapterReadVarUint32', 'instance']
+  ios-only callees: ['FixedBuffer', '__emplace_back_slow_path<>', '__emplace_back_slow_path<GeoCodecsTrafficSkeletonRecord&>', '__throw_out_of_range[abi:fqe220106]', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeIntCompressorArray<long long>', 'decodeIntCompressorArray<unsigned int>', 'decodeIntCompressorArray<unsigned long long>', 'emplace_back<GeoCodecsTrafficSkeleton&>', 'tuple<> >', '~ChapterDecodeTimer', '~GeoCodecsTrafficSkeleton', '~IntDecompressor']
+### _readDaVinciTrafficSkeletonOld  mac_lines=1276
+  mac: ulong geo::codec::_readDaVinciTrafficSkeletonOld(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa6370 size=5152B :: geo::codec::_readDaVinciTrafficSkeletonOld(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 19  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpackUnary', 'adaptiveDeltaEncoderDecode', 'chapterAt', 'chapterReadVarUint32', 'instance', 'resize']
+  ios-only callees: ['__emplace_back_slow_path<>', '__emplace_back_slow_path<GeoCodecsTrafficSkeletonRecord&>', '__emplace_back_slow_path<long long>', '__emplace_back_slow_path<unsigned int>', '__throw_out_of_range[abi:fqe220106]', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'emplace_back<GeoCodecsTrafficSkeleton&>', 'tuple<> >', '~ChapterDecodeTimer', '~GeoCodecsTrafficSkeleton', '~vector[abi:fqe220106]']
+### _readDebugBlob  mac_lines=3343
+  mac: ulong geo::codec::_readDebugBlob(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: NOT FOUND
+### _readElevationRaster  mac_lines=137
+  mac: ulong geo::codec::_readElevationRaster(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa30fc size=744B :: geo::codec::_readElevationRaster(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 7  shared-with-mac: ['chapterAt', 'instance']
+  ios-only callees: ['allocate<unsigned char>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'tuple<> >', '~ChapterDecodeTimer']
+### _readHillShadeRaster  mac_lines=108
+  mac: ulong geo::codec::_readHillShadeRaster(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa9d88 size=676B :: geo::codec::_readHillShadeRaster(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 6  shared-with-mac: ['chapterAt', 'chapterReadVarUint32', 'instance']
+  ios-only callees: ['allocate<unsigned char>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>']
+### _readLabelPlacementMetadata  mac_lines=1790
+  mac: ulong geo::codec::_readLabelPlacementMetadata(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa19b8 size=4524B :: geo::codec::_readLabelPlacementMetadata(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 18  shared-with-mac: ['chapterAt', 'decodeLabelLineRange', 'decodeLabelLineRangeUsingTileLine', 'instance', 'logFailure']
+  ios-only callees: ['BitstreamUnpack', 'BitstreamUnpack64', 'BitstreamUnpackVar32', 'callocate<GeoCodecsLabelLineAttribute>', 'callocate<GeoCodecsLabelLineFeatureSection>', 'callocate<GeoCodecsSslpmTileInfo>', 'callocate<GeoCodecsTileLabelLine>', 'callocate<TileLabelLineRangeDecodeInfo>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'tuple<> >', '~ChapterDecodeTimer', '~read_lock_guard']
+### _readLabels  mac_lines=833
+  mac: ulong geo::codec::_readLabels(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192f9a70c size=5616B :: geo::codec::_readLabels(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 23  shared-with-mac: ['BitstreamUnpack', '_readLabels', 'chapterAt', 'chapterReadVarUint32', 'instance', 'reserve', 'resize']
+  ios-only callees: ['_ClassicAlgPolicy, char const*, char const*>', '_ClassicAlgPolicy, unsigned char*, unsigned char*>', '__emplace_back_slow_path<GeoCodecsLocalizationEntryName const&>', '__emplace_back_slow_path<char>', '__emplace_back_slow_path<unsigned int const&>', '__wrap_iter<char*> >', 'allocate<unsigned int>', 'deallocate<VMP4Chapter>', 'deallocate<char>', 'deallocate<unsigned char>', 'deallocate<unsigned int>', 'logFailure', 'tuple<> >', '~ChapterDecodeTimer', '~read_lock_guard', '~vector[abi:fqe220106]']
+### _readLineAttributes  mac_lines=496
+  mac: uint32_t geo::codec::_readLineAttributes(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa7790 size=2960B :: geo::codec::_readLineAttributes(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 13  shared-with-mac: ['chapterAt', 'chapterReadVarUint32', 'decompress', 'instance']
+  ios-only callees: ['FixedBuffer', '__emplace_back_slow_path<GeoCodecsRoadOffsets&>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeIntCompressorArray<int>', 'decodeIntCompressorArray<unsigned int>', 'tuple<> >', '~ChapterDecodeTimer', '~IntDecompressor']
+### _readLineAttributesOld  mac_lines=552
+  mac: ulong geo::codec::_readLineAttributesOld(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa8320 size=4072B :: geo::codec::_readLineAttributesOld(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 13  shared-with-mac: ['BitstreamUnpack', 'adaptiveDeltaEncoderDecode', 'chapterAt', 'chapterReadVarUint32', 'instance', 'reserve']
+  ios-only callees: ['__emplace_back_slow_path<GeoCodecsRoadOffsets&>', '__emplace_back_slow_path<GeoCodecsRoadOffsets>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'tuple<> >', '~ChapterDecodeTimer', '~vector[abi:fqe220106]']
+### _readLines  mac_lines=1420
+  mac: uint32_t geo::codec::_readLines(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905a9b98 size=8804B :: geo::codec::_readLines(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 37  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpack64', 'BitstreamUnpackSigned', '_createLOD', '_makeSpaceForLabels', '_makeSpaceForShields', 'accumulateStyleAttributes', 'attributesForFeatureType', 'chapterAt', 'chapterForTag', 'chapterReadNullTerminatedString', 'chapterReadVarInt64', 'chapterReadVarUint32', 'decodeVertices', 'insert', 'instance', 'resize']
+  ios-only callees: ['__reserve_unique[abi:fqe220106]', 'callocate<GeoCodecsConnectivityJunction>', 'callocate<GeoCodecsConnectivityPointOnRoad*>', 'callocate<GeoCodecsConnectivityPointOnRoad>', 'callocate<GeoCodecsLaneGeometry>', 'callocate<GeoCodecsVectorTilePoint>', 'callocate<GeoCodecsVertexPool>', 'deallocate<GeoCodecsConnectivityPointOnRoad>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeIntCompressorArray<int>', 'decodeIntCompressorArray<unsigned int>', 'decodePointCharacteristics', 'decodeSectionZEncoding', 'operator=[abi:fqe220106]', 'operator=[abi:fqe220106]<FeatureStyleAttributes, 0>', 'tuple<> >', '~ChapterDecodeTimer', '~IntDecompressor', '~shared_ptr[abi:fqe220106]']
+### _readLinesExtendedChapter  mac_lines=600
+  mac: ulong geo::codec::_readLinesExtendedChapter(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192f9e368 size=3452B :: geo::codec::_readLinesExtendedChapter(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 21  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpack64', 'BitstreamUnpackVar32', '_makeSpaceForLabels', 'attributesForFeatureType', 'chapterAt', 'chapterReadVarUint32', 'decodeSectionEncoding', 'decodeSectionZEncoding', 'decodeZoomRanks', 'insert', 'instance', 'resize']
+  ios-only callees: ['deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeAttributeSet<GeoCodecsFeature>', 'function<void ', 'operator=[abi:fqe220106]', 'tuple<> >', '~ChapterDecodeTimer', '~shared_ptr[abi:fqe220106]']
+### _readLiveFeatures  mac_lines=55
+  mac: ulong geo::codec::_readLiveFeatures(VMP4Tile* tile, std::__1::shared_ptr<geo::codec::VectorTile> const& vectorTile)
+  ios: 0x192faa02c size=968B :: geo::codec::_readLiveFeatures(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 11  shared-with-mac: ['chapterAt', 'chapterReadVarUint32']
+  ios-only callees: ['allocate<unsigned long long>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'deallocate<unsigned long long>', 'decompress', 'instance', 'tuple<> >', '~ChapterDecodeTimer', '~IntDecompressor']
+### _readLiveFeaturesMetadatas  mac_lines=839
+  mac: uint64_t geo::codec::_readLiveFeaturesMetadatas(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192faa3f4 size=4092B :: geo::codec::_readLiveFeaturesMetadatas(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 17  shared-with-mac: ['chapterAt', 'chapterReadVarUint32', 'decompress', 'instance']
+  ios-only callees: ['FixedBuffer', 'allocate<GeoCodecsMetaDataVariant>', 'deallocate<GeoCodecsMetaDataVariant>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeIntCompressorArray<unsigned long long>', 'decodeIntCompressorArray<unsigned short>', 'emplace_back<GeoCodecsMetadata&>', 'find[abi:fqe220106]', 'tuple<> >', '~ChapterDecodeTimer', '~IntDecompressor', '~__hash_table']
+### _readMaterialRasters  mac_lines=82
+  mac: void geo::codec::_readMaterialRasters(VMP4Tile* tile, GeoCodecsTileKey const* key, std::__1::shared_ptr<geo::codec::VectorTile> const& vectorTile)
+  ios: 0x192fa3da8 size=624B :: geo::codec::_readMaterialRasters(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 7  shared-with-mac: ['chapterAt', 'instance']
+  ios-only callees: ['__throw_bad_function_call[abi:fqe220106]', 'chaptersForTag', 'function<void ', 'logFailure', '~read_lock_guard']
+### _readMaterials  mac_lines=723
+  mac: uint64_t geo::codec::_readMaterials(VMP4Chapter*, std::__1::vector<unsigned long long, geo::StdAllocator<unsigned long long, geo::codec::Allocator> >&, std::__1::vector<VMP4Material, geo::StdAllocator<VMP4Material, geo::codec::Allocator> >&, std::__1::vector<u
+  ios: 0x19060fd60 size=2800B :: geo::codec::_readMaterials(VMP4Chapter*, std::__1::vector<unsigned long long, geo::allocator_adapter<unsigned long long, geo::codec::zone_mallocator> >&, std::__1::vector<VMP4Material, geo::allocator_adapter<VMP4Material, geo::codec::zone_mallocator> >&, std::
+  ios named callees: 17  shared-with-mac: ['chapterReadVarUint32', 'insert', 'instance', 'operator', 'readMaterial']
+  ios-only callees: ['__emplace_back_slow_path<unsigned long long&>', '__emplace_back_slow_path<unsigned long>', 'allocate<GeoCodecsDaVinciMaterial>', 'allocate<unsigned char>', 'allocate<unsigned long>', 'deallocate<VMP4Material>', 'deallocate<unsigned long>', 'logFailure', 'reserve', 'shared_ptr<FeatureStyleAttributes const> const&>', '~read_lock_guard', '~shared_ptr[abi:fqe220106]']
+### _readModernBuildings  mac_lines=582
+  mac: ulong geo::codec::_readModernBuildings(VMP4Tile*, unsigned short, GeoCodecsVertexPool**, std::__1::vector<GeoCodecsBuildingFootprintFeature, geo::StdAllocator<GeoCodecsBuildingFootprintFeature, geo::codec::Allocator> >&, std::__1::shared_ptr<geo::codec::Vector
+  ios: 0x1905d49bc size=3124B :: geo::codec::_readModernBuildings(VMP4Tile*, unsigned short, GeoCodecsVertexPool**, std::__1::vector<GeoCodecsBuildingFootprintFeature, geo::allocator_adapter<GeoCodecsBuildingFootprintFeature, geo::codec::zone_mallocator> >&, std::__1::shared_ptr<geo::codec::V
+  ios named callees: 15  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpack64', 'attributesForFeatureType', 'chapterAt', 'decodeSectionEncoding', 'insert', 'instance', 'resize']
+  ios-only callees: ['deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeAttributeSet<GeoCodecsFeature>', 'operator=[abi:fqe220106]<FeatureStyleAttributes, 0>', 'tuple<> >', '~ChapterDecodeTimer', '~shared_ptr[abi:fqe220106]']
+### _readPOIMzrOverrides  mac_lines=761
+  mac: uint32_t geo::codec::_readPOIMzrOverrides(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa0754 size=4192B :: geo::codec::_readPOIMzrOverrides(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 10  shared-with-mac: ['chapterAt', 'chapterReadVarUint32', 'decompress', 'instance']
+  ios-only callees: ['deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'tuple<> >', 'vector[abi:fqe220106]', '~ChapterDecodeTimer', '~IntDecompressor']
+### _readPois  mac_lines=762
+  mac: ulong geo::codec::_readPois(VMP4Tile*, GeoCodecsVMP4DecodingOptions const&, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905c95f4 size=5564B :: geo::codec::_readPois(VMP4Tile*, GeoCodecsVMP4DecodingOptions const&, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 35  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpack64', 'BitstreamUnpackSigned', 'BitstreamUnpackVar32', 'VertexPoolDealloc', '__move_assign', '_makeSpaceForLabels', 'accumulateStyleAttributes', 'attributesForFeatureType', 'chapterAt', 'chapterReadVarUint32', 'decodeZoomRanks', 'hp_readLabel', 'insert', 'instance', 'resize']
+  ios-only callees: ['allocate<GeoCodecsVectorTilePoint>', 'allocate<float>', 'callocate<GeoCodecsLabelTextPlacement>', 'callocate<GeoCodecsVertexPool>', 'chapterReadVarInt64', 'deallocate<GeoCodecsVectorTilePoint>', 'deallocate<GeoCodecsVertexPool>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'find[abi:fqe220106]', 'function<void ', 'operator=[abi:fqe220106]', 'operator=[abi:fqe220106]<FeatureStyleAttributes, 0>', 'shared_ptr<FeatureStyleAttributes const>&, GeoCodecsFeatureStylePairExt*, int, 0>', 'shared_ptr<FeatureStyleAttributes>&>', 'tuple<> >', '~ChapterDecodeTimer', '~__hash_table', '~shared_ptr[abi:fqe220106]']
+### _readPoisAddendum  mac_lines=675
+  mac: ulong geo::codec::_readPoisAddendum(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192f9bcfc size=4052B :: geo::codec::_readPoisAddendum(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 13  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpackSignedVar32', 'BitstreamUnpackVar32', '_makeSpaceForLabels', 'chapterAt', 'instance']
+  ios-only callees: ['callocate<GeoCodecsLabelSummaryIcon>', 'callocate<unsigned int>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'deallocate<unsigned int>', 'tuple<> >', '~ChapterDecodeTimer']
+### _readPolygons  mac_lines=88
+  mac: ulong geo::codec::_readPolygons(VMP4Tile* tile, std::__1::shared_ptr<geo::codec::VectorTile> const& vectorTile)
+  ios: 0x192f9ccd0 size=216B :: geo::codec::_readPolygons(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 3  shared-with-mac: ['_readModernBuildings', '_readPolygonsofType']
+  ios-only callees: ['chaptersForTag']
+### _readPolygonsofType  mac_lines=773
+  mac: uint32_t geo::codec::_readPolygonsofType(VMP4Tile*, unsigned short, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905b1e10 size=4384B :: geo::codec::_readPolygonsofType(VMP4Tile*, unsigned short, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 28  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpackSigned', '_createLOD', '_makeSpaceForLabels', 'accumulateStyleAttributes', 'attributesForFeatureType', 'chapterAt', 'chapterReadVarUint32', 'decodeGhostPointEncoding', 'decodeVertices', 'hp_readLabel', 'insert', 'instance', 'resize']
+  ios-only callees: ['callocate<GeoCodecsVertexPool>', 'deallocate<GeoCodecsCurveVertexPool>', 'deallocate<GeoCodecsRange>', 'deallocate<GeoCodecsTileCurveVertex>', 'deallocate<GeoCodecsVectorTilePoint>', 'deallocate<GeoCodecsVertexPool>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodePointCharacteristics', 'operator=[abi:fqe220106]', 'operator=[abi:fqe220106]<FeatureStyleAttributes, 0>', 'tuple<> >', '~ChapterDecodeTimer', '~shared_ptr[abi:fqe220106]']
+### _readRegionMetadata  mac_lines=392
+  mac: uint64_t geo::codec::_readRegionMetadata(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fab5c4 size=2260B :: geo::codec::_readRegionMetadata(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 15  shared-with-mac: ['chapterAt', 'chapterReadVarUint32', 'decompress', 'instance', 'resize']
+  ios-only callees: ['__vdeallocate', 'allocator<unsigned long long> > >', 'deallocate<GeoCodecsMultiPolygonFeature>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'deallocate<unsigned short>', 'decodeIntCompressorArray<unsigned long long>', 'operator', '~IntDecompressor', '~vector[abi:fqe220106]']
+### _readRoadNetwork  mac_lines=1554
+  mac: uint32_t geo::codec::_readRoadNetwork(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905d1dd0 size=9932B :: geo::codec::_readRoadNetwork(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 35  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpackVar32', 'Decoder', '_makeSpaceForLabels', '_makeSpaceForShields', '_readConnectivity', 'accumulateStyleAttributeValue', 'chapterAt', 'chapterReadVarUint32', 'decodeSectionEncoding', 'decompress', 'insert', 'instance', 'reserve']
+  ios-only callees: ['__emplace_back_slow_path<GeoCodecsVectorTileRawPoint const&>', 'allocate<float>', 'allocate<unsigned int>', 'attributesForFeatureType', 'deallocate<GeoCodecsVectorTileRawPoint>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'deallocate<unsigned int>', 'decodeAttributeSet<GeoCodecsFeature>', 'decodePointCharacteristics', 'decompressAttributes', 'logFailure', 'resize', 'tuple<> >', 'vector[abi:fqe220106]', '~ChapterDecodeTimer', '~Decoder', '~IntDecompressor', '~read_lock_guard', '~shared_ptr[abi:fqe220106]', '~vector[abi:fqe220106]']
+### _readRunningTracks  mac_lines=783
+  mac: uint32_t geo::codec::_readRunningTracks(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905b328c size=4564B :: geo::codec::_readRunningTracks(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 20  shared-with-mac: ['Decoder', 'chapterAt', 'chapterReadVarUint32', 'decompressPositions', 'getPositionsInfo', 'instance', 'resize']
+  ios-only callees: ['FixedBuffer', '_ClassicAlgPolicy, GeoCodecsRunningTrack*, GeoCodecsRunningTrack*>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeIntCompressorArray<unsigned char>', 'decodeIntCompressorArray<unsigned int>', 'decodeIntCompressorArray<unsigned long long>', 'operator', 'tuple<> >', 'vector[abi:fqe220106]', '~ChapterDecodeTimer', '~Decoder', '~IntDecompressor']
+### _readStorefronts  mac_lines=326
+  mac: ulong geo::codec::_readStorefronts(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa2b64 size=1432B :: geo::codec::_readStorefronts(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 9  shared-with-mac: ['BitstreamUnpack', 'chapterAt', 'chapterReadVarUint32', 'instance']
+  ios-only callees: ['callocate<unsigned long long>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'tuple<> >', '~ChapterDecodeTimer']
+### _readStyleAttributeRasters  mac_lines=201
+  mac: void geo::codec::_readStyleAttributeRasters(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&, bool)
+  ios: 0x192fa4018 size=924B :: geo::codec::_readStyleAttributeRasters(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&, bool)
+  ios named callees: 6  shared-with-mac: ['chapterAt', 'instance']
+  ios-only callees: ['__throw_bad_function_call[abi:fqe220106]', 'callocate<GeoCodecsDaVinciStyleAttributeRaster>', 'chaptersForTag', 'function<void ']
+### _readSupplementalFeatureIDs  mac_lines=377
+  mac: uint32_t geo::codec::_readSupplementalFeatureIDs(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fabe98 size=2444B :: geo::codec::_readSupplementalFeatureIDs(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 12  shared-with-mac: ['chapterAt', 'chapterReadVarUint32', 'instance', 'reserve']
+  ios-only callees: ['FixedBuffer', '__emplace_back_slow_path<unsigned long long const&>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeIntCompressorArray<unsigned char>', 'decodeIntCompressorArray<unsigned int>', 'decodeIntCompressorArray<unsigned long long>', '~IntDecompressor']
+### _readTileReferences  mac_lines=150
+  mac: ulong geo::codec::_readTileReferences(VMP4Tile* param_1, GeoCodecsTileKey const* param_2, std::__1::shared_ptr<geo::codec::VectorTile> const& param_3)
+  ios: 0x192f9dec0 size=1192B :: geo::codec::_readTileReferences(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 9  shared-with-mac: ['chapterAt', 'chapterReadVarUint32', 'instance']
+  ios-only callees: ['deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'logFailure', 'tuple<> >', '~ChapterDecodeTimer', '~read_lock_guard']
+### _readTransitMZROverride  mac_lines=371
+  mac: ulong geo::codec::_readTransitMZROverride(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192f9fb20 size=2080B :: geo::codec::_readTransitMZROverride(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 7  shared-with-mac: ['BitstreamUnpack', 'chapterAt', 'instance']
+  ios-only callees: ['deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'tuple<> >', '~ChapterDecodeTimer']
+### _readTransitNetwork  mac_lines=7126
+  mac: ulong geo::codec::_readTransitNetwork(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905d7e04 size=19432B :: geo::codec::_readTransitNetwork(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 32  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpack64', 'BitstreamUnpackVar32', '_decodeLabelTextPlacementsFromStream', '_decodeTransitLabelsFromStream', 'chapterAt', 'decodeSectionEncoding', 'decodeZoomRanks', 'instance']
+  ios-only callees: ['_makeSpaceForLabels', '_makeSpaceForShields', '_populateTransitConnectivity', 'allocate<GeoCodecsPBTransitLineKey>', 'allocate<bool>', 'allocate<unsigned int>', 'allocate<unsigned long long*>', 'allocate<unsigned long long>', 'allocate<unsigned long>', 'callocate<GeoCodecsTransitLinkSection>', 'callocate<GeoCodecsVectorTransitLineDirection>', 'callocate<float>', 'callocate<unsigned long>', 'deallocate<GeoCodecsRange>', 'deallocate<GeoCodecsVectorTilePoint>', 'deallocate<GeoCodecsVertexPool>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeAttributeSet<GeoCodecsFeature>', 'function<void ', 'resize', 'tuple<> >', '~ChapterDecodeTimer']
+### _readTransitSystems  mac_lines=1385
+  mac: ulong geo::codec::_readTransitSystems(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905b4460 size=8072B :: geo::codec::_readTransitSystems(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 23  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpackVar32', '_convertTransitLineKeys', '_makeSpaceForLabels', '_makeSpaceForShields', '_readTransitSystemsChapterIDSet', '_readTransitSystemsChapterLabelSet', 'appendStyleAttributes', 'chapterAt', 'instance']
+  ios-only callees: ['deallocate<GeoCodecsPBTransitSystemInfo>', 'deallocate<GeoCodecsVectorTransitLine>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'decodeAttributeSet<GeoCodecsFeature>', 'decodeAttributeSet<GeoCodecsPBTransitSystemInfo>', 'function<void ', 'logFailure', 'tuple<> >', '~ChapterDecodeTimer', '~FeatureStyleAttributesSet', '~read_lock_guard', '~shared_ptr[abi:fqe220106]']
+### _readVenueMZROverride  mac_lines=198
+  mac: ulong geo::codec::_readVenueMZROverride(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x192fa0340 size=1044B :: geo::codec::_readVenueMZROverride(VMP4Tile*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 6  shared-with-mac: ['chapterAt', 'instance']
+  ios-only callees: ['deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'tuple<> >', '~ChapterDecodeTimer']
+### _readVenues  mac_lines=4633
+  mac: ulong geo::codec::_readVenues(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905dccb4 size=12504B :: geo::codec::_readVenues(VMP4Tile*, GeoCodecsTileKey const*, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 21  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpack64', 'BitstreamUnpackSignedVar32', 'BitstreamUnpackVar32', 'chapterAt', 'decodeSectionEncoding', 'instance', 'logFailure']
+  ios-only callees: ['allocate<long long>', 'allocate<unsigned int>', 'callocate<GeoCodecsVenueComponent>', 'callocate<GeoCodecsVenueLevel>', 'deallocate<GeoCodecsVenueFeature>', 'deallocate<VMP4Chapter>', 'deallocate<long long>', 'deallocate<unsigned char>', 'deallocate<unsigned int>', 'resize', 'tuple<> >', '~ChapterDecodeTimer', '~read_lock_guard']
+### chapterAt  mac_lines=324
+  mac: int64_t * geo::codec::chapterAt(VMP4Tile*, unsigned int, unsigned short, std::__1::unordered_map<char const*, DebugChapterInfo, std::__1::hash<char const*>, std::__1::equal_to<char const*>, std::__1::allocator<std::__1::pair<char const* const, DebugChapterInfo
+  ios: 0x1905ba8e8 size=1344B :: geo::codec::chapterAt(VMP4Tile*, unsigned int, unsigned short, std::__1::unordered_map<std::__1::variant<ChapterType, DetailType>, DebugChapterInfo, std::__1::hash<std::__1::variant<ChapterType, DetailType> >, std::__1::equal_to<std::__1::variant<ChapterType, 
+  ios named callees: 7  shared-with-mac: ['instance']
+  ios-only callees: ['ZlibUncompress', '__do_rehash<true>', 'deallocate<VMP4Chapter>', 'decltype', 'logFailure', '~read_lock_guard']
+### chapterForTag  mac_lines=339
+  mac: int64_t * geo::codec::chapterForTag(VMP4Tile*, unsigned short, std::__1::unordered_map<char const*, DebugChapterInfo, std::__1::hash<char const*>, std::__1::equal_to<char const*>, std::__1::allocator<std::__1::pair<char const* const, DebugChapterInfo> > >&)
+  ios: 0x192f90640 size=96B :: geo::codec::chapterForTag(VMP4Tile*, unsigned short, std::__1::unordered_map<std::__1::variant<ChapterType, DetailType>, DebugChapterInfo, std::__1::hash<std::__1::variant<ChapterType, DetailType> >, std::__1::equal_to<std::__1::variant<ChapterType, DetailType
+  ios named callees: 0  shared-with-mac: []
+  ios-only callees: []
+### chapterReadNullTerminatedString  mac_lines=32
+  mac: bool geo::codec::chapterReadNullTerminatedString(VMP4Chapter* chapter, char* buffer, unsigned long bufferSize)
+  ios: 0x192f906a0 size=184B :: geo::codec::chapterReadNullTerminatedString(VMP4Chapter*, char*, unsigned long)
+  ios named callees: 0  shared-with-mac: []
+  ios-only callees: []
+### chapterReadVarInt64  mac_lines=121
+  mac: ulong geo::codec::chapterReadVarInt64(VMP4Chapter*, long long*)(int64_t param_1, uint64_t *param_2)
+  ios: 0x1905d449c size=372B :: geo::codec::chapterReadVarInt64(VMP4Chapter*, long long*)
+  ios named callees: 0  shared-with-mac: []
+  ios-only callees: []
+### chapterReadVarUint32  mac_lines=113
+  mac: ulong geo::codec::chapterReadVarUint32(VMP4Chapter*, unsigned int*)(int64_t param_1, uint32_t *param_2)
+  ios: 0x1905c10dc size=336B :: geo::codec::chapterReadVarUint32(VMP4Chapter*, unsigned int*)
+  ios named callees: 0  shared-with-mac: []
+  ios-only callees: []
+### chapterReadVarUint64  mac_lines=121
+  mac: ulong geo::codec::chapterReadVarUint64(VMP4Chapter*, unsigned long long*)(int64_t param_1, uint64_t *param_2)
+  ios: NOT FOUND
+### decodePointCharacteristics  mac_lines=31
+  mac: uint32_t geo::codec::decodePointCharacteristics(VMP4Tile*, unsigned short, GeoCodecsCharacteristicPoint**, unsigned long*, GeoCodecsStrokeSpecification**, unsigned long*, std::__1::unordered_map<char const*, DebugChapterInfo, std::__1::hash<char const*>, std::
+  ios: 0x1905c5f0c size=2416B :: geo::codec::decodePointCharacteristics(VMP4Tile*, unsigned short, GeoCodecsCharacteristicPoint**, unsigned long*, GeoCodecsStrokeSpecification**, unsigned long*, std::__1::unordered_map<std::__1::variant<ChapterType, DetailType>, DebugChapterInfo, std::__1::ha
+  ios named callees: 11  shared-with-mac: ['decodePointCharacteristics']
+  ios-only callees: ['BitstreamUnpack', 'allocate<GeoCodecsStrokeSpecification>', 'callocate<GeoCodecsCharacteristicPoint>', 'chapterAt', 'chapterReadVarUint32', 'deallocate<GeoCodecsCharacteristicPoint>', 'deallocate<GeoCodecsStrokeSpecification>', 'deallocate<VMP4Chapter>', 'deallocate<unsigned char>', 'instance']
+### decodePointCloud  mac_lines=353
+  mac: ulong geo::codec::decodePointCloud(VMP4Chapter*, unsigned int const&, GeoCodecsPointCloud&)
+  ios: 0x192f95ba8 size=3412B :: geo::codec::decodePointCloud(VMP4Chapter*, unsigned int const&, GeoCodecsPointCloud&)
+  ios named callees: 18  shared-with-mac: ['decode', 'instance', 'operator']
+  ios-only callees: ['ArrayBuffer ', 'IntArrayBuffer*>', 'IntArrayBuffer>', '__throw_length_error[abi:fqe220106]', '__value_func<bool ', '__value_func<void ', 'allocate<int>', 'deallocate<int>', 'logFailure', 'resize', '~Decoder', '~Delegate', '~__exception_guard_exceptions[abi:fqe220106]', '~read_lock_guard', '~vector[abi:fqe220106]']
+### decodePointVertices  mac_lines=249
+  mac: uchar * geo::codec::decodePointVertices(VMP4Chapter*)(int64_t param_1)
+  ios: NOT FOUND
+### decodeVertices  mac_lines=109
+  mac: ulong geo::codec::decodeVertices(VMP4Chapter*, GeoCodecsCurveVertexPool**, GeoCodecsVertexPool**, bool)
+  ios: 0x1905b0a1c size=1132B :: geo::codec::decodeVertices(VMP4Chapter*, GeoCodecsCurveVertexPool**, GeoCodecsVertexPool**, bool)
+  ios named callees: 2  shared-with-mac: ['chapterReadVarUint32', 'decodeVerticesAfterPreamble']
+  ios-only callees: []
+### decodeVerticesAfterPreamble  mac_lines=469
+  mac: ulong geo::codec::decodeVerticesAfterPreamble(VMP4Chapter*, VertexChapterPreamble const*, GeoCodecsCurveVertexPool**, GeoCodecsVertexPool**, bool, bool)
+  ios: 0x192f91d94 size=2180B :: geo::codec::decodeVerticesAfterPreamble(VMP4Chapter*, VertexChapterPreamble const*, GeoCodecsCurveVertexPool**, GeoCodecsVertexPool**, bool, bool)
+  ios named callees: 10  shared-with-mac: ['BitstreamUnpack', 'BitstreamUnpackSigned', 'chapterReadVarInt64', 'instance']
+  ios-only callees: ['allocate<GeoCodecsRange>', 'allocate<GeoCodecsTileCurveVertex>', 'allocate<GeoCodecsVectorTilePoint>', 'allocate<float>', 'callocate<GeoCodecsCurveVertexPool>', 'callocate<GeoCodecsVertexPool>']
+### hp_readLabel  mac_lines=60
+  mac: ulong geo::codec::hp_readLabel(GeoCodecsFeature*, VMP4Chapter*, unsigned long*, char const*, unsigned long, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios: 0x1905ac334 size=440B :: geo::codec::hp_readLabel(GeoCodecsFeature*, VMP4Chapter*, unsigned long*, char const*, unsigned long, std::__1::shared_ptr<geo::codec::VectorTile> const&)
+  ios named callees: 1  shared-with-mac: ['chapterReadVarUint32']
+  ios-only callees: []
+### i2_decodeIntCompressorArray  mac_lines=33
+  mac: uint64_t bool geo::codec::decodeIntCompressorArray<int>(VMP4Chapter*, mgcl::ints::IntDecompressor<int>*, unsigned int, unsigned int, geo::codec::FixedBuffer<int>&)
+  ios: NOT FOUND
+### i_decodeIntCompressorArray  mac_lines=28
+  mac: uint64_t bool geo::codec::decodeIntCompressorArray<int>(VMP4Chapter*, mgcl::ints::IntDecompressor<int>*, unsigned int, unsigned int, unsigned long, int*)
+  ios: NOT FOUND
+### initTile  mac_lines=133
+  mac: ?
+  ios: NOT FOUND
+### initWithVMP4  mac_lines=199
+  mac: (uint64_t param_1, ulong param_2, ulong param_3, ulong param_4, uint8_t *param_5)
+  ios: NOT FOUND
+### initWithVMP4AndLocData  mac_lines=1085
+  mac: void geo::codec::initWithVMP4AndLocData(unsigned char*, unsigned long, unsigned char const*, unsigned long, GeoCodecsTileKey const*, geo::codec::PBDataReaderInterface&, GeoCodecsVMP4DecodingOptions const&)
+  ios: 0x1905f4a7c size=9000B :: geo::codec::initWithVMP4AndLocData(unsigned char*, unsigned long, unsigned char const*, unsigned long, GeoCodecsTileKey const*, geo::codec::PBDataReader&, GeoCodecsVMP4DecodingOptions const&)
+  ios named callees: 72  shared-with-mac: ['BitstreamUnpack', '_populateTransitNodeStyleAttributes', '_postDecoding', '_readAnnotationLabels', '_readChapter3DBuildings', '_readCoastlines', '_readCompressedPolygons', '_readContourLines', '_readCoverage', '_readDaVinciAssetMetadata', '_readDaVinciBuildings', '_readDaVinciLandmarks', '_readDaVinciMetadata', '_readDaVinciTrafficSkeleton', '_readDaVinciTrafficSkeletonOld', '_readElevationRaster', '_readHillShadeRaster', '_readLabelPlacementMetadata', '_readLabels', '_readLineAttributes', '_readLineAttributesOld', '_readLines', '_readLinesExtendedChapter', '_readLiveFeatures', '_readLiveFeaturesMetadatas', '_readMaterialRasters', '_readModernBuildings', '_readPOIMzrOverrides', '_readPois', '_readPoisAddendum', '_readPolygons', '_readRegionMetadata', '_readRoadNetwork', '_readRunningTracks', '_readStorefronts', '_readStyleAttributeRasters', '_readSupplementalFeatureIDs', '_readTileReferences', '_readTransitMZROverride', '_readTransitNetwork', '_readTransitSystems', '_readVenueMZROverride', '_readVenues', 'buildingTileIntersectionInfo', 'chapterAt', 'chapterReadVarUint32', 'instance']
+  ios-only callees: ['__assign_no_alias<false>', '__assign_no_alias<true>', '__throw_length_error[abi:fqe220106]', '__throw_out_of_range[abi:fqe220106]', '_readDTMRaster', '_readDaVinci3DData', '_readDaVinciLandmarkBuildings', '_readPOIUpdates', 'allocate<char>', 'allocate<unsigned char>', 'deallocate<VMP4Chapter>', 'deallocate<VMP4IndexEntry>', 'deallocate<char>', 'deallocate<unsigned char>', 'decodeAttributeSet<GeoCodecsFeature>', 'logFailure', 'operator=[abi:fqe220106]', 'resize', 'tuple<> >', '~ChapterDecodeTimer', '~GeoCodecsFeature', '~__split_buffer', '~read_lock_guard', '~shared_ptr[abi:fqe220106]', '~vector[abi:fqe220106]']
+### initWithVMP4Lane  mac_lines=24
+  mac: int64_t -[GEOMapFeatureRunningTrackLane initWithVMP4Lane:coordinates:](
+  ios: NOT FOUND
+### initWithVMP4Track  mac_lines=123
+  mac: int64_t -[GEOMapFeatureRunningTrack initWithVMP4Track:boundingBox:](
+  ios: NOT FOUND
+### ll_decodeIntCompressorArray  mac_lines=28
+  mac: uint64_t bool geo::codec::decodeIntCompressorArray<long long>(VMP4Chapter*, mgcl::ints::IntDecompressor<long long>*, unsigned int, unsigned int, unsigned long, long long*)
+  ios: NOT FOUND
+### pointsToCoordinates  mac_lines=27
+  mac: void pointsToCoordinates(double param_1, double param_2, GEOMapRegion* param_3, std::__1::vector<gm::Matrix<unsigned int, 3, 1>, geo::StdAllocator<gm::Matrix<unsigned int, 3, 1>, geo::codec::Allocator> > const& param_4)
+  ios: NOT FOUND
+### readMaterial  mac_lines=127
+  mac: ulong geo::codec::readMaterial(VMP4Chapter*, GeoCodecsDaVinciMaterial*, bool)
+  ios: 0x192f94724 size=1348B :: geo::codec::readMaterial(VMP4Chapter*, GeoCodecsDaVinciMaterial*, bool)
+  ios named callees: 4  shared-with-mac: ['instance']
+  ios-only callees: ['allocate<unsigned char>', 'logFailure', '~read_lock_guard']
+### readTransformation  mac_lines=26
+  mac: ulong geo::codec::readTransformation(VMP4Chapter* param_1, GeoCodecsMatrix4x3* param_2)
+  ios: 0x192f94c68 size=376B :: geo::codec::readTransformation(VMP4Chapter*, GeoCodecsMatrix4x3*)
+  ios named callees: 1  shared-with-mac: ['toMatrix']
+  ios-only callees: []
+### uc_decodeIntCompressorArray  mac_lines=24
+  mac: uint64_t decodeIntCompressorArray(VMP4Chapter* chapter, mgcl::ints::IntDecompressor<unsigned char>* decompressor, unsigned int param1, unsigned int param2, unsigned long param3, unsigned char* param4)
+  ios: NOT FOUND
+### ui_decodeIntCompressorArray  mac_lines=25
+  mac: uint64_t decodeIntCompressorArray(VMP4Chapter* chapter, mgcl::ints::IntDecompressor<unsigned int>* decompressor, unsigned int param1, unsigned int param2, unsigned long param3, unsigned int* param4)
+  ios: NOT FOUND
+### ull_decodeIntCompressorArray  mac_lines=28
+  mac: uint64_t bool geo::codec::decodeIntCompressorArray<unsigned long long>(VMP4Chapter*, mgcl::ints::IntDecompressor<unsigned long long>*, unsigned int, unsigned int, unsigned long, unsigned long long*)
+  ios: NOT FOUND
+### us_decodeIntCompressorArray  mac_lines=28
+  mac: uint64_t bool geo::codec::decodeIntCompressorArray<unsigned short>(VMP4Chapter*, mgcl::ints::IntDecompressor<unsigned short>*, unsigned int, unsigned int, unsigned long, unsigned short*)
+  ios: NOT FOUND

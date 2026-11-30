@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scripts/research.py", line 275, in <module>
+    main()
+  File "/workspace/scripts/research.py", line 267, in main
+    validate(args.argument)
+  File "/workspace/scripts/research.py", line 248, in validate
+    evidence_file(command['output'])
+  File "/workspace/scripts/research.py", line 235, in evidence_file
+    raise ValueError('Missing/unsafe evidence: ' + value)
+ValueError: Missing/unsafe evidence: raw/validation.json

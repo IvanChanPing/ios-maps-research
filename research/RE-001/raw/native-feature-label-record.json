@@ -1,0 +1,103 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"evidence_id\":\"ev_842547768b0db5a46988e7a55bdc25c25f97f0a5ada1830c4ffe1d7a6a2c3821\",\"evidence_format\":2,\"subject\":{\"identity\":{\"kind\":\"file\",\"sha256\":\"c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373\",\"selection\":null,\"format\":\"mach-o\",\"architecture\":\"arm64\"},\"name\":\"GeoServices\",\"local_path\":\"/mnt/HC_Volume_105518598/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/GeoServices\"},\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.2\"},\"analysis_profile\":{\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.2\"},\"parameters\":{\"target_kind\":\"executable\",\"target_format\":\"mach-o\",\"architecture\":\"arm64\",\"available_architectures\":[\"arm64\"],\"import_mode\":\"ephemeral-source-immutable\",\"producer\":{\"rea_version\":\"6.10.1\",\"sources_sha256\":\"2acc01df6e538ba5171b72dc8d8b1752a57b3dacd670979ea84a07661bd7ef1f\"},\"annotation_policy\":\"atomic-function-entry-metadata\",\"loader_relocation_semantics\":\"volatile-unapplied-relocation-destinations\",\"no_return_repair\":\"returning-imports-decoded-return\",\"process_launch\":\"inspected-jvm-launch-support\",\"decompiler_jump_loads\":true,\"loader\":\"auto-from-header\",\"language_id\":\"auto-from-header\",\"compiler_spec_id\":\"auto-default\",\"analyzer_preset\":\"ghidra-default\",\"function_coordinate_context\":{\"kind\":\"native-function-coordinate-context-v1\",\"selected_image\":null,\"mapping_sha256\":\"55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198\"},\"owned_checkpoint\":{\"directory\":\"/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/geoservices/checkpoint/e70f20dd501c5ede7e6805f4ab177fd636b0b4559141770bb9084dcd49ef2ec6\",\"key\":\"e70f20dd501c5ede7e6805f4ab177fd636b0b4559141770bb9084dcd49ef2ec6\",\"target_sha256\":\"c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373\",\"base_profile_digest\":\"00918456b074268cb425b84c5446081331ecd041b98130236b745a82ffcbafd6\",\"state\":{\"kind\":\"initial-analysis\"}}},\"digest\":\"add68e30026dc7b0cd4ef0483d48705fd9a3bd53873ca3fb173a883f3512609b\"},\"predicate_type\":\"rea.analysis\",\"operation\":\"procedure_pseudo_code\",\"parameters\":{\"procedure\":\"0x1905ac334\"},\"caller_input_path\":\"/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/GeoServices\",\"raw_result\":null,\"normalized_result\":\"\\n/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */\\n/* geo::codec::hp_readLabel(GeoCodecsFeature*, VMP4Chapter*, unsigned long*, char const*, unsigned\\n   long, std::shared_ptr<geo::codec::VectorTile> const&) */\\n\\nundefined8\\ngeo::codec::hp_readLabel\\n          (GeoCodecsFeature *param_1,VMP4Chapter *param_2,ulong *param_3,char *param_4,ulong param_5\\n          ,shared_ptr *param_6)\\n\\n{\\n  int iVar1;\\n  ulong uVar2;\\n  undefined8 uVar3;\\n  char *pcVar4;\\n  long lVar5;\\n  ulong uVar6;\\n  uint uVar7;\\n  uint uStack_64;\\n  uint local_60;\\n  uint local_5c;\\n  char *local_58;\\n  \\n  uVar6 = *param_3;\\n  local_5c = 0;\\n  uVar2 = chapterReadVarUint32(param_2,&local_5c);\\n  if ((uVar2 & 1) == 0) {\\n    uVar3 = *_DAT_1e0186228;\\nLAB_1905ac498:\\n    func_0x0001980fd1b0(uVar3,\\\"%s:%d VMP4 Parse: Decode error here\\\\n\\\");\\n    return 0;\\n  }\\n  param_1[0x49] = SUB41(local_5c,0);\\n  *(int *)(param_1 + 0x38) = (int)*param_3;\\n  uVar7 = local_5c;\\n  if (local_5c != 0) {\\n    do {\\n      local_60 = 0;\\n      iVar1 = chapterReadVarUint32(param_2,&local_60);\\n      if (((iVar1 == 0) || (iVar1 = chapterReadVarUint32(param_2,&uStack_64), iVar1 == 0)) ||\\n         (pcVar4 = (char *)(ulong)local_60, param_4 <= pcVar4)) {\\nLAB_1905ac48c:\\n        uVar3 = *_DAT_1e0186228;\\n        goto LAB_1905ac498;\\n      }\\n      lVar5 = *(long *)param_5;\\n      if (*(ulong *)(lVar5 + 0x428) <= *param_3) goto LAB_1905ac48c;\\n      *(char **)(*(long *)(lVar5 + 0x420) + *param_3 * 0x18) = pcVar4 + *(long *)(lVar5 + 0x360);\\n      local_58 = pcVar4;\\n      lVar5 = func_0x0001980fcdb0(&local_58,*(undefined8 *)(lVar5 + 0x380),\\n                                  *(undefined8 *)(lVar5 + 0x388),0x18,findLabelLanguageLocal);\\n      if (lVar5 == 0) {\\n        uVar3 = 0;\\n      }\\n      else {\\n        uVar3 = *(undefined8 *)(lVar5 + 0x10);\\n      }\\n      lVar5 = *(long *)(*(long *)param_5 + 0x420);\\n      uVar2 = *param_3;\\n      *(undefined8 *)(lVar5 + uVar2 * 0x18 + 8) = uVar3;\\n      *param_3 = uVar2 + 1;\\n      uVar7 = uVar7 - 1;\\n    } while (uVar7 != 0);\\n    if (param_1[0x49] != (GeoCodecsFeature)0x0) {\\n      uVar3 = *(undefined8 *)(lVar5 + uVar6 * 0x18);\\n      goto LAB_1905ac398;\\n    }\\n  }\\n  uVar3 = 0;\\nLAB_1905ac398:\\n  *(undefined8 *)(param_1 + 0x10) = uVar3;\\n  return 1;\\n}\\n\\n\",\"confidence\":\"observed\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.\",\"REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.\",\"The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.\",\"Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.\",\"Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.\",\"External functions and functions without an analyzable body return null; other decompiler failures remain explicit.\",\"Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.\",\"Known provider defect ghidra-9996 (jump-table-flow-references-omitted): Ghidra 12.2 can omit jump-table flow references and emit incorrect decompiler output for clang -O0 x86-64 switches whose case labels start above zero. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/9996 is closed by c93917a622211349998f641de54cfdbe0e0e5bee, milestone 12.2.1, which is not yet released. This limitation is recorded for parsed 12.2 releases whose patch is below 12.2.1, including a zero patch and a suffix, and clears on 12.2.1. REA's verified switch lane compiles with -O2 and does not cover this shape.\",\"Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.\"],\"relationship_coverage\":null,\"locations\":[],\"evidence_links\":[]}"
+    }
+  ],
+  "structuredContent": {
+    "evidence_id": "ev_842547768b0db5a46988e7a55bdc25c25f97f0a5ada1830c4ffe1d7a6a2c3821",
+    "evidence_format": 2,
+    "subject": {
+      "identity": {
+        "kind": "file",
+        "sha256": "c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373",
+        "selection": null,
+        "format": "mach-o",
+        "architecture": "arm64"
+      },
+      "name": "GeoServices",
+      "local_path": "/mnt/HC_Volume_105518598/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/GeoServices"
+    },
+    "provider": {
+      "id": "ghidra",
+      "name": "Ghidra",
+      "version": "12.2"
+    },
+    "analysis_profile": {
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "parameters": {
+        "target_kind": "executable",
+        "target_format": "mach-o",
+        "architecture": "arm64",
+        "available_architectures": [
+          "arm64"
+        ],
+        "import_mode": "ephemeral-source-immutable",
+        "producer": {
+          "rea_version": "6.10.1",
+          "sources_sha256": "2acc01df6e538ba5171b72dc8d8b1752a57b3dacd670979ea84a07661bd7ef1f"
+        },
+        "annotation_policy": "atomic-function-entry-metadata",
+        "loader_relocation_semantics": "volatile-unapplied-relocation-destinations",
+        "no_return_repair": "returning-imports-decoded-return",
+        "process_launch": "inspected-jvm-launch-support",
+        "decompiler_jump_loads": true,
+        "loader": "auto-from-header",
+        "language_id": "auto-from-header",
+        "compiler_spec_id": "auto-default",
+        "analyzer_preset": "ghidra-default",
+        "function_coordinate_context": {
+          "kind": "native-function-coordinate-context-v1",
+          "selected_image": null,
+          "mapping_sha256": "55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198"
+        },
+        "owned_checkpoint": {
+          "directory": "/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/geoservices/checkpoint/e70f20dd501c5ede7e6805f4ab177fd636b0b4559141770bb9084dcd49ef2ec6",
+          "key": "e70f20dd501c5ede7e6805f4ab177fd636b0b4559141770bb9084dcd49ef2ec6",
+          "target_sha256": "c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373",
+          "base_profile_digest": "00918456b074268cb425b84c5446081331ecd041b98130236b745a82ffcbafd6",
+          "state": {
+            "kind": "initial-analysis"
+          }
+        }
+      },
+      "digest": "add68e30026dc7b0cd4ef0483d48705fd9a3bd53873ca3fb173a883f3512609b"
+    },
+    "predicate_type": "rea.analysis",
+    "operation": "procedure_pseudo_code",
+    "parameters": {
+      "procedure": "0x1905ac334"
+    },
+    "caller_input_path": "/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/GeoServices",
+    "raw_result": null,
+    "normalized_result": "\n/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */\n/* geo::codec::hp_readLabel(GeoCodecsFeature*, VMP4Chapter*, unsigned long*, char const*, unsigned\n   long, std::shared_ptr<geo::codec::VectorTile> const&) */\n\nundefined8\ngeo::codec::hp_readLabel\n          (GeoCodecsFeature *param_1,VMP4Chapter *param_2,ulong *param_3,char *param_4,ulong param_5\n          ,shared_ptr *param_6)\n\n{\n  int iVar1;\n  ulong uVar2;\n  undefined8 uVar3;\n  char *pcVar4;\n  long lVar5;\n  ulong uVar6;\n  uint uVar7;\n  uint uStack_64;\n  uint local_60;\n  uint local_5c;\n  char *local_58;\n  \n  uVar6 = *param_3;\n  local_5c = 0;\n  uVar2 = chapterReadVarUint32(param_2,&local_5c);\n  if ((uVar2 & 1) == 0) {\n    uVar3 = *_DAT_1e0186228;\nLAB_1905ac498:\n    func_0x0001980fd1b0(uVar3,\"%s:%d VMP4 Parse: Decode error here\\n\");\n    return 0;\n  }\n  param_1[0x49] = SUB41(local_5c,0);\n  *(int *)(param_1 + 0x38) = (int)*param_3;\n  uVar7 = local_5c;\n  if (local_5c != 0) {\n    do {\n      local_60 = 0;\n      iVar1 = chapterReadVarUint32(param_2,&local_60);\n      if (((iVar1 == 0) || (iVar1 = chapterReadVarUint32(param_2,&uStack_64), iVar1 == 0)) ||\n         (pcVar4 = (char *)(ulong)local_60, param_4 <= pcVar4)) {\nLAB_1905ac48c:\n        uVar3 = *_DAT_1e0186228;\n        goto LAB_1905ac498;\n      }\n      lVar5 = *(long *)param_5;\n      if (*(ulong *)(lVar5 + 0x428) <= *param_3) goto LAB_1905ac48c;\n      *(char **)(*(long *)(lVar5 + 0x420) + *param_3 * 0x18) = pcVar4 + *(long *)(lVar5 + 0x360);\n      local_58 = pcVar4;\n      lVar5 = func_0x0001980fcdb0(&local_58,*(undefined8 *)(lVar5 + 0x380),\n                                  *(undefined8 *)(lVar5 + 0x388),0x18,findLabelLanguageLocal);\n      if (lVar5 == 0) {\n        uVar3 = 0;\n      }\n      else {\n        uVar3 = *(undefined8 *)(lVar5 + 0x10);\n      }\n      lVar5 = *(long *)(*(long *)param_5 + 0x420);\n      uVar2 = *param_3;\n      *(undefined8 *)(lVar5 + uVar2 * 0x18 + 8) = uVar3;\n      *param_3 = uVar2 + 1;\n      uVar7 = uVar7 - 1;\n    } while (uVar7 != 0);\n    if (param_1[0x49] != (GeoCodecsFeature)0x0) {\n      uVar3 = *(undefined8 *)(lVar5 + uVar6 * 0x18);\n      goto LAB_1905ac398;\n    }\n  }\n  uVar3 = 0;\nLAB_1905ac398:\n  *(undefined8 *)(param_1 + 0x10) = uVar3;\n  return 1;\n}\n\n",
+    "confidence": "observed",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.",
+      "REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.",
+      "The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.",
+      "External functions and functions without an analyzable body return null; other decompiler failures remain explicit.",
+      "Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.",
+      "Known provider defect ghidra-9996 (jump-table-flow-references-omitted): Ghidra 12.2 can omit jump-table flow references and emit incorrect decompiler output for clang -O0 x86-64 switches whose case labels start above zero. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/9996 is closed by c93917a622211349998f641de54cfdbe0e0e5bee, milestone 12.2.1, which is not yet released. This limitation is recorded for parsed 12.2 releases whose patch is below 12.2.1, including a zero patch and a suffix, and clears on 12.2.1. REA's verified switch lane compiles with -O2 and does not cover this shape.",
+      "Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it."
+    ],
+    "relationship_coverage": null,
+    "locations": [],
+    "evidence_links": []
+  }
+}

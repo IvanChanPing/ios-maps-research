@@ -1,0 +1,11 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39",
+  "missing_host_tools": [],
+  "restored_tools": {
+    "bin/ipsw": "/workspace/.research/toolchain/bin/ipsw",
+    "node/bin/node": "/workspace/.research/toolchain/node/bin/node",
+    "jdk/bin/java": "/workspace/.research/toolchain/jdk/bin/java",
+    "ghidra/support/analyzeHeadless": "/workspace/.research/toolchain/ghidra/support/analyzeHeadless"
+  }
+}

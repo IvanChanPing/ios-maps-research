@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/scripts/smoke_xy.py", line 58, in <module>
+    build.check_returncode()
+  File "/usr/lib/python3.12/subprocess.py", line 502, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '['c++', '-std=c++17', '-O2', '/workspace/.research/project/renderer-core/native_tile.cpp', '/workspace/.research/project/renderer-core/inspect_xy.cpp', '-o', '/workspace/.work/smoke/inspect_xy']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/workspace/scripts/research.py", line 275, in <module>
+    main()
+  File "/workspace/scripts/research.py", line 269, in main
+    subprocess.run([sys.executable, str(ROOT / 'scripts/smoke_xy.py')], check=True)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '/workspace/scripts/smoke_xy.py']' returned non-zero exit status 1.

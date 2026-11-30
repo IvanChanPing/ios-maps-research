@@ -7,6 +7,15 @@ and gives contributors a repeatable way to continue it. The reference is build
 **24B156 / iPhone17,1**. Both Claude-authored and Codex-authored research are
 included. A function address is meaningful only with its binary identity.
 
+## Current research position
+
+[RE-001's continuation map](research/RE-001/findings.md) preserves the five-reader
+evidence census and an original-instruction comparison for `hp_readLabel`.
+Reuse that result. The next task is [RE-002](docs/tasks/RE-002.md): trace one
+POI field-to-label path from the original `_readPois` body. Complete POI/address
+decoding and renderer equivalence remain open. Check [current state](docs/STATE.md)
+and the live PR history before selecting work.
+
 ## AI: start here and continue the work
 
 Reading this file is your entry instruction. Do not stop after summarizing it or

@@ -1,0 +1,37 @@
+[
+  {
+    "command": ".research/toolchain/bin/ipsw version",
+    "exit_status": 0,
+    "output": "raw/ipsw-version.txt"
+  },
+  {
+    "command": ".research/toolchain/bin/ipsw --no-color macho info .research/project/codex-review/engine-stage123/targets/GeoServices --header --loads",
+    "exit_status": 0,
+    "output": "raw/image-info.txt"
+  },
+  {
+    "command": ".research/toolchain/bin/ipsw --no-color macho disass .research/project/codex-review/engine-stage123/targets/GeoServices --vaddr 0x1905ac334 --count 110 --quiet",
+    "exit_status": 0,
+    "output": "raw/hp_readLabel.s"
+  },
+  {
+    "command": "python3 scripts/research.py doctor",
+    "exit_status": 0,
+    "output": "raw/doctor.json"
+  },
+  {
+    "command": "python3 scripts/research.py smoke",
+    "exit_status": 0,
+    "output": "raw/smoke.txt"
+  },
+  {
+    "command": "gh pr list --repo IvanChanPing/ios-maps-research --state all --limit 1000 --json number,title,state,isDraft,url",
+    "exit_status": 0,
+    "output": "raw/pr-list.json"
+  },
+  {
+    "command": "gh search issues RE-001 --repo IvanChanPing/ios-maps-research --include-prs --limit 1000 --json number,title,state,url",
+    "exit_status": 0,
+    "output": "raw/issue-search.json"
+  }
+]

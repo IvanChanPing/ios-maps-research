@@ -1,0 +1,42 @@
+[
+  {
+    "path": ".research/project/codex-review/engine-stage123/targets/GeoServices",
+    "bytes": 75415824,
+    "sha256": "c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373"
+  },
+  {
+    "path": ".research/toolchain/bin/ipsw",
+    "bytes": 91669528,
+    "sha256": "fa70848df4d6c7dcba34cac7bc0fbca365fdb07e0803aca19208d8276a912473"
+  },
+  {
+    "path": ".research/project/codex-review/engine-stage123/geoservices/evidence/native-feature-label-record.json",
+    "bytes": 15619,
+    "sha256": "287dd8056cbab9ddd412649306c8582f7bc70595e30a0e056c86adca7826ad6f"
+  },
+  {
+    "path": ".research/scratch/claude/ev-native-feature-label-record-0.c",
+    "bytes": 2247,
+    "sha256": "eb4306df62b0cfe2f2ac4fdd796036d8f90cd680602dcf9bf91eb885794a83f6"
+  },
+  {
+    "path": ".research/scratch/claude/readPois.s",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": ".research/scratch/claude/readPois.err",
+    "bytes": 14232,
+    "sha256": "0d2348667d0aeea8205f2195d9331eba038a68c2e2657cee65b4906a37c9412e"
+  },
+  {
+    "path": ".research/scratch/claude/fetchlab/s13z16.bin",
+    "bytes": 10007,
+    "sha256": "a246e786f3051736ff8d5a011981a7f93018ac15ba88e93c5f00e49a3306f215"
+  },
+  {
+    "path": ".research/comparisons/vmp4cmp/cmp.out",
+    "bytes": 48641,
+    "sha256": "0ec6e9d1ac71890acf0cf5441a79f9bbc8bffd3a1063613e03d10bb6d85a1cd6"
+  }
+]

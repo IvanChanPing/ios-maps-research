@@ -12,6 +12,10 @@ early. Check the issue's current owner and related drafts before beginning. If
 someone else owns overlapping work, choose another task or arrange an explicit
 handover in that issue. Do not assume an old timestamp means the worker is dead.
 
+If `IOSMAPS_EVALUATION_READONLY=1` is explicitly set, follow the
+[evaluation protocol](EVALUATION.md): inspect live PRs, but record your scope and
+PR body locally without external claims or writes. This is not a live PR pass.
+
 Use `research/TASK-ID/` on your contribution branch for the durable task record.
 Copy [the contribution template](../templates/contribution.md) into it. Retain
 the exact base commit and target hashes. The branch's record describes pending

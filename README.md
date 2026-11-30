@@ -76,6 +76,11 @@ Runtime caches, credentials and live process/socket state are not research input
 
 ## All instruction routes
 
+[Model trials and test evidence](docs/TEST_RESULTS.md) record exact revisions,
+failures and limitations. Sol 6, Sol 6.1 and Sol 5.6 produced local contribution
+packages. Terra completed with explicit high effort after incomplete default
+trials. Claude testing is pending. These results do not replace PR review.
+
 [Documentation index](docs/INDEX.md) lists every operational document, its trigger,
 and its next destination. [Legacy notes](docs/PRIOR_WORK.md#historical-notes) and
 full decompilation outputs are linked there. The index is navigation, not a

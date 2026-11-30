@@ -22,6 +22,7 @@ links into the full preserved research. No chat history is required.
 | [Existing function oracles](ORACLES.md) | Replaying a preserved decoder comparison | Evidence/review |
 | [Retained REA session](REA_SESSION.md) | Continuing native decompilation with REA | Evidence/recovery |
 | [Evaluation protocol](EVALUATION.md) | Explicit isolated evaluation environment | Workflow/submission |
+| [Model test results](TEST_RESULTS.md) | Choosing a tested model or auditing the handoff | Evaluation/workflow |
 | [Contribution template](../templates/contribution.md) | Starting a work unit | Evidence |
 | [Verification template](../templates/verification.json) | Recording commands and criteria | Evidence/submission |
 | [Review template](../templates/review.md) | Independent AI review | Integration |

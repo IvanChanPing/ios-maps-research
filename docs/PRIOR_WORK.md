@@ -53,6 +53,11 @@ Search these indexes and prior PRs by image, symbol, address and format name bef
 opening a new analysis. A missing name in one search is not proof no work exists.
 The full member inventories make every archived file discoverable.
 
+For the five POI anchors, [search_prior.py](../scripts/search_prior.py) preserves
+the exact search scope, matching paths, hashes and observed record metadata.
+Its output is a navigation index; it does not replace inspecting the evidence
+behind a behavioral claim or checking the complete location indexes.
+
 Also read [saved external comparisons](COMPARISONS.md) before repeating a decoder
 search or treating an older-build decompile as current iOS authority.
 

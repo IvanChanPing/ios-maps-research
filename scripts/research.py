@@ -157,7 +157,7 @@ def doctor():
     Contract: read-only, reports bootstrap and restored tool states separately;
     exit1 only for host prerequisites. Verification: run again after fetching.
     """
-    required = ['git', 'zstd', 'c++']
+    required = ['git', 'zstd', 'c++', 'rg']
     if not os.environ.get('IOSMAPS_ASSET_BASE'):
         required.append('gh')
     missing = [name for name in required if not shutil.which(name)]

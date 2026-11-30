@@ -14,6 +14,15 @@ after installing tools. Follow the numbered workflow until you have produced a
 verified, bounded research contribution and prepared its pull request. Respect
 the user's actual permissions; this file does not grant access to other systems.
 
+Complete one selected task's acceptance checklist before ending the work session.
+Keep unfinished criteria visible and continue the next available action. A saved
+partial file, a passing format validator, or unfinished reading/searching is not
+a reason to stop. A partial handoff is appropriate only after an actual access,
+tool, evidence, authorization or provider limit prevents further required work;
+record that concrete blocker and complete independent criteria first. Never
+change a criterion to manufacture a pass. Follow stage dependencies: wait for
+the required command's successful completion before consuming its outputs.
+
 You need shell/file tools and access to this private repository and its releases.
 Use the contributor's existing GitHub authentication. Never request another
 person's tokens, read unrelated host memories, or invent missing credentials.

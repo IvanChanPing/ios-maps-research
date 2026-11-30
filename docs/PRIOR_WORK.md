@@ -18,7 +18,10 @@ SHA-256 values, plus explicit exclusions. Fetch with
 
 ## Historical notes
 
-After fetching research, read these actual restored files:
+After fetching research, use this complete historical-document catalog. Read the
+selected task's required sources and relevant dependencies in full; each task
+specifies its reading scope. Do not confuse access to the whole archive with a
+requirement to read unrelated UI/build history for every function question:
 
 1. `project/docs/IOSMAPS_ENGINE_LOCATIONS.md` — complete identities, scope,
    address conventions, resource inventory and limitations.

@@ -2,6 +2,9 @@
 
 First follow [WORKFLOW.md](WORKFLOW.md) and inspect live PRs. This list records
 accepted main-branch tasks; an open PR may contain newer pending work.
+**A Ready row is not a free-work claim.** Live open/draft PR coverage takes
+precedence for duplicate avoidance. Skip submitted or active work before choosing
+a task; acceptance-dependent follow-ups remain waiting until the prerequisite merges.
 
 | Task | Question | Prerequisite | State |
 |---|---|---|---|

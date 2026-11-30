@@ -8,6 +8,8 @@ instructions are reachable through [docs/INDEX.md](docs/INDEX.md).
 2. Read the current state, task and existing evidence before investigating.
    Search open, draft, merged and closed PRs, including review discussions, before
    repeating work. Record queries, checked PRs and their relevant conclusions.
+   Open/draft PR coverage counts as existing work to skip before merge; keep its
+   pending status explicit. Main's task table does not override live PR progress.
 3. Work on one bounded question. Reuse existing tools and decompiles. New exports
    must add missing information or state the exact reason re-export was necessary.
 4. Keep original bytes and raw decompiler output separate from annotations,
@@ -29,6 +31,8 @@ instructions are reachable through [docs/INDEX.md](docs/INDEX.md).
 10. Submit using [SUBMIT.md](docs/SUBMIT.md). Review is performed by an independent
     AI under [REVIEWING.md](docs/REVIEWING.md), using rules from the base revision.
     Do not approve your own contribution or alter its effective review rules.
+    Contributors hand off a discoverable PR; a separate maintainer AI performs
+    periodic review and integration. Do not wait for merging to publish progress.
 
 No arbitrary word limit applies to findings. Preserve all load-bearing reasoning
 and evidence; avoid duplicate narration. Do not invent behavior to fill a gap.

@@ -1,0 +1,26 @@
+# Bounded intake decision
+
+Recorded: 2026-11-30 19:24 UTC. This is selection only; no research claim or external write.
+
+## Starting state and search coverage
+
+- Local checkout: `main` at `e64cce2232ff205b944b11098371a34a323d2105`, clean before this note. `origin/main` and the live GitHub `main` branch report the same commit.
+- Read `README.md`, `AGENTS.md`, `docs/INDEX.md`, `docs/STATE.md`, `docs/WORKFLOW.md`, `docs/TASKS.md`, `docs/PRIOR_WORK.md`, `docs/COMPARISONS.md`, `docs/EVIDENCE.md`, `docs/EVALUATION.md`, and all three task definitions. This intake stops at README step 2 by the user's explicit instruction. `IOSMAPS_EVALUATION_READONLY=1` is set.
+- Query: `gh pr list --repo IvanChanPing/ios-maps-research --state all --limit 1000 --json number,title,state,isDraft,url,headRefName,headRefOid,author,createdAt,updatedAt,mergedAt,closedAt,body`. Retrieved **1 PR**, below the 1000-result limit: [#2](https://github.com/IvanChanPing/ios-maps-research/pull/2), open, non-draft, head `d0a681566602a4a8c034094ae05c09089059b245`. This covers the returned open, draft, merged, and closed PR set; no further PR page was needed.
+- Query: `gh issue list --repo IvanChanPing/ios-maps-research --state all --limit 1000 --json number,title,state,url,assignees,body,updatedAt`. Retrieved **1 issue**, [#1](https://github.com/IvanChanPing/ios-maps-research/issues/1), open and concerning RE-001 review/publication. No RE-003 issue was listed.
+- Searched issues including PRs with `gh search issues TERM --repo IvanChanPing/ios-maps-research --include-prs --limit 1000 --json number,title,state,url` for `RE-001`, `RE-002`, `RE-003`, `lane`, `texture`, `VectorKit`, `GeoServices`, `hp_readLabel`, `_readPois`, and `0x1905c95f4`. Results respectively: 2, 2, 1, 1, 1, 0, 1, 2, 1, 1; every result was #1 or #2.
+- Searched PRs with `gh search prs TERM --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url` for `RE-003`, `lane`, `texture`, `VectorKit`, `_readLabels`, `_readPoisAddendum`, `decodeLocalizations`, `0x192f9a70c`, `0x192f9bcfc`, and `0x192f9748c`. Results respectively: 1, 1, 1, 0, 1, 0, 0, 0, 0, 0; all hits were #2. Search indexing missed some terms present in #2, so the complete all-state PR list and inspected body/files control the overlap decision.
+
+## PR and review inspection
+
+Read #2's latest body, current-head `research/RE-001/task.md`, `findings.md`, `verification.json`, `proposed-state.md`, and changed-file list. Checked `gh pr view 2` reviews/comments, `/pulls/2/reviews`, `/pulls/2/comments`, `/issues/2/comments`, and `/issues/1/comments`: **0 reviews and 0 comments** in each relevant discussion set. The latest head is the SHA above; base is `af7be911cc066abcbaeaff827a314bcf11e79ad1`. The PR is submitted for independent review and is **pending, not accepted or merged**. Its owner is `IvanChanPing` on GitHub; its handoff attributes the bounded research to an isolated Sol 6.1 author and leaves unrelated lane work unclaimed.
+
+Reuse/skip from #2: the RE-001 five-anchor existing-evidence census, saved same-image `hp_readLabel` body and 110-instruction comparison, localization callback identification, image identity, raw receipts, and ordered POI continuation. Current `_readPois` and `_readLabels` owning-body linkage, effective helper arguments, POI field mapping, full labels and addresses remain unresolved; this does not make RE-001 free to duplicate. #2's `README.md`, `docs/STATE.md`, and `docs/TASKS.md` changes are pending proposals, not accepted main state. RE-002 requires accepted RE-001 findings and is therefore waiting. Issue #1 concerns reviewing #2, not a lane claim.
+
+## Selection
+
+Select **RE-003, one unresolved lane pattern's resource lookup and original sampling inputs**, as the next eligible independent research scope. Its lane/VectorKit resource path does not overlap #2's GeoServices POI reader contribution. Bound the future work to one pattern identifier established from the full later lane handoff and preserved evidence; do not assume a filename or visual appearance proves the draw path. Follow RE-003 C1–C5, including exact 24B156 / iPhone17,1 VectorKit and resource/tile identities, candidate counts, original lookup path, sampling units/order, and a portable check. The specific pattern identifier cannot be responsibly fixed at intake because the required lane handoff and packs are not present locally. The first future action is to restore only the required published evidence, read the full later lane entries and related saved VectorKit/manifest evidence, then name one unresolved pattern before any new export. Recheck live claims immediately before starting that work.
+
+## Stop point and failed route
+
+Stopped after selection as requested. `.research/` is absent; no packs were downloaded, no doctor/smoke/decompilation run, and no issue, PR, review, or merge was created. `git fetch origin pull/2/head` failed with `CONNECT tunnel failed, response 403`; GitHub CLI API access succeeded, so the current-head branch files were read through `gh api repos/IvanChanPing/ios-maps-research/contents/...?...ref=d0a681566602a4a8c034094ae05c09089059b245` and decoded locally. This fetch failure did not block intake. Next dependency for actual RE-003 research is the preserved lane evidence; no task acceptance criterion was attempted in this intake.

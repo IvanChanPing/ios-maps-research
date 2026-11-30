@@ -15,8 +15,15 @@ Read [EVIDENCE](EVIDENCE.md), [WORKFLOW](WORKFLOW.md) and
 6. Push the contribution branch and open/update its draft PR against `main`.
    Title: `[TASK-ID] <specific research result>`. Body must name the exact submitted
    commit and link the issue and evidence. Use `gh pr create --body-file ...`.
-7. Request independent AI review through the repository's configured reviewer or
-   give another AI the PR URL and [REVIEWING](REVIEWING.md). Do not self-approve.
+7. Fill the PR's **Progress for the next AI** section: what must not be repeated,
+   unfinished scope, exact next action, ownership/handover, dependencies and status.
+   Keep this section current after each meaningful update so unmerged work is
+   immediately reusable and discoverable.
+8. Once the bounded contribution and checks are complete, mark the PR ready for
+   review (`gh pr ready NUMBER`). Leave incomplete work as a draft with explicit
+   gaps. Hand off the PR URL; this completes the contributor's current unit.
+   The maintainer AI periodically follows [REVIEWING](REVIEWING.md). Contributors
+   neither self-approve nor wait for a merge; respond on the same PR when asked.
 
 A contributor without push rights uses the repository's permitted fork/branch
 route. If GitHub permissions prevent submission, preserve the complete branch

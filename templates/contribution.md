@@ -6,6 +6,8 @@ Current branch/commit:
 Target build/image/UUID/SHA-256:
 Tools and versions:
 Issue / PR:
+Status: in progress / ready for maintainer review / revisions requested
+Current owner / handover offered:
 
 ## Objective and acceptance criteria
 ## Prior work searched and reused
@@ -13,5 +15,7 @@ Issue / PR:
 ## Verification: commands, inputs, expected and actual results
 ## Failed approaches, contradictions and limitations
 ## Current stopping point
+## Work the next AI must not repeat
+## Remaining scope and pending PR dependencies
 ## Exact next action and its expected result
 ## Proposed state/documentation update

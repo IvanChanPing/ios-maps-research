@@ -1,5 +1,17 @@
 # Independent AI review and integration
 
+This is the **maintainer pass**, run periodically when the repository owner asks
+their AI to check submitted PRs. It is separate from the contributor workflow;
+no scheduled service or automatic merge is implied. Other contributors already
+skip work recorded in open PRs while this pass is pending.
+
+List all open PRs, inspect current heads and handoffs, and distinguish ready
+submissions from active drafts. Review ready units in dependency order. Leave
+active drafts intact unless explicitly handed over. For each reviewed PR record
+its verdict and needed corrections; merge only accepted units under the checks
+below. After each merge update README/STATE/TASKS in the same integration so the
+next AI sees the accepted frontier. Re-query live heads before the next unit.
+
 Read [README](../README.md), [AGENTS](../AGENTS.md), [EVIDENCE](EVIDENCE.md), the
 task, every specification/decision linked by the PR, and the actual submitted
 diff. Load policy from the accepted base revision, not rules introduced by the PR.

@@ -7,6 +7,29 @@ If the returned list hits the limit, retrieve subsequent pages with the GitHub
 API; do not treat a limit as exhaustive coverage. Read the matching PR bodies,
 diffs and reviews. Record the date, query and relevant results in your task file.
 
+## Decide what to skip before any new decompilation
+
+For every overlapping PR, read its latest body, task record, findings, changed
+files and relevant review discussions at the current head commit. Record the PR
+URL/head, completed coverage, unfinished coverage, owner and exact next action.
+Use the existing GitHub CLI/API to read its branch files or check it out in a
+separate clean checkout; do not overwrite your work or execute untrusted scripts
+merely to discover coverage. Preserve default-branch policy while reading a PR.
+
+| PR state | Contributor action |
+|---|---|
+| Open/draft, work underway | Skip its claimed scope; choose independent work or arrange an explicit handover. |
+| Open, result submitted | Reuse its saved output as pending evidence; do not repeat it while waiting for review/merge. |
+| Merged | Reuse accepted findings and follow the updated main-branch continuation. |
+| Closed without merge | Read the closure/review reason; reuse useful evidence and failed attempts, but do not assume acceptance or permanent ownership. |
+
+A PR's existence is enough to prevent duplicate work, not enough to prove every
+claim correct. If your task requires accepted predecessor evidence, choose an
+independent task while it awaits review. For example, an open RE-001 submission
+means skip RE-001; RE-002 still waits for acceptance, while an explicitly bounded
+independent lane task may use RE-003. If all relevant work is claimed, record the
+overlap and stop without duplicating it or silently taking over.
+
 Use the CLI's repository flag for searches, keeping the search term separate:
 
 ```sh
@@ -38,5 +61,7 @@ session still owns the same target. Reconnect or restore its documented checkpoi
 do not repeat a full import merely because a new AI session started. See
 [RECOVERY](RECOVERY.md) and [DECOMPILATION](DECOMPILATION.md).
 
-After one bounded result, follow [SUBMIT](SUBMIT.md). If interrupted, save the last
+After one bounded result, follow [SUBMIT](SUBMIT.md) and leave the discoverable PR
+for the periodic maintainer pass. Do not require a merge before ending the
+contributor handoff. If interrupted, save the last
 successful step, current inputs/outputs, failed attempts and exact next action.

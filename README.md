@@ -7,6 +7,19 @@ and gives contributors a repeatable way to continue it. The reference is build
 **24B156 / iPhone17,1**. Both Claude-authored and Codex-authored research are
 included. A function address is meaningful only with its binary identity.
 
+## Shared progress includes unmerged PRs
+
+**Check the live pull requests before starting research.** Main records accepted
+work; open and draft PRs record work already done or underway. Read their current
+handoffs and skip overlapping work even when it has not merged. Never interpret
+an unchanged task table as permission to repeat a result already in a PR.
+
+Your contributor job is to continue one unclaimed question and publish a complete
+PR handoff. Our maintainer AI checks submitted PRs periodically, independently
+reviews them, and merges accepted evidence together with README/state updates.
+You do not need to wait for a merge or perform that maintainer pass yourself.
+Pending results remain identified as pending when reused. See [work selection](docs/WORKFLOW.md).
+
 ## Current research position
 
 [RE-001's continuation map](research/RE-001/findings.md) preserves the five-reader
@@ -39,13 +52,18 @@ person's tokens, read unrelated host memories, or invent missing credentials.
 | Step | Required reading/action | Completion check | Continue to |
 |---|---|---|---|
 | 1 | Read [AGENTS.md](AGENTS.md) and [research state](docs/STATE.md) completely | Know the goal, accepted evidence and active gaps | Step 2 |
-| 2 | Follow [setup](docs/SETUP.md), including its tool/reference links | `python3 scripts/research.py doctor` succeeds | Step 3 |
-| 3 | Fetch the evidence packs and follow [preserved work](docs/PRIOR_WORK.md) | Required pack hashes and member hashes match | Step 4 |
-| 4 | Run `python3 scripts/research.py smoke` | Real retained XY fixtures reproduce; save the receipt | Step 5 |
-| 5 | Follow [work selection](docs/WORKFLOW.md), search previous PRs and read [task index](docs/TASKS.md) | No unhandled overlapping work; task and input identity recorded | Step 6 |
+| 2 | Follow [work selection](docs/WORKFLOW.md), inspect live PR handoffs and read [task index](docs/TASKS.md) | Record existing coverage to skip; select a non-overlapping task | Step 3 |
+| 3 | Follow [setup](docs/SETUP.md), including its tool/reference links | `python3 scripts/research.py doctor` succeeds | Step 4 |
+| 4 | Fetch required evidence packs and follow [preserved work](docs/PRIOR_WORK.md) | Required pack hashes and member hashes match | Step 5 |
+| 5 | Run `python3 scripts/research.py smoke` | Real retained XY fixtures reproduce; save the receipt | Step 6 |
 | 6 | Read the selected task's complete instructions and linked source evidence; follow [decompilation method](docs/DECOMPILATION.md) | New findings have original-source evidence and clear limits | Step 7 |
 | 7 | Follow [submission](docs/SUBMIT.md) and use [the PR template](.github/pull_request_template.md) | A portable contribution directory and PR body pass validation | Step 8 |
-| 8 | Follow [AI review and integration](docs/REVIEWING.md) | Respond to review, preserve exact stopping point; accepted changes update state | Next ready task |
+| 8 | Publish the current coverage, remaining work and exact next action in the PR | Contribution is discoverable before merge; leave it for the periodic maintainer pass | Contributor handoff complete |
+
+If GitHub tooling is missing at step 2, use [setup](docs/SETUP.md) to restore
+access, then return to the PR check before decompilation. Respond to later review
+on the same PR. [AI review and integration](docs/REVIEWING.md) is the separate
+maintainer procedure, not a prerequisite for another AI to avoid duplicate work.
 
 If a step fails, use [recovery](docs/RECOVERY.md). Record the exact error and the
 last completed stage. Do not mark a skipped, truncated or unavailable check as
@@ -66,6 +84,11 @@ Large material is in private release packs, not discarded to make Git smaller.
 Runtime caches, credentials and live process/socket state are not research inputs.
 
 ## All instruction routes
+
+[Model trials and test evidence](docs/TEST_RESULTS.md) record exact revisions,
+failures and limitations. Sol 6, Sol 6.1 and Sol 5.6 produced local contribution
+packages. Terra completed with explicit high effort after incomplete default
+trials. Claude testing is pending. These results do not replace PR review.
 
 [Documentation index](docs/INDEX.md) lists every operational document, its trigger,
 and its next destination. [Legacy notes](docs/PRIOR_WORK.md#historical-notes) and

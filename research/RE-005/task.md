@@ -24,7 +24,7 @@ splat ordering as remaining; RE-005 does not claim that. Reused: `-[VKDebugSetti
 (`claude-dbg-init-20261201.json`, same evidence file as RE-004, not re-exported).
 
 ## Original evidence and new findings
-See [findings.md](findings.md) (claims RE-005-C1..C10).
+See [findings.md](findings.md) (claims RE-005-C1..C17).
 
 ## Verification: commands, inputs, expected and actual results
 See verification.json and outputs/. `scripts/extract_pseudo.py` regenerates the pseudocode files cited by line number.
@@ -44,13 +44,14 @@ Exports and analysis of 0x1b6c16cc0, 0x1b6fbfaf8, 0x1b6fbf2c4, 0x1b7448fe0, 0x1b
 VKDebugSettings getters 0x1b7274f2c/0x1b7274f3c and ivar read 0x1ec685e34 (all in raw/rea).
 
 ## Remaining scope and pending PR dependencies
-No dependencies. Remaining: read raw/rea `claude-fly-addfallback` (0x1b744b330), `claude-fly-complete-run` (0x1b7450f54),
-`claude-fly-resstore-updatets`, `claude-fly-resstore-purge`, `claude-fly-resmgr-cleanup`, `claude-fly-resmgr-finishbatch`,
-`claude-fly-fetcher-cancelled` for C4; resolve the meaning of the camera fields in C4's formula; resolve selector stubs.
+No dependencies. Remaining: names of the selection-context camera fields (+0x170/+0x178/+0x3c8/+0x498..+0x538);
+selector stubs 0x1b8100100/0x1b81000f0; constants 0x37/0x14 at addFallbackData vtable +0x1f8; tile-bound LRU capacity;
+who triggers ResourceFetcher cancellation; C5 numeric replay.
 
 ## Exact next action and its expected result
-Read `claude-fly-addfallback.c` fully (extract with scripts/extract_pseudo.py); expected: the ancestor stand-in search
-depth/limit and when the fallback is dropped (per child or when all children are ready).
+Decompile the writer of selection-context +0x3c8 / +0x170 / +0x178 (callers of `FlyoverSelectionContext` construction in
+`FlyoverTileDataRequester::requestDataKeys`); expected: these are viewport height / focal scale terms, which then allows
+a numeric C5 replay of the LOD rule on one camera pose.
 
 ## Proposed state/documentation update
 TASKS.md: add RE-005 row (included). STATE.md: add "Flyover tile selection/LOD (RE-005, pending review)" under existing research.

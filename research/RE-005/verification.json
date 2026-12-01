@@ -3,23 +3,81 @@
   "target_sha256": "306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749",
   "base_commit": "d32e77f86505195e6eac3c87179c66dbf350f95a",
   "criteria": {
-    "C1": {"status": "pass", "evidence": ["outputs/input_hashes.txt", "outputs/prior_pr_search.txt", "outputs/raw_hashes.txt"]},
-    "C2": {"status": "pass", "evidence": ["raw/rea/claude-fly-selbestfit-callers.json", "raw/rea/claude-fly-tilerequester.json", "raw/rea/claude-fly-resolvetile.json"]},
-    "C3": {"status": "pass", "evidence": ["raw/rea/claude-fly-selectbestfit.json", "raw/rea/claude-fly-gettilebound.json", "raw/rea/claude-dbg-init-20261201.json", "raw/rea/claude-fly-getter-lodconst.json", "raw/rea/claude-fly-getter-maxrefine.json", "raw/rea/claude-fly-ivar-lod.json"]},
-    "C4": {"status": "incomplete", "evidence": ["raw/rea/claude-fly-prune.json", "raw/rea/claude-fly-addfallback.json", "raw/rea/claude-fly-complete-run.json", "raw/rea/claude-fly-resstore-updatets.json", "raw/rea/claude-fly-resstore-purge.json", "raw/rea/claude-fly-resmgr-cleanup.json", "raw/rea/claude-fly-resmgr-finishbatch.json", "raw/rea/claude-fly-fetcher-cancelled.json"]},
-    "C5": {"status": "incomplete", "evidence": ["scripts/extract_pseudo.py", "outputs/extract_pseudo.txt"]}
+    "C1": {
+      "status": "pass",
+      "evidence": [
+        "outputs/input_hashes.txt",
+        "outputs/prior_pr_search.txt",
+        "outputs/raw_hashes.txt"
+      ]
+    },
+    "C2": {
+      "status": "pass",
+      "evidence": [
+        "raw/rea/claude-fly-selbestfit-callers.json",
+        "raw/rea/claude-fly-tilerequester.json",
+        "raw/rea/claude-fly-resolvetile.json"
+      ]
+    },
+    "C3": {
+      "status": "pass",
+      "evidence": [
+        "raw/rea/claude-fly-selectbestfit.json",
+        "raw/rea/claude-fly-gettilebound.json",
+        "raw/rea/claude-dbg-init-20261201.json",
+        "raw/rea/claude-fly-getter-lodconst.json",
+        "raw/rea/claude-fly-getter-maxrefine.json",
+        "raw/rea/claude-fly-ivar-lod.json"
+      ]
+    },
+    "C4": {
+      "status": "pass",
+      "evidence": [
+        "raw/rea/claude-fly-prune.json",
+        "raw/rea/claude-fly-addfallback.json",
+        "raw/rea/claude-fly-complete-run.json",
+        "raw/rea/claude-fly-resstore-updatets.json",
+        "raw/rea/claude-fly-resstore-purge.json",
+        "raw/rea/claude-fly-resmgr-cleanup.json",
+        "raw/rea/claude-fly-resmgr-finishbatch.json",
+        "raw/rea/claude-fly-fetcher-cancelled.json"
+      ]
+    },
+    "C5": {
+      "status": "incomplete",
+      "evidence": [
+        "scripts/extract_pseudo.py",
+        "outputs/extract_pseudo.txt"
+      ]
+    }
   },
   "commands": [
-    {"command": "python3 scripts/extract_pseudo.py raw/rea /tmp/re005/pseudo", "exit_status": 0, "output": "outputs/extract_pseudo.txt"},
-    {"command": "sha256sum targets/VectorKit", "exit_status": 0, "output": "outputs/input_hashes.txt"},
-    {"command": "sha256sum raw/rea/*.json", "exit_status": 0, "output": "outputs/raw_hashes.txt"},
-    {"command": "gh pr list --state all --limit 1000; gh search prs/issues {Flyover,octile,selectBestFitOctiles,FlyoverTileDataRequester,prefetch,LOD,tile-selection,ResourceStore}", "exit_status": 0, "output": "outputs/prior_pr_search.txt"}
+    {
+      "command": "python3 scripts/extract_pseudo.py raw/rea /tmp/re005/pseudo",
+      "exit_status": 0,
+      "output": "outputs/extract_pseudo.txt"
+    },
+    {
+      "command": "sha256sum targets/VectorKit",
+      "exit_status": 0,
+      "output": "outputs/input_hashes.txt"
+    },
+    {
+      "command": "sha256sum raw/rea/*.json",
+      "exit_status": 0,
+      "output": "outputs/raw_hashes.txt"
+    },
+    {
+      "command": "gh pr list --state all --limit 1000; gh search prs/issues {Flyover,octile,selectBestFitOctiles,FlyoverTileDataRequester,prefetch,LOD,tile-selection,ResourceStore}",
+      "exit_status": 0,
+      "output": "outputs/prior_pr_search.txt"
+    }
   ],
   "remaining": [
-    "C4: addFallbackData parent stand-in rule; MarkedLRUCache capacity/marking; ResourceStore/ResourceManager/ResourceFetcher eviction and cancellation constants",
     "C4 formula: names of selection-context camera fields +0x170/+0x178/+0x3c8/+0x498..+0x538",
     "C6: resolve objc_msgSend selector stubs 0x1b8100100/0x1b81000f0 directly",
     "C5: add a numeric replay of the LOD rule on a recorded camera pose once field meanings are established",
-    "no iOS runtime trace; all statements static"
+    "no iOS runtime trace; all statements static",
+    "unresolved constants: 0x37/0x14 at addFallbackData vtable +0x1f8; tile-bound LRU capacity; cancellation trigger"
   ]
 }

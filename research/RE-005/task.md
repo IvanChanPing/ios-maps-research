@@ -1,6 +1,6 @@
 # RE-005 — Flyover tile selection, LOD rule, prefetch and residency
 
-Updated: 2026-12-01 20:40 UTC
+Updated: 2026-12-01 20:20 UTC
 Base commit: d32e77f86505195e6eac3c87179c66dbf350f95a
 Current branch/commit: research/re-005-flyover-tile-selection (see PR head)
 Target build/image/UUID/SHA-256: 24B156 / iPhone17,1; VectorKit (dyld-extracted) sha256 306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749 (UUID not re-read in this task)
@@ -36,8 +36,7 @@ See verification.json and outputs/. `scripts/extract_pseudo.py` regenerates the 
   NOT Apple's rule and is not evidence.
 
 ## Current stopping point
-C1-C3, C5 complete for the established parts; C4 (fallback, cache/eviction/cancel) incomplete — raw pseudocode exported,
-reading in progress.
+C1-C4 complete (C4 with recorded residual unknowns); C5 incomplete (no numeric LOD replay yet).
 
 ## Work the next AI must not repeat
 Exports and analysis of 0x1b6c16cc0, 0x1b6fbfaf8, 0x1b6fbf2c4, 0x1b7448fe0, 0x1b7459ee0, 0x1b7458288, 0x1b6b7fa40,

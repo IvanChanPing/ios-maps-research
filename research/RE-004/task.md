@@ -1,6 +1,6 @@
 # RE-004 — Flyover triangle-splat render path (alpha constants, lighting gate, compositing)
 
-Updated: 2026-12-01 20:05 UTC
+Updated: 2026-12-01 21:05 UTC
 Base commit: d32e77f86505195e6eac3c87179c66dbf350f95a
 Current branch/commit: research/re-004-flyover-splats (see PR head)
 Target build/image/UUID/SHA-256: 24B156 / iPhone17,1; VectorKit (dyld-extracted) sha256 306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749; VectorKit.framework/default.metallib sha256 c86bd252cb76ad6d888e2bf906127fce1de75ee66497d49c0bf851cd001429e5 (UUIDs not re-read in this task)

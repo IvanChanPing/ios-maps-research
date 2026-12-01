@@ -21,6 +21,30 @@ Raw tool output is under `raw/` unchanged; this file is interpretation.
 | RE-004-C11 | splat_vertex: albedo = unpack_unorm4x8(albedoSrgbHex) reordered (3,2,1,0), not decoded to linear; optional colorAdjustment (hue/sat/brightness from SharedMeshConstants); optional PBR: octahedral normal decode, rotate by modelView, `computePbrSpecular(N, lightDir, V, roughness)` (GGX-type, Schlick F0 0.04, 4π, +1e-4) × (specWeight·scale+offset) × specularLight added to rgb | observed | `raw/air/Flyover__splat_vertex.ll` | llvm-dis-18 | — |
 | RE-004-C12 | Splat PBR default: `-[VKDebugSettings init]` (0x1b66a4a00) sets `_flyoverPbrSplatRendering` (+0x4d2, getter 0x1b7274f94) = `[[NSUserDefaults standardUserDefaults] boolForKey:<32-char CFString>]`; the strings census has `VKEnableFlyoverPbrSplatRendering` (32 chars). Absent key → NO, so splats are unlit by default | observed (default) / derived (link from ivar to the `usePbrRendering` function constant not traced) | `raw/rea/claude-dbg-init-20261201.json` line ~698, `raw/rea/claude-dbg-pbrsplat-getter-20261201.json`, `raw/rea/claude-cfstr-pbr-20261201.json`, `outputs/stub_resolution.txt` | REA `procedure_pseudo_code`, `read_bytes`; res.py | getter has no static callers (objc dynamic dispatch) |
 
+### Follow-up (2026-12-01 ~21:00 UTC): colour adjustment, splat sort, compositing
+
+| claim_id | statement | status | source | procedure | result |
+|---|---|---|---|---|---|
+| RE-004-C13 | `PrepareSplatsSharedArgumentBuffer` $_0 (0x1b7185618) writes SharedSplatsConstants hue (+0x40) / saturation (+0x44) / brightness (+0x48) from `[VKDebugSettings colorAdjustmentHue/Saturation/Brightness]` | observed | `raw/disasm/prepare_splats_shared_0x1b7185618.s` (`bl 0x1b80fe6b0; str s0,[x8,#0x40]` …), `raw/rea/claude-splatshared-lambda0-20261201.json`, `outputs/stub_resolution.txt` | ipsw dsc disass, REA pseudo, res.py | — |
+| RE-004-C14 | VKDebugSettings defaults: `enableFlyoverColorAdjustment` (+0x524) = 0, hue/saturation/brightness (+0x528/+0x52c/+0x530) = 1.0; getters read those offsets. The splat_vertex HSV path multiplies H, S, V by these, so defaults are an identity even when enabled | observed (defaults) / derived (identity) | `raw/rea/claude-dbg-init-20261201.json` lines ~716-723, `raw/disasm/vkdebugsettings_coloradjust_getters_0x1b72751b4.s`, `raw/air/Flyover__splat_vertex.ll` (%238/%240/%242) | REA pseudo, ipsw disass | link from `enableFlyoverColorAdjustment` to the `colorAdjustmentEnabled` function constant not traced |
+| RE-004-C15 | `SortSplatTilesPerFrame` (0x1b6aacf9c) collects one SplatSortItem per SplatsInstance, sorts with `sortBucket(geocentric camera position, …)`, then RenderOrderToUse = 500000 + rank (front to back) | observed | `raw/rea/codex-splat-sorttask-20261201.json` | REA pseudo (Codex export) | — |
+| RE-004-C16 | `SplatSortingData` (PrecomputeSplatSortingData lambda 0x1b717f920): centre = midpoint of the octile box (computeGeocentricBoundsFromOctile + elevation bounds), float weight @+0x18 = horizontal footprint diagonal, 4 planes (n, d=-n·p) = y-min, y-max, z-min, z-max faces of the box (x = elevation axis) | observed | `raw/rea/claude-precompute-sortdata-lambda-20261201.json`, `raw/rea/claude-geocentric-bounds-octile-20261201.json` | REA pseudo | which of y/z is east vs north not derived (render-equivalent, see findings note below) |
+| RE-004-C17 | `sortBucket` (0x1b715bf34) from the instructions: pivot = first item with strictly largest weight (none > 0 → no reorder); per plane count items on the camera's side; plane choice compares each plane's max(c, n−c) against the previously chosen COUNT (not its max); no split → introsort by squared distance camera→centre (nearest first, `__sort5` 0x1b715de28); else partition camera-side first and recurse | observed | `raw/disasm/sortbucket_0x1b715bf34.s` (0x…c1a4-0x…c32c), `raw/rea/claude-sortbucket-sort5-20261201.json` | ipsw dsc disass | — |
+| RE-004-C18 | Per-splat order (updateSplatsOrdersLate lambda 0x1b745b684): key = dot(camera z-axis from a cached camera quaternion, carried through tile+splat transforms, centroid); centroids = (v0+v1+v2)·0.33333334 (FlyoverTileData ctor); sorted descending (sort3 comparator key[a] > key[b]) = nearest first | observed | `raw/rea/codex-splat-updatelate-lambda2-20261201.json`, `raw/rea/codex-splat-depth-comparator-20261201.json`, `raw/rea/codex-splat-soup-constructor-pseudo-20261201.json` | REA pseudo | the cache/refresh trigger of the camera snapshot not analysed |
+| RE-004-C19 | Elevation bounds per height tile come from `FlyoverMetaData::elevationBoundsForHeightTile` → `C3mmArea::getEntryV2(key z, flipped y, x, h)` (two floats, min ≤ max) on style-100 C3MM data | observed (call path) / unresolved (which C3MM table holds the floats) | `raw/rea/claude-elevation-bounds-heighttile-20261201.json`, `raw/rea/claude-c3mm-getentryv2-20261201.json` | REA pseudo | getEntryV2's octree walk read; float source table not mapped |
+
+Render-equivalence note (derived): for disjoint tile boxes on a quadtree grid, any separating side plane gives the same
+front/back order for every ray (a ray crosses a plane once), so the y/z ↔ east/north assignment of the four planes changes
+the BSP tree but not the composited pixels. Elevation bounds only matter for the distance fallback between layers stacked
+in the same column.
+
+Android compositing (research, not VectorKit): our overlay is a TextureView over Google's map view; that last blend is done
+by HWUI/SurfaceFlinger in the window's encoded colour space (wide-colour windows are most often Display-P3 RGBA_8888;
+HWUI's F16 path is "scRGB-nl", non-linear), and the app cannot read the map's pixels, so Apple's linear
+`(1-opacity)·background` step over a background the app does not draw cannot be reproduced exactly. Sources:
+https://source.android.com/docs/core/graphics/arch-tv, https://source.android.com/docs/core/display/color-mgmt,
+https://developer.android.com/training/wide-color-gamut, AOSP hwui ColorMode.h.
+
 ## Coverage and limits
 
 - Located/pseudocode exported: lambda 0x1b7186194, 0x1b71848fc, 0x1b716078c, 0x1b756c5b0 (second SplatsInstance

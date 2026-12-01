@@ -1,0 +1,3 @@
+0x1b812c3f0 _powf
+0x1b8001720 objc_msgSend$boolForKey:
+0x1b80043f0 objc_msgSend$standardUserDefaults

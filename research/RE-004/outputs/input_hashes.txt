@@ -1,0 +1,14 @@
+c86bd252cb76ad6d888e2bf906127fce1de75ee66497d49c0bf851cd001429e5  /mnt/HC_Volume_105518598/iosmaps-flyover/metallib/24B156__iPhone17,1/root/System/Library/PrivateFrameworks/VectorKit.framework/default.metallib
+306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749  /root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/VectorKit
+2c77aa3fe6029fceffbc54418bc3dc0a3d949c45129b24d7a7dcea0f22b23a01  /tmp/iosmaps-claude/splat/s98-z15-9648-12316-cdn.bin
+24b7a6e5d705c98de7e5dc81468e63bac36f841556e97f294a81278deb79a60d  /tmp/iosmaps-claude/splat/s98-z16-19296-24632-cdn.bin
+5075d68d4b91c2aefa60fef0330ae7a71a944c58c5219f57e86c56803297b2f1  /tmp/iosmaps-claude/splat/s98-z17-38591-49263-cdn.bin
+467547d0c852099235f3f021c0c7aa88e767ef1b6bff5a0bbbf07d2632878d9f  /tmp/iosmaps-claude/splat/s98-z17-38591-49264-cdn.bin
+19bc8c9e94945445e0763e34fa30c9ece282377bf05d94122fb212ea33a908ba  /tmp/iosmaps-claude/splat/s98-z17-38591-49265-cdn.bin
+73ccc624656fd480f5433466cd09d39a6a32238f7f25c2567d9fedbb81a06f66  /tmp/iosmaps-claude/splat/s98-z17-38592-49263-cdn.bin
+0ceb3947626c784b2ace587c3e543232b1afaaee14f238bc43d8e898a6ed1e9b  /tmp/iosmaps-claude/splat/s98-z17-38592-49264-cdn.bin
+581ecbe36ee704786bfb34642f70e0d9c303e3d754189240520f43ab266fa60c  /tmp/iosmaps-claude/splat/s98-z17-38592-49265-cdn.bin
+39ce856f6b279f988961ae203652fd7b8137edb4f3ecc0cc56510927b1e0b3ad  /tmp/iosmaps-claude/splat/s98-z17-38593-49263-cdn.bin
+fdad42253c0aeda631ccab4144ad04f0dd510949bc8c97b66546cdc5255d830b  /tmp/iosmaps-claude/splat/s98-z17-38593-49264-cdn.bin
+75fd7bc398a9061f8ceac2211b660785f5aa6a6be3b2d606e82feb66b204b02b  /tmp/iosmaps-claude/splat/s98-z17-38593-49265-cdn.bin
+2c77aa3fe6029fceffbc54418bc3dc0a3d949c45129b24d7a7dcea0f22b23a01  /tmp/iosmaps-claude/splat/s98-z15-9648-12316-cdn.bin

@@ -1,0 +1,11 @@
+libEGL warning: egl: failed to create dri2 screen
+libEGL warning: DRI2: failed to create screen
+libEGL warning: egl: failed to create dri2 screen
+libEGL warning: DRI2: failed to create screen
+splats=4427 kept=4358 target=(-5.3,5.9,-658.6) dist=10.0 elev=40
+linked old_2_v.glsl + old_3_f.glsl
+linked new_2_v.glsl + new_3_f.glsl
+linked new_4_v.glsl + new_5_f.glsl
+linked new_0_v.glsl + new_1_f.glsl
+glError=0x0
+exit=0

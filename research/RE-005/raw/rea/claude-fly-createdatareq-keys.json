@@ -1,0 +1,104 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"evidence_id\":\"ev_28b99ad39c840fea3a521db8fae9dffd72abfee095d09eb0dd93e41366822f3b\",\"evidence_format\":2,\"subject\":{\"identity\":{\"kind\":\"file\",\"sha256\":\"306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749\",\"selection\":null,\"format\":\"mach-o\",\"architecture\":\"arm64\"},\"name\":\"VectorKit\",\"local_path\":\"/mnt/HC_Volume_105518598/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/VectorKit\"},\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.2\"},\"analysis_profile\":{\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.2\"},\"parameters\":{\"target_kind\":\"executable\",\"target_format\":\"mach-o\",\"architecture\":\"arm64\",\"available_architectures\":[\"arm64\"],\"import_mode\":\"ephemeral-source-immutable\",\"producer\":{\"rea_version\":\"6.10.1\",\"sources_sha256\":\"2acc01df6e538ba5171b72dc8d8b1752a57b3dacd670979ea84a07661bd7ef1f\"},\"annotation_policy\":\"atomic-function-entry-metadata\",\"loader_relocation_semantics\":\"volatile-unapplied-relocation-destinations\",\"no_return_repair\":\"returning-imports-decoded-return\",\"process_launch\":\"inspected-jvm-launch-support\",\"decompiler_jump_loads\":true,\"loader\":\"auto-from-header\",\"language_id\":\"auto-from-header\",\"compiler_spec_id\":\"auto-default\",\"analyzer_preset\":\"ghidra-default\",\"function_coordinate_context\":{\"kind\":\"native-function-coordinate-context-v1\",\"selected_image\":null,\"mapping_sha256\":\"55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198\"},\"owned_checkpoint\":{\"directory\":\"/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/vectorkit/checkpoint/f8be7213453b270b7a367cbc81e83caa24519baa0c4702ed2435ddbeb5f6e035\",\"key\":\"f8be7213453b270b7a367cbc81e83caa24519baa0c4702ed2435ddbeb5f6e035\",\"target_sha256\":\"306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749\",\"base_profile_digest\":\"00918456b074268cb425b84c5446081331ecd041b98130236b745a82ffcbafd6\",\"state\":{\"kind\":\"initial-analysis\"}}},\"digest\":\"4cde55734063da1b9025f587ced063282ed58f5dee43561eb9aad381e4ff3e05\"},\"predicate_type\":\"rea.analysis\",\"operation\":\"procedure_pseudo_code\",\"parameters\":{\"procedure\":\"0x1b6575514\"},\"caller_input_path\":\"/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/VectorKit\",\"raw_result\":null,\"normalized_result\":\"\\n/* gdc::LayerDataManager::createDataRequests(geo::linear_map<unsigned short,\\n   std::unordered_set<gdc::LayerDataRequestKey, gdc::LayerDataRequestKeyHash,\\n   std::equal_to<gdc::LayerDataRequestKey>, std::allocator<gdc::LayerDataRequestKey> >,\\n   std::equal_to<unsigned short>, std::allocator<std::pair<unsigned short,\\n   std::unordered_set<gdc::LayerDataRequestKey, gdc::LayerDataRequestKeyHash,\\n   std::equal_to<gdc::LayerDataRequestKey>, std::allocator<gdc::LayerDataRequestKey> > > >,\\n   std::vector<std::pair<unsigned short, std::unordered_set<gdc::LayerDataRequestKey,\\n   gdc::LayerDataRequestKeyHash, std::equal_to<gdc::LayerDataRequestKey>,\\n   std::allocator<gdc::LayerDataRequestKey> > >, std::allocator<std::pair<unsigned short,\\n   std::unordered_set<gdc::LayerDataRequestKey, gdc::LayerDataRequestKeyHash,\\n   std::equal_to<gdc::LayerDataRequestKey>, std::allocator<gdc::LayerDataRequestKey> > > > > >\\n   const&, geo::linear_map<unsigned short, std::unordered_set<gdc::LayerDataRequestKey,\\n   gdc::LayerDataRequestKeyHash, std::equal_to<gdc::LayerDataRequestKey>,\\n   std::allocator<gdc::LayerDataRequestKey> >, std::equal_to<unsigned short>,\\n   std::allocator<std::pair<unsigned short, std::unordered_set<gdc::LayerDataRequestKey,\\n   gdc::LayerDataRequestKeyHash, std::equal_to<gdc::LayerDataRequestKey>,\\n   std::allocator<gdc::LayerDataRequestKey> > > >, std::vector<std::pair<unsigned short,\\n   std::unordered_set<gdc::LayerDataRequestKey, gdc::LayerDataRequestKeyHash,\\n   std::equal_to<gdc::LayerDataRequestKey>, std::allocator<gdc::LayerDataRequestKey> > >,\\n   std::allocator<std::pair<unsigned short, std::unordered_set<gdc::LayerDataRequestKey,\\n   gdc::LayerDataRequestKeyHash, std::equal_to<gdc::LayerDataRequestKey>,\\n   std::allocator<gdc::LayerDataRequestKey> > > > > > const&, long long) const */\\n\\nvoid gdc::LayerDataManager::createDataRequests\\n               (linear_map *param_1,linear_map *param_2,longlong param_3)\\n\\n{\\n  short *psVar1;\\n  short *psVar2;\\n  short sVar3;\\n  long *plVar4;\\n  code *pcVar5;\\n  undefined8 *in_x3;\\n  longlong in_x4;\\n  LayerDataSource *this;\\n  long lVar6;\\n  short *psVar7;\\n  long lVar8;\\n  ulong unaff_x30;\\n  \\n  lVar6 = *(long *)(param_2 + 0x38);\\n  if (*(long *)(lVar6 + 0xf0) != 0) {\\n    plVar4 = (long *)*(long *)(lVar6 + 0xe8);\\n    while (plVar4 != (long *)0x0) {\\n      lVar8 = *plVar4;\\n      if (plVar4[3] != plVar4[5]) {\\n        func_0x0001b8125fc0();\\n      }\\n      func_0x0001b8150910(plVar4);\\n      plVar4 = (long *)lVar8;\\n    }\\n    *(undefined8 *)(lVar6 + 0xe8) = 0;\\n    if (*(long *)(lVar6 + 0xe0) != 0) {\\n      func_0x0001b8125de0(*(undefined8 *)(lVar6 + 0xd8),*(long *)(lVar6 + 0xe0) << 3);\\n    }\\n    *(undefined8 *)(lVar6 + 0xf0) = 0;\\n  }\\n  psVar7 = *(short **)(param_2 + 8);\\n  psVar2 = *(short **)(param_2 + 0x10);\\n  do {\\n    if (psVar7 == psVar2) {\\n      if (((unaff_x30 ^ unaff_x30 << 1) >> 0x3e & 1) != 0) {\\n                    /* WARNING: Does not return */\\n        pcVar5 = (code *)SoftwareBreakpoint(0xc471,0x1b657567c);\\n        (*pcVar5)();\\n      }\\n      ResourceManager::finishBatch();\\n      return;\\n    }\\n    sVar3 = *psVar7;\\n    this = *(LayerDataSource **)(psVar7 + 4);\\n    for (psVar1 = *(short **)param_3; psVar1 != *(short **)(param_3 + 8); psVar1 = psVar1 + 0x18) {\\n      if (sVar3 == *psVar1) {\\n        if (psVar1 != *(short **)(param_3 + 8)) {\\n          LayerDataSource::createLayerDataRequests\\n                    (this,(unordered_set *)(psVar1 + 4),in_x4,*(ResourceManager **)(param_2 + 0x38))\\n          ;\\n        }\\n        break;\\n      }\\n    }\\n    for (psVar1 = (short *)*in_x3; psVar1 != (short *)in_x3[1]; psVar1 = psVar1 + 0x18) {\\n      if (sVar3 == *psVar1) {\\n        if (psVar1 != (short *)in_x3[1]) {\\n          LayerDataSource::createLayerDataRequests\\n                    (this,(unordered_set *)(psVar1 + 4),in_x4,*(ResourceManager **)(param_2 + 0x38))\\n          ;\\n        }\\n        break;\\n      }\\n    }\\n    psVar7 = psVar7 + 0xc;\\n  } while( true );\\n}\\n\\n\",\"confidence\":\"observed\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.\",\"REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.\",\"The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.\",\"Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.\",\"Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.\",\"External functions and functions without an analyzable body return null; other decompiler failures remain explicit.\",\"Ghidra Listing reports a terminal call at 0x1b657567c to 0x1b65d1e94 gdc::ResourceManager::finishBatch (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.\",\"Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.\",\"Known provider defect ghidra-9996 (jump-table-flow-references-omitted): Ghidra 12.2 can omit jump-table flow references and emit incorrect decompiler output for clang -O0 x86-64 switches whose case labels start above zero. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/9996 is closed by c93917a622211349998f641de54cfdbe0e0e5bee, milestone 12.2.1, which is not yet released. This limitation is recorded for parsed 12.2 releases whose patch is below 12.2.1, including a zero patch and a suffix, and clears on 12.2.1. REA's verified switch lane compiles with -O2 and does not cover this shape.\",\"Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.\"],\"relationship_coverage\":null,\"locations\":[],\"evidence_links\":[]}"
+    }
+  ],
+  "structuredContent": {
+    "evidence_id": "ev_28b99ad39c840fea3a521db8fae9dffd72abfee095d09eb0dd93e41366822f3b",
+    "evidence_format": 2,
+    "subject": {
+      "identity": {
+        "kind": "file",
+        "sha256": "306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749",
+        "selection": null,
+        "format": "mach-o",
+        "architecture": "arm64"
+      },
+      "name": "VectorKit",
+      "local_path": "/mnt/HC_Volume_105518598/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/VectorKit"
+    },
+    "provider": {
+      "id": "ghidra",
+      "name": "Ghidra",
+      "version": "12.2"
+    },
+    "analysis_profile": {
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "parameters": {
+        "target_kind": "executable",
+        "target_format": "mach-o",
+        "architecture": "arm64",
+        "available_architectures": [
+          "arm64"
+        ],
+        "import_mode": "ephemeral-source-immutable",
+        "producer": {
+          "rea_version": "6.10.1",
+          "sources_sha256": "2acc01df6e538ba5171b72dc8d8b1752a57b3dacd670979ea84a07661bd7ef1f"
+        },
+        "annotation_policy": "atomic-function-entry-metadata",
+        "loader_relocation_semantics": "volatile-unapplied-relocation-destinations",
+        "no_return_repair": "returning-imports-decoded-return",
+        "process_launch": "inspected-jvm-launch-support",
+        "decompiler_jump_loads": true,
+        "loader": "auto-from-header",
+        "language_id": "auto-from-header",
+        "compiler_spec_id": "auto-default",
+        "analyzer_preset": "ghidra-default",
+        "function_coordinate_context": {
+          "kind": "native-function-coordinate-context-v1",
+          "selected_image": null,
+          "mapping_sha256": "55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198"
+        },
+        "owned_checkpoint": {
+          "directory": "/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/vectorkit/checkpoint/f8be7213453b270b7a367cbc81e83caa24519baa0c4702ed2435ddbeb5f6e035",
+          "key": "f8be7213453b270b7a367cbc81e83caa24519baa0c4702ed2435ddbeb5f6e035",
+          "target_sha256": "306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749",
+          "base_profile_digest": "00918456b074268cb425b84c5446081331ecd041b98130236b745a82ffcbafd6",
+          "state": {
+            "kind": "initial-analysis"
+          }
+        }
+      },
+      "digest": "4cde55734063da1b9025f587ced063282ed58f5dee43561eb9aad381e4ff3e05"
+    },
+    "predicate_type": "rea.analysis",
+    "operation": "procedure_pseudo_code",
+    "parameters": {
+      "procedure": "0x1b6575514"
+    },
+    "caller_input_path": "/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/VectorKit",
+    "raw_result": null,
+    "normalized_result": "\n/* gdc::LayerDataManager::createDataRequests(geo::linear_map<unsigned short,\n   std::unordered_set<gdc::LayerDataRequestKey, gdc::LayerDataRequestKeyHash,\n   std::equal_to<gdc::LayerDataRequestKey>, std::allocator<gdc::LayerDataRequestKey> >,\n   std::equal_to<unsigned short>, std::allocator<std::pair<unsigned short,\n   std::unordered_set<gdc::LayerDataRequestKey, gdc::LayerDataRequestKeyHash,\n   std::equal_to<gdc::LayerDataRequestKey>, std::allocator<gdc::LayerDataRequestKey> > > >,\n   std::vector<std::pair<unsigned short, std::unordered_set<gdc::LayerDataRequestKey,\n   gdc::LayerDataRequestKeyHash, std::equal_to<gdc::LayerDataRequestKey>,\n   std::allocator<gdc::LayerDataRequestKey> > >, std::allocator<std::pair<unsigned short,\n   std::unordered_set<gdc::LayerDataRequestKey, gdc::LayerDataRequestKeyHash,\n   std::equal_to<gdc::LayerDataRequestKey>, std::allocator<gdc::LayerDataRequestKey> > > > > >\n   const&, geo::linear_map<unsigned short, std::unordered_set<gdc::LayerDataRequestKey,\n   gdc::LayerDataRequestKeyHash, std::equal_to<gdc::LayerDataRequestKey>,\n   std::allocator<gdc::LayerDataRequestKey> >, std::equal_to<unsigned short>,\n   std::allocator<std::pair<unsigned short, std::unordered_set<gdc::LayerDataRequestKey,\n   gdc::LayerDataRequestKeyHash, std::equal_to<gdc::LayerDataRequestKey>,\n   std::allocator<gdc::LayerDataRequestKey> > > >, std::vector<std::pair<unsigned short,\n   std::unordered_set<gdc::LayerDataRequestKey, gdc::LayerDataRequestKeyHash,\n   std::equal_to<gdc::LayerDataRequestKey>, std::allocator<gdc::LayerDataRequestKey> > >,\n   std::allocator<std::pair<unsigned short, std::unordered_set<gdc::LayerDataRequestKey,\n   gdc::LayerDataRequestKeyHash, std::equal_to<gdc::LayerDataRequestKey>,\n   std::allocator<gdc::LayerDataRequestKey> > > > > > const&, long long) const */\n\nvoid gdc::LayerDataManager::createDataRequests\n               (linear_map *param_1,linear_map *param_2,longlong param_3)\n\n{\n  short *psVar1;\n  short *psVar2;\n  short sVar3;\n  long *plVar4;\n  code *pcVar5;\n  undefined8 *in_x3;\n  longlong in_x4;\n  LayerDataSource *this;\n  long lVar6;\n  short *psVar7;\n  long lVar8;\n  ulong unaff_x30;\n  \n  lVar6 = *(long *)(param_2 + 0x38);\n  if (*(long *)(lVar6 + 0xf0) != 0) {\n    plVar4 = (long *)*(long *)(lVar6 + 0xe8);\n    while (plVar4 != (long *)0x0) {\n      lVar8 = *plVar4;\n      if (plVar4[3] != plVar4[5]) {\n        func_0x0001b8125fc0();\n      }\n      func_0x0001b8150910(plVar4);\n      plVar4 = (long *)lVar8;\n    }\n    *(undefined8 *)(lVar6 + 0xe8) = 0;\n    if (*(long *)(lVar6 + 0xe0) != 0) {\n      func_0x0001b8125de0(*(undefined8 *)(lVar6 + 0xd8),*(long *)(lVar6 + 0xe0) << 3);\n    }\n    *(undefined8 *)(lVar6 + 0xf0) = 0;\n  }\n  psVar7 = *(short **)(param_2 + 8);\n  psVar2 = *(short **)(param_2 + 0x10);\n  do {\n    if (psVar7 == psVar2) {\n      if (((unaff_x30 ^ unaff_x30 << 1) >> 0x3e & 1) != 0) {\n                    /* WARNING: Does not return */\n        pcVar5 = (code *)SoftwareBreakpoint(0xc471,0x1b657567c);\n        (*pcVar5)();\n      }\n      ResourceManager::finishBatch();\n      return;\n    }\n    sVar3 = *psVar7;\n    this = *(LayerDataSource **)(psVar7 + 4);\n    for (psVar1 = *(short **)param_3; psVar1 != *(short **)(param_3 + 8); psVar1 = psVar1 + 0x18) {\n      if (sVar3 == *psVar1) {\n        if (psVar1 != *(short **)(param_3 + 8)) {\n          LayerDataSource::createLayerDataRequests\n                    (this,(unordered_set *)(psVar1 + 4),in_x4,*(ResourceManager **)(param_2 + 0x38))\n          ;\n        }\n        break;\n      }\n    }\n    for (psVar1 = (short *)*in_x3; psVar1 != (short *)in_x3[1]; psVar1 = psVar1 + 0x18) {\n      if (sVar3 == *psVar1) {\n        if (psVar1 != (short *)in_x3[1]) {\n          LayerDataSource::createLayerDataRequests\n                    (this,(unordered_set *)(psVar1 + 4),in_x4,*(ResourceManager **)(param_2 + 0x38))\n          ;\n        }\n        break;\n      }\n    }\n    psVar7 = psVar7 + 0xc;\n  } while( true );\n}\n\n",
+    "confidence": "observed",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.",
+      "REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.",
+      "The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.",
+      "External functions and functions without an analyzable body return null; other decompiler failures remain explicit.",
+      "Ghidra Listing reports a terminal call at 0x1b657567c to 0x1b65d1e94 gdc::ResourceManager::finishBatch (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.",
+      "Known provider defect ghidra-9996 (jump-table-flow-references-omitted): Ghidra 12.2 can omit jump-table flow references and emit incorrect decompiler output for clang -O0 x86-64 switches whose case labels start above zero. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/9996 is closed by c93917a622211349998f641de54cfdbe0e0e5bee, milestone 12.2.1, which is not yet released. This limitation is recorded for parsed 12.2 releases whose patch is below 12.2.1, including a zero patch and a suffix, and clears on 12.2.1. REA's verified switch lane compiles with -O2 and does not cover this shape.",
+      "Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it."
+    ],
+    "relationship_coverage": null,
+    "locations": [],
+    "evidence_links": []
+  }
+}

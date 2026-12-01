@@ -1,0 +1,36 @@
+2026-12-01 20:06 UTC
+$ gh pr list --repo IvanChanPing/ios-maps-research --state all --limit 1000
+3	[RE-004] Flyover splat render path: alpha constants from tile (1.5 / 28^1.5), PBR off by default, fragment/resolve equations	research/re-004-flyover-splats	OPEN	2026-12-01T19:55:31Z
+2	[RE-001] Preserve POI reader evidence and the next decompilation boundary	evaluation/re-001-continuation	OPEN	2026-11-30T19:18:20Z
+$ gh search prs Flyover --repo IvanChanPing/ios-maps-research
+[{"number":3,"state":"open","title":"[RE-004] Flyover splat render path: alpha constants from tile (1.5 / 28^1.5), PBR off by default, fragment/resolve equations","url":"https://github.com/IvanChanPing/ios-maps-research/pull/3"}]
+$ gh search issues Flyover --include-prs
+[{"number":3,"state":"open","title":"[RE-004] Flyover splat render path: alpha constants from tile (1.5 / 28^1.5), PBR off by default, fragment/resolve equations","url":"https://github.com/IvanChanPing/ios-maps-research/pull/3"}]
+$ gh search prs octile --repo IvanChanPing/ios-maps-research
+[{"number":3,"state":"open","title":"[RE-004] Flyover splat render path: alpha constants from tile (1.5 / 28^1.5), PBR off by default, fragment/resolve equations","url":"https://github.com/IvanChanPing/ios-maps-research/pull/3"}]
+$ gh search issues octile --include-prs
+[{"number":3,"state":"open","title":"[RE-004] Flyover splat render path: alpha constants from tile (1.5 / 28^1.5), PBR off by default, fragment/resolve equations","url":"https://github.com/IvanChanPing/ios-maps-research/pull/3"}]
+$ gh search prs selectBestFitOctiles --repo IvanChanPing/ios-maps-research
+[]
+$ gh search issues selectBestFitOctiles --include-prs
+[]
+$ gh search prs FlyoverTileDataRequester --repo IvanChanPing/ios-maps-research
+[]
+$ gh search issues FlyoverTileDataRequester --include-prs
+[]
+$ gh search prs prefetch --repo IvanChanPing/ios-maps-research
+[]
+$ gh search issues prefetch --include-prs
+[]
+$ gh search prs LOD --repo IvanChanPing/ios-maps-research
+[]
+$ gh search issues LOD --include-prs
+[]
+$ gh search prs tile-selection --repo IvanChanPing/ios-maps-research
+[]
+$ gh search issues tile-selection --include-prs
+[]
+$ gh search prs ResourceStore --repo IvanChanPing/ios-maps-research
+[]
+$ gh search issues ResourceStore --include-prs
+[]

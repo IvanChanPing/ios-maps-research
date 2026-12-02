@@ -1,0 +1,29 @@
+claude-dbg-init-20261201.json	procedure_pseudo_code	{"procedure": "0x1b66a4a00"}	ev_87316c94a2b635fe027c53416cb9d5d8eb54c9ac9ac44ffe49898fda80732e3f	733 lines
+claude-fly-addfallback.json	procedure_pseudo_code	{"procedure": "0x1b744b330"}	ev_629e7b2b471673a247141a59f81543dc33165a05e3855dd9f31bab3b873f5c92	4873 lines
+claude-fly-complete-run.json	procedure_pseudo_code	{"procedure": "0x1b7450f54"}	ev_d63ea1e9cd2dd21277b652eeb3ebb630de3674e97d6db749e2948abba5e81a35	6234 lines
+claude-fly-createdatareq-collector.json	procedure_pseudo_code	{"procedure": "0x1b65d4f5c"}	ev_20eb5c037c5545993d31feac33e4de35f2fd852f558ca3c8a62af34b7bbd84da	84 lines
+claude-fly-createdatareq-keys.json	procedure_pseudo_code	{"procedure": "0x1b6575514"}	ev_28b99ad39c840fea3a521db8fae9dffd72abfee095d09eb0dd93e41366822f3b	97 lines
+claude-fly-createdatareq-selctx.json	procedure_pseudo_code	{"procedure": "0x1b665186c"}	ev_27558618631ce3173bde2f0960737f1e2d448eea0588fba8c344fb85aa6fcd71	137 lines
+claude-fly-fetcher-cancelled.json	procedure_pseudo_code	{"procedure": "0x1b76a6b84"}	ev_0544cb0d4b03af3e259f28c0a5fe3f192f5a51d4044b22cb3ff2f3c0efe2367b	351 lines
+claude-fly-getter-lodconst.json	procedure_pseudo_code	{"procedure": "0x1b7274f2c"}	ev_69792ec7da423498ee7942c74b7614c10c8ada3f09589b9839a97936a6851f13	8 lines
+claude-fly-getter-maxrefine.json	procedure_pseudo_code	{"procedure": "0x1b7274f3c"}	ev_2a99004b48e6e8078ec551202f9587c5283ba616d001bd47f35c5d7af944e5ad	8 lines
+claude-fly-gettilebound.json	procedure_pseudo_code	{"procedure": "0x1b6fbf2c4"}	ev_11898e1847b5ec3b23c83b64873b8fa3b871954806669abf9004dca9268644e3	511 lines
+claude-fly-gettilebounds.json	procedure_pseudo_code	{"procedure": "0x1b7448fe0"}	ev_1337316e5897e3fd56827b13a822d359d75b118ab32b16ccd4fb0f8630a7f086	493 lines
+claude-fly-ivar-lod.json	read_bytes	{"address": "0x1ec685e34", "length": 8}	ev_d7abea7d0721101d932909bb6d66c090c7fb1eebf4f6ba728927815fcce74dcb	7 lines
+claude-fly-pendingscene-prefetch.json	procedure_pseudo_code	{"procedure": "0x1b6651dd8"}	ev_6d358263ce6762bb1ed540080901de46140c3dd63ef2105ffca3e5da1a69b3f8	418 lines
+claude-fly-preloadkeys.json	procedure_pseudo_code	{"procedure": "0x1b660f23c"}	ev_550daed2cbb665fe4021b4b414f92706de900ff097299a4bc4911c65f52de2af	82 lines
+claude-fly-prune.json	procedure_pseudo_code	{"procedure": "0x1b6b7fa40"}	ev_aa4ad99bde3324c6ce4f81d4e36d2f156013e7fd94a54c917962888a5dd397a2	10 lines
+claude-fly-resmgr-cleanup.json	procedure_pseudo_code	{"procedure": "0x1b67a0518"}	ev_42ea087f7279310c201da9144edd607c8b06483ca35d2a4ee254396ae05664cd	470 lines
+claude-fly-resmgr-finishbatch.json	procedure_pseudo_code	{"procedure": "0x1b65d1e94"}	ev_918e9ede63c61f718d43487fdcf474d21a73ef01317b231609ecfddf1e79ae09	529 lines
+claude-fly-resolvetile.json	procedure_pseudo_code	{"procedure": "0x1b6c17e44"}	ev_05455c03267bb58d6234bb6906d9bc32fc29943d927739c8127b0ab980f4ba17	102 lines
+claude-fly-resstore-purge.json	procedure_pseudo_code	{"procedure": "0x1b679fe84"}	ev_355134dc9f3bb524b49a57d63ea82d05e2148d4a3ef9d2c0d0c2558ee925627d	151 lines
+claude-fly-resstore-updatets.json	procedure_pseudo_code	{"procedure": "0x1b6544ad8"}	ev_2c278abc89317804da3424020a2fe734de1a02a9b6c929f4e87fdae66212a37f	1176 lines
+claude-fly-selbestfit-callers.json	procedure_callers	{"procedure": "0x1b6fbfaf8"}	ev_bd944abab726ea8e942460e4f2cd33120cded913e5db48a925122b1a1e48d82d	4 lines
+claude-fly-selectbestfit.json	procedure_pseudo_code	{"procedure": "0x1b6fbfaf8"}	ev_8965cad1105daa23c39a183ea4807e09ba51e4a74aae1826c6f53c5a7387ba64	238 lines
+claude-fly-splattilecompare.json	procedure_pseudo_code	{"procedure": "0x1b7458288"}	ev_86e20b0f516b3cef6401a92ac1cf27ecfbfb982b65be3bed00069d1a0358c9c6	83 lines
+claude-fly-stub-100.json	None	null	None	1 lines
+claude-fly-tiledata-run.json	procedure_pseudo_code	{"procedure": "0x1b6fc0384"}	ev_e0044fdc3ffc4637505d980cff31b44600e499d78f6302105543266ba55546ab	480 lines
+claude-fly-tileinfocompare.json	procedure_pseudo_code	{"procedure": "0x1b7459ee0"}	ev_6d1616be824870ff10bfee65f01e4a292682ebd09edc84ba085a26802f616f0d	70 lines
+claude-fly-tilerequester.json	procedure_pseudo_code	{"procedure": "0x1b6c16cc0"}	ev_d7cdb3544d162e9f5ab5a217d3a1e0d652f3661539f809bd582ad4a8fff92c56	972 lines
+claude-fly-tilesel-process.json	procedure_pseudo_code	{"procedure": "0x1b65b0434"}	ev_6530d4850022e43c2ec59a1324baa2f41749a6273fcab0d7db109698d0efe2ec	759 lines
+claude-fly-tilesel-run.json	procedure_pseudo_code	{"procedure": "0x1b65b65dc"}	ev_e10db70e2b2cb4b47c0d3cabbe3439b8d940b566d2e1860b85cea20e2b98484f	173 lines

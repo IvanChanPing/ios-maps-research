@@ -1,0 +1,13 @@
+# RE-006 findings
+
+| Claim | Statement | Status | Evidence | Source |
+|---|---|---|---|---|
+| RE-006-C1 | `md::R3dResourceDecoder::decode` (0x1b72cba24) decodes R3D texture slots through two lambdas: `$_0` (0x1b72d0924) wraps the bytes in NSData/`gdc::DataObject` and calls `md::TextureResourceDecoder::decode(key, raw, bool, bool)` (0x1b6d32be8); `$_1` (0x1b72d0aa4) calls `md::ImageResourceDecoder::decode` (0x1b6eff274). The slot stored at -0x68 (first texture) always uses `$_0`; two more `$_0` slots (-0x48, -0x58) are gated by a `VKDebugSettings` check (PBR textures) | observed | claude-tex-r3ddecode(.c ~3500-3600), -l0, -l1 | REA procedure_pseudo_code |
+| RE-006-C2 | `TextureResourceDecoder::decode` uses Apple's CMPhoto hardware image pipeline: `CMPhotoDecompressionDetectContainerFormat` -> `CMPhotoDecompressionSessionCreateContainer` -> `CMPhotoDecompressionContainerGetImageCountWithOptions` -> `CMPhotoDecompressionContainerCreateImageForIndex` (into a CVPixelBuffer) -> `CMPhotoDecompressionContainerCopyCGColorSpaceForIndexWithOptions` | observed (stubs resolved) | claude-tex-texdec lines 40-127; outputs/stub_resolver_res.py | dyld 24B156 stub decode |
+| RE-006-C3 | The decoded CVPixelBuffer must be IOSurface-backed (log "Failed to decode raster resource - pixel buffer not backed by an IOSurface"); the GPU texture is created directly from it by `ggl::IOSurfaceTexture::createTextureFromPixelBuffer` (0x1b7616680) and wrapped in `md::TextureResource` -> zero-copy, no CPU bitmap | observed | claude-tex-texdec 137-159, claude-tex-texres-alloc | same |
+| RE-006-C4 | `createTextureFromPixelBuffer` accepts pixel formats '420f'/'420v' (YUV 4:2:0 bi-planar, 1 byte/element), 'RGBA'/'BGRA' (4 bytes), 'L008'; anything else -> format 0. A field set to 1 next to width/height is probably a 1-level (no mip) texture (inference) | observed / inference for mip | claude-tex-iosurface-frompb 36-105 | same |
+| RE-006-C5 | Decode options: when the decoder's 2nd bool is set, the options dictionary also gets a CFNumber 0x42475241 ('BGRA', bytes at 0x1e5e7da68); otherwise CMPhoto's default output format is used. Key names (GOT 0x1e0133e50/0x1e0133e60) and value 0x1e00fe368 not readable in the extracted image | observed (value) / unresolved (keys) | claude-tex-rb-v2, -k1, -k2, -v1 | REA read_bytes |
+| RE-006-C6 | `ImageResourceDecoder::decode` is the CPU path: `CGDataProviderCreateWithData` -> `CGImageSourceCreateWithDataProvider` -> `CGBitmapContextCreate` + `CGContextDrawImage` | observed | claude-tex-imgdec 47-156 | same |
+
+## Not established
+Which bool values the Flyover atlas passes (so whether it requests BGRA or keeps CMPhoto's default, possibly 4:2:0); the option key names; mip level meaning of the field set to 1; no runtime trace.

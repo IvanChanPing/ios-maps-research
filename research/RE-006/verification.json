@@ -1,0 +1,48 @@
+{
+  "task_id": "RE-006",
+  "target_sha256": "306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749",
+  "base_commit": "d32e77f86505195e6eac3c87179c66dbf350f95a",
+  "criteria": {
+    "C1": {
+      "status": "pass",
+      "evidence": [
+        "raw/rea/claude-tex-r3ddecode.json",
+        "raw/rea/claude-tex-r3ddecode-l0.json",
+        "raw/rea/claude-tex-r3ddecode-l1.json"
+      ]
+    },
+    "C2": {
+      "status": "pass",
+      "evidence": [
+        "raw/rea/claude-tex-texdec.json",
+        "outputs/stub_resolver_res.py"
+      ]
+    },
+    "C3": {
+      "status": "pass",
+      "evidence": [
+        "raw/rea/claude-tex-iosurface-frompb.json",
+        "raw/rea/claude-tex-texres-alloc.json"
+      ]
+    },
+    "C4": {
+      "status": "pass",
+      "evidence": [
+        "findings.md"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "command": "sha256sum raw/rea/*.json",
+      "exit_status": 0,
+      "output": "outputs/raw_hashes.txt"
+    }
+  ],
+  "remaining": [
+    "CMPhoto option key names",
+    "bool values passed for Flyover atlases",
+    "mip level field meaning",
+    "no runtime trace"
+  ]
+}

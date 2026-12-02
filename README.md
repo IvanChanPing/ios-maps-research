@@ -2,6 +2,8 @@
 
 Give your coding AI this instruction: **Read this README and follow it.**
 
+https://github.com/user-attachments/assets/a853e44f-07d9-418e-9db5-d31b205df5f4
+
 This repository preserves the existing iOS Maps and tile reverse-engineering work
 and gives contributors a repeatable way to continue it. The reference is build
 **24B156 / iPhone17,1**. Both Claude-authored and Codex-authored research are

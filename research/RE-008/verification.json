@@ -23,7 +23,9 @@
     "outputs/probe_tiles_run.txt",
     "outputs/probe_cities_run.txt",
     "raw/tile_sha256.txt",
-    "outputs/probe_style1_subMuni_run.txt"
+    "outputs/probe_style1_subMuni_run.txt",
+    "outputs/probe_us_numbers_run.txt",
+    "outputs/tileset_names_24B156.txt"
    ]
   },
   "C4": {
@@ -58,11 +60,16 @@
    "command": "python3 -I -B outputs/probe_style1_subMuni.py",
    "exit_status": 0,
    "output": "outputs/probe_style1_subMuni_run.txt"
+  },
+  {
+   "command": "python3 -I -B outputs/probe_us_numbers.py",
+   "exit_status": 0,
+   "output": "outputs/probe_us_numbers_run.txt"
   }
  ],
  "remaining": [
-  "type 190 meaning/region",
-  "runtime source of US house numbers (if any)",
+  "where iOS builds US house numbers (attr6=190 producer in VectorKit/GeoServices)",
+  "type 190 occurrence region",
   "cause of intermittent 403 missing accesskey on 13/68"
  ]
 }

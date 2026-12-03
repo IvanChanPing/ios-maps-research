@@ -1,0 +1,70 @@
+brooklyn-parkslope 1 VECTOR_STANDARD z 14 10633 tags [1, 10, 11, 13, 20, 30, 20, 32, 52, 38] digit-strings {} sample ['Park Slope', 'Prospect Heights']
+brooklyn-parkslope 11 VECTOR_BUILDINGS z 15 49410 tags [1, 104, 139] digit-strings {} sample []
+brooklyn-parkslope 13 VECTOR_POI z 17 2571 tags [1, 10, 11, 13, 20, 30, 151] digit-strings {} sample ['3rd Street Newsstand & Deli', '7th Ave Sewer & Heating', 'Amaro Spirits and Wine', 'Anatolico', 'Awake Cannabis Club', 'Barbershop Park Slope', 'Bark Slope Self-Serve', 'Be Pasta', 'Brooklyn French Bakers', 'Brooklyn Pop Up Market', 'Burger Village', 'CWS']
+brooklyn-parkslope 18 VECTOR_REALISTIC z 15 30 tags [1] digit-strings {} sample []
+brooklyn-parkslope 20 VECTOR_ROADS z 15 4223 tags [1, 10, 11, 13, 20, 31, 51, 141, 152] digit-strings {} sample ['10th St', '11th St', '12th St', '1st St', '2nd St', '3rd St', '4th St', '5th St', '6th Ave', '6th St', '7th Ave', '7th St']
+brooklyn-parkslope 22 VECTOR_TRAFFIC_SKELETON 15 non-VMP4 b'@\xf4\x05\xd6'
+brooklyn-parkslope 30 VECTOR_VENUES z 15 30 tags [1] digit-strings {} sample []
+brooklyn-parkslope 37 VECTOR_TRANSIT z 15 2182 tags [1, 10, 11, 13, 128, 129, 130] digit-strings {} sample ['(', ')', ',', '7 Av', '7 Av & 3 St', '7 Av & 6 St', '7 Av & 9 St', '7 Av & Garfield Pl', '8 Av & 11 St', '9 St & 7 Av', '9 St & 8 Av', 'B61']
+brooklyn-parkslope 47 VECTOR_TRANSIT_SELECTION 15 ERR HTTP Error 400: Bad Request
+brooklyn-parkslope 48 VECTOR_COVERAGE z 15 44 tags [1, 119] digit-strings {} sample []
+brooklyn-parkslope 53 VECTOR_ROAD_NETWORK z 15 10530 tags [1, 10, 11, 13, 135, 60, 51] digit-strings {} sample ['10th St', '11th St', '12th St', '1st St', '2nd St', '3rd St', '4th St', '5th St', '6th Ave', '6th St', '7th Ave', '7th St']
+brooklyn-parkslope 54 VECTOR_LAND_COVER z 15 30 tags [1] digit-strings {} sample []
+brooklyn-parkslope 56 VECTOR_STREET_POI z 17 2174 tags [1, 10, 11, 13, 20, 30, 138, 151] digit-strings {} sample ['3rd Street Newsstand & Deli', '7th Ave Sewer & Heating', 'Amaro Spirits and Wine', 'Brooklyn French Bakers', 'Brown Harris Stevens', 'Burger Village', 'Cafe By The Girls', 'Chipotle Mexican Grill', 'Clip Barber & Salon', 'Compass - Park Slope Office', 'Dashing Diva', 'Donavan Thomas: Allstate Insurance']
+brooklyn-parkslope 57 MUNIN_METADATA 17 non-VMP4 b'\n>\x08\xb2'
+brooklyn-parkslope 58 VECTOR_SPR_MERCATOR z 17 23397 tags [1, 100, 101] digit-strings {} sample []
+brooklyn-parkslope 66 VECTOR_SPR_ROADS z 15 7459 tags [1, 10, 11, 13, 20, 31, 51, 141, 152, 153] digit-strings {} sample ['10th St', '11th St', '12th St', '1st St', '2nd St', '3rd St', '4th St', '5th St', '6th Ave', '6th St', '7th Ave', '7th St']
+brooklyn-parkslope 67 VECTOR_SPR_STANDARD z 14 599 tags [1, 10, 11, 13, 20, 30, 20, 32, 52] digit-strings {} sample ['Park Slope', 'Prospect Heights']
+brooklyn-parkslope 68 VECTOR_POI_V2 z 17 2927 tags [1, 10, 11, 13, 20, 30, 144, 151] digit-strings {} sample ['3rd Street Newsstand & Deli', '7th Ave Sewer & Heating', 'Amaro Spirits and Wine', 'Bark Slope Self-Serve', 'Be Pasta', 'Brooklyn French Bakers', 'Brooklyn Pop Up Market', 'Burger Village', 'CWS', 'Cafe By The Girls', 'Calico Critters', 'Chipotle Mexican Grill']
+brooklyn-parkslope 69 VECTOR_POLYGON_SELECTION z 15 30 tags [1] digit-strings {} sample []
+brooklyn-parkslope 70 VL_METADATA 15 non-VMP4 b'\n\x08\x08\xb2'
+brooklyn-parkslope 71 VL_DATA 21 ERR HTTP Error 403: Forbidden
+brooklyn-parkslope 72 PROACTIVE_APP_CLIP 13 ERR HTTP Error 404: Not Found
+brooklyn-parkslope 73 VECTOR_BUILDINGS_V2 z 15 49590 tags [1, 142] digit-strings {} sample []
+brooklyn-parkslope 74 POI_BUSYNESS 21 ERR HTTP Error 404: Not Found
+brooklyn-parkslope 76 SMART_INTERFACE_SELECTION 19 ERR HTTP Error 404: Not Found
+brooklyn-parkslope 80 SMART_DATA_MODE 16 ERR HTTP Error 404: Not Found
+brooklyn-parkslope 83 UNUSED_83 z 15 10671 tags [1, 158] digit-strings {} sample []
+brooklyn-parkslope 84 UNUSED_84 z 14 691 tags [1, 10, 11, 13, 20, 30, 144, 151, 166] digit-strings {} sample ['375 Lincoln Place Owners Corpo', 'Brooklyn Botanic Garden', 'Mr. Boddington’s Studio', 'Robert G Larson - State Farm Insurance Agent']
+brooklyn-parkslope 87 UNUSED_87 z 15 30 tags [1] digit-strings {} sample []
+brooklyn-parkslope 89 UNUSED_89 18 ERR HTTP Error 404: Not Found
+brooklyn-parkslope 90 UNUSED_90 z 15 3008 tags [1, 171, 172] digit-strings {} sample []
+brooklyn-parkslope 96 UNUSED_96 18 ERR HTTP Error 404: Not Found
+brooklyn-parkslope 98 UNUSED_98 20 ERR HTTP Error 400: Bad Request
+brooklyn-parkslope 99 UNUSED_99 14 ERR HTTP Error 400: Bad Request
+brooklyn-parkslope 100 None 13 ERR HTTP Error 400: Bad Request
+sf-noevalley 1 VECTOR_STANDARD z 14 11077 tags [1, 10, 11, 13, 20, 30, 20, 32, 52] digit-strings {} sample ['Diamond Heights', 'Midtown Terrace', 'Miraloma Park', 'Noe Valley']
+sf-noevalley 11 VECTOR_BUILDINGS z 15 46482 tags [1, 104, 139] digit-strings {} sample []
+sf-noevalley 13 VECTOR_POI z 17 2597 tags [1, 10, 11, 13, 20, 30, 151] digit-strings {} sample ['89 Customized', 'After The Rain Counseling Services', 'Aroma Nail Salon', 'Ashley Nicholson Cosmetology', 'Bay Area Street Hockey', 'Blue Ova Health', 'Castro Computer Services', 'Corrigan Financial', 'Dominick Alex', 'Fiddle & Violin Lessons', 'Glo Rituals', 'Hair by Dustin Aguilar']
+sf-noevalley 18 VECTOR_REALISTIC z 15 30 tags [1] digit-strings {} sample []
+sf-noevalley 20 VECTOR_ROADS z 15 4370 tags [1, 10, 11, 13, 20, 31, 51, 141, 152] digit-strings {} sample ['23rd St', '24th St', '25th St', '26th St', '27th St', '28th St', 'Alvarado St', 'Amber Dr', 'Carnelian Way', 'Castro St', 'Cesar Chavez St', 'Clipper St']
+sf-noevalley 22 VECTOR_TRAFFIC_SKELETON 15 non-VMP4 b'@\xec\x04<'
+sf-noevalley 30 VECTOR_VENUES z 15 30 tags [1] digit-strings {} sample []
+sf-noevalley 37 VECTOR_TRANSIT z 15 1355 tags [1, 10, 11, 13, 128, 129] digit-strings {10: (4, ['24', '35', '48', '52'])} sample ['(', ')', ',', '24', '24 Divisadero', '24th St & Castro St', '24th St & Diamond St', '24th St & Douglass St', '24th St & Hoffman Ave', '24th St & Noe St', '25th St & Noe St', '26th St & Castro St']
+sf-noevalley 47 VECTOR_TRANSIT_SELECTION 15 ERR HTTP Error 400: Bad Request
+sf-noevalley 48 VECTOR_COVERAGE z 15 44 tags [1, 119] digit-strings {} sample []
+sf-noevalley 53 VECTOR_ROAD_NETWORK z 15 14858 tags [1, 10, 11, 13, 135, 60, 51] digit-strings {} sample ['23rd St', '24th St', '25th St', '26th St', '27th St', '28th St', 'Alvarado St', 'Amber Dr', 'Carnelian Way', 'Castro St', 'Cesar Chavez St', 'Clipper St']
+sf-noevalley 54 VECTOR_LAND_COVER z 15 30 tags [1] digit-strings {} sample []
+sf-noevalley 56 VECTOR_STREET_POI z 17 1199 tags [1, 10, 11, 13, 20, 30, 138, 151] digit-strings {} sample ['Aroma Nail Salon', 'Blue Ova Health', 'Castro Computer Services', 'Corrigan Financial', 'Hamano Sushi', 'James Lick Middle School', 'LeQuy Restaurant', 'Lyft Bike', "Mary's Exchange", 'Memento SF', "Michelle's Tailor", 'Nail Chic Only']
+sf-noevalley 57 MUNIN_METADATA 17 non-VMP4 b'\n4\x08\xac'
+sf-noevalley 58 VECTOR_SPR_MERCATOR z 17 23034 tags [1, 100, 101] digit-strings {} sample []
+sf-noevalley 66 VECTOR_SPR_ROADS z 15 10418 tags [1, 10, 11, 13, 20, 31, 51, 141, 152, 153] digit-strings {} sample ['23rd St', '24th St', '25th St', '26th St', '27th St', '28th St', 'Alvarado St', 'Amber Dr', 'Carnelian Way', 'Castro St', 'Cesar Chavez St', 'Clipper St']
+sf-noevalley 67 VECTOR_SPR_STANDARD z 14 651 tags [1, 10, 11, 13, 20, 30] digit-strings {} sample ['Diamond Heights', 'Midtown Terrace', 'Miraloma Park', 'Noe Valley']
+sf-noevalley 68 VECTOR_POI_V2 z 17 2650 tags [1, 10, 11, 13, 20, 30, 144, 151] digit-strings {} sample ['89 Customized', 'After The Rain Counseling Services', 'Aroma Nail Salon', 'Blue Ova Health', 'Castro Computer Services', 'Corrigan Financial', 'Fiddle & Violin Lessons', 'Glo Rituals', 'Hamano Sushi', 'Healing Hibiscus', 'James Lick Middle School', 'Juan V Moreano @ salon mio mio']
+sf-noevalley 69 VECTOR_POLYGON_SELECTION z 15 30 tags [1] digit-strings {} sample []
+sf-noevalley 70 VL_METADATA 15 non-VMP4 b'\n\x08\x08\xf7'
+sf-noevalley 71 VL_DATA 21 ERR HTTP Error 403: Forbidden
+sf-noevalley 72 PROACTIVE_APP_CLIP 13 ERR HTTP Error 404: Not Found
+sf-noevalley 73 VECTOR_BUILDINGS_V2 z 15 56845 tags [1, 142] digit-strings {} sample []
+sf-noevalley 74 POI_BUSYNESS 21 ERR HTTP Error 404: Not Found
+sf-noevalley 76 SMART_INTERFACE_SELECTION 19 ERR HTTP Error 404: Not Found
+sf-noevalley 80 SMART_DATA_MODE 16 ERR HTTP Error 404: Not Found
+sf-noevalley 83 UNUSED_83 z 15 12530 tags [1, 158] digit-strings {} sample []
+sf-noevalley 84 UNUSED_84 z 14 30 tags [1] digit-strings {} sample []
+sf-noevalley 87 UNUSED_87 z 15 30 tags [1] digit-strings {} sample []
+sf-noevalley 89 UNUSED_89 18 ERR HTTP Error 404: Not Found
+sf-noevalley 90 UNUSED_90 z 15 8728 tags [1, 171, 172] digit-strings {} sample []
+sf-noevalley 96 UNUSED_96 18 ERR HTTP Error 404: Not Found
+sf-noevalley 98 UNUSED_98 20 ERR HTTP Error 400: Bad Request
+sf-noevalley 99 UNUSED_99 14 ERR HTTP Error 400: Bad Request
+sf-noevalley 100 None 13 ERR HTTP Error 400: Bad Request

@@ -31,7 +31,9 @@
   "C4": {
    "status": "pass",
    "evidence": [
-    "findings.md"
+    "findings.md",
+    "outputs/vectorkit_0xbd_0xbf_hits.txt",
+    "outputs/geoservices_0xbe_0xbf_context.txt"
    ]
   }
  },
@@ -65,6 +67,11 @@
    "command": "python3 -I -B outputs/probe_us_numbers.py",
    "exit_status": 0,
    "output": "outputs/probe_us_numbers_run.txt"
+  },
+  {
+   "command": "llvm-objdump-18 -d --no-show-raw-insn VectorKit | grep (mov|cmp) w,#0xbd..0xbf; same for GeoServices",
+   "exit_status": 0,
+   "output": "outputs/geoservices_0xbe_0xbf_context.txt"
   }
  ],
  "remaining": [

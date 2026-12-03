@@ -24,6 +24,7 @@ def accesskey(url):
     return url+sep+'sid='+sid+'&accessKey='+f"{ts}_{p3}_"+urllib.parse.quote(base64.b64encode(ct).decode(),safe='')
 def get(st,z,x,y):
     url,ver,cov=cands[st][0]; h=c.tile_headers(url,ver,token,st,z,x,y)
+    url=url+('&' if '?' in url else '?')+f'z={z}&x={x}&y={y}'  # edge cache ignored XYZ headers once; key the URL by tile
     try: return c.fetch(url,h,c.MAX_TILE)
     except Exception as e:
         if '403' not in str(e): raise

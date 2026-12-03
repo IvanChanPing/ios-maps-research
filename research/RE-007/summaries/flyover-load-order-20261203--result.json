@@ -1,0 +1,295 @@
+{
+  "timestamp": "2026-12-03 05:25",
+  "target_sha256": "306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749",
+  "evidence_id": "ev_213516b645ec5e0a97fee6016fc8f2921958d943c158643f0cbf823582c6755e",
+  "evidence_path": "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-541c8ad9c555e7aa-0.json",
+  "evidence_sha256": "3f788353a476dce4d0b49e26ba89be8fb18b6fd7d4b5fcd66c10814c1fea2453",
+  "counts": {
+    "expected_requests": 2,
+    "retrieved_requests": 2,
+    "nodes": 1817,
+    "edges": 2276,
+    "duplicate_nodes": 0,
+    "duplicate_edges": 0,
+    "missing_page_nodes": 0,
+    "procedures": 7,
+    "decompilation_attempts": 8
+  },
+  "findings": [
+    "encodeFlyoverKey constructs layer 0x4b request keys, passing the optional unsigned value to LayerDataRequestKey when present. Its constructor writes that value at +0x60 and presence at +0x64.",
+    "LayerDataCollector::addDataKey deduplicates request keys through its hash table, appends a holder only for a new key, and appends a LayerDataIndex even for an existing key. This establishes collector insertion behavior, not network dispatch ordering."
+  ],
+  "limits": {
+    "truncated": true,
+    "unknowns": [
+      {
+        "procedure": "0x1b65b50d8",
+        "address": "0x1b65b51c8",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b65b50d8",
+        "address": "0x1b65b5254",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b65a6528",
+        "address": "0x1b65a65f0",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b65656f8",
+        "address": "0x1b6565760",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b8125fc0",
+        "address": null,
+        "reason": "Invalid analysis input for analyze_function"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": "0x1b769ec40",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": "0x1b769eccc",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": "0x1b769ecf8",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": "0x1b769ed90",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": "0x1b769edac",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": "0x1b769ee00",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": "0x1b69f0784",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": "0x1b69f0800",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": "0x1b69f0888",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": "0x1b69f08a4",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": "0x1b69f08c8",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": "0x1b69f08cc",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": "0x1b769ce10",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": "0x1b769ce90",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": "0x1b769cea4",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": "0x1b769cf04",
+        "reason": "Call target unresolved"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": "0x1b769cf0c",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": "0x1b769cf20",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": "0x1b769cf30",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": "0x1b769cf50",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": "0x1b769cf54",
+        "reason": "Call depth budget reached"
+      },
+      {
+        "procedure": "0x1b654b2c0",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8125fc0 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b654b2c0",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8125fc0 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b654b2c0",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8125fc0 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b65b50d8",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8126080 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b65b50d8",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8126080 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b65a6528",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b769e978 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b65656f8",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8126060 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8126080 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8126080 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8150950 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8125a50 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b68f9570 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769eb40",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8125a50 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8150950 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8125fc0 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8125fc0 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8150910 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b76b114c are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b69f06c4",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b76b114c are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8150950 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8125fc0 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b769cf58 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8125b10 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8125fc0 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b8150910 are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b76b114c are unavailable or omitted"
+      },
+      {
+        "procedure": "0x1b769cd50",
+        "address": null,
+        "reason": "Parameter bindings for 0x1b76b114c are unavailable or omitted"
+      }
+    ],
+    "interpretation": "Static dependency analysis; scheduler priority direction, final download order and runtime indirect target are not established by this bounded collector graph."
+  },
+  "next": "Trace the consumer of LayerDataCollector holder/index vectors into request scheduling; distinguish selection order, deduplication and network dispatch.",
+  "session_retained": true
+}

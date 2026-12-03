@@ -1,0 +1,49 @@
+{
+  "task_id": "RE-007",
+  "target_sha256": "306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749",
+  "base_commit": "264ebb7b7b431100c278a79387088771eec26a99",
+  "criteria": {
+    "C1": {
+      "status": "pass",
+      "evidence": [
+        "manifest.json",
+        "receipt.json"
+      ]
+    },
+    "C2": {
+      "status": "pass",
+      "evidence": [
+        "manifest.json",
+        "receipt.json"
+      ]
+    },
+    "C3": {
+      "status": "pass",
+      "evidence": [
+        "findings.md",
+        "pulls.json"
+      ]
+    },
+    "C4": {
+      "status": "incomplete",
+      "evidence": [
+        "download-verification.json"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "command": "Python tarfile archive member SHA256 verification against collected source bytes",
+      "exit_status": 0,
+      "output": "receipt.json"
+    },
+    {
+      "command": "HTTPS release download-back with streaming SHA256 comparison",
+      "exit_status": 0,
+      "output": "download-verification.json"
+    }
+  ],
+  "remaining": [
+    "Contribution branch and PR remote readback pending. Independent native semantic review remains separate from this publication."
+  ]
+}

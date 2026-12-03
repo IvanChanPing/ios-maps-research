@@ -1,0 +1,13 @@
+{
+  "source_hashes": {
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-native-colors-codex/renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/MapRoadLabels.java": "ea0cd8575794e3534f05432c8fc78aa05d22f647b70255f1d8417471fc78ee7d",
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-native-colors-codex/renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/NativeMapGeometry.java": "c9a84ad21f66b7fe683d310c77b8d36b4d2abb7d1fa9a477eb82036a398bfeab",
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-native-colors-codex/renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/RoadLabelDirection.java": "6f2b742870b9fa0a98349be3371d680f26dd131ec68c901fd9827e1987e734bb"
+  },
+  "host_result": "PASS checks=465 realLabels=227 coordinates=2700 overview=11.309932474020215 close=45.000009659347135 cache=6\n",
+  "parser_result": "PARSE PASS: 3 source file\n",
+  "live_config_exact_delta": true,
+  "bridge_fixture_present": false,
+  "android_compiled": false,
+  "ui_tested": false
+}

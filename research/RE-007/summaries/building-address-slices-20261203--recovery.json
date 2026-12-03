@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-03 17:12:08 UTC",
+  "error_offset": 323140,
+  "offset": 744994,
+  "receipt": {
+    "bytes": 809,
+    "evidence_id": null,
+    "isError": false,
+    "output": "codex-building-address-recover-20261203",
+    "path": "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/codex-building-address-recover-20261203.json",
+    "sha256": "60844c51a2adc3847757ae23cf0607e921a1afe5f6e4f09d679d3a1cd20e4943"
+  },
+  "request": {
+    "arguments": {
+      "path": "/mnt/HC_Volume_105518598/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/VectorKit",
+      "provider_id": "ghidra"
+    },
+    "name": "open_binary",
+    "output": "codex-building-address-recover-20261203"
+  },
+  "state": "received"
+}

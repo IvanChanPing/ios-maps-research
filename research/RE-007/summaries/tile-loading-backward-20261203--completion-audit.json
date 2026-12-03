@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-12-03 05:24",
+  "target_sha256": "306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749",
+  "batch": {
+    "expected": 6,
+    "retrieved": 6,
+    "missing": 0
+  },
+  "closed": [
+    "Recovered both final encoder calls and both collector enqueue calls from complete original assembly, beyond the provider high-pcode cutoff.",
+    "Bound selected priority x25 to encoder x3, then constructor x4, then request key uint32+0x60 and present flag+0x64.",
+    "Bound normal request type0 and additional request type1 gated by requester byte+0x14==1.",
+    "Bound request data type75 and seven four-byte payload insertions from original encoder assembly.",
+    "Collector checks existing request-key entry before adding a holder, and appends the key-to-QuadTile/index relationship."
+  ],
+  "not_closed": [
+    "Concrete runtime requester target of prefetch virtual slot+0x18. Returned xref0x2e66d8dd3 is unnamed, non-pointer-aligned data, not proof of a vtable.",
+    "Complete transitive tile-selection/LOD/control dependencies remain outside the recovered requester graph.",
+    "Actual device tile download execution not observed."
+  ],
+  "evidence": [
+    {
+      "id": "ev_af39f5d09164edbc4b92fc0cc90b806f3ca22f0441c6d9450afcaaf04c129229",
+      "operation": "xrefs",
+      "parameters": {
+        "address": "0x1b6c16cc0"
+      }
+    },
+    {
+      "id": "ev_764942be50b183b6af40172babd11126d9453bcf14b46d92fbe86d9e49015a15",
+      "operation": "procedure_assembly",
+      "parameters": {
+        "procedure": "0x1b74dbdb0"
+      }
+    },
+    {
+      "id": "ev_0771aec455f2409fd61d711544c3c5ee127fdba301eb41fe9ed24707231a3886",
+      "operation": "procedure_pseudo_code",
+      "parameters": {
+        "procedure": "0x1b65b8e04"
+      }
+    },
+    {
+      "id": "ev_da29cdfae0ee7bf28174da4b1501ef013fc1e746675ecd6872b7ea53f65e6fee",
+      "operation": "procedure_pseudo_code",
+      "parameters": {
+        "procedure": "0x1b65b50d8"
+      }
+    },
+    {
+      "id": "ev_e812aa20dcef22d541f4aabeb9d0adeef2f4d119d21abd354a95e19f6debd487",
+      "operation": "list_names",
+      "parameters": {
+        "address": "0x2e66d8dd3"
+      }
+    },
+    {
+      "id": "ev_4ebeac5108632471ac649827c7361a78c3f74a20555616ad0f435cfadadb71cd",
+      "operation": "read_bytes",
+      "parameters": {
+        "address": "0x2e66d8dab",
+        "length": 80
+      }
+    }
+  ],
+  "artifacts": [
+    "consolidated-slices.json",
+    "final-batch/bundle.json"
+  ],
+  "goal_complete": false,
+  "next": "Resolve concrete prefetch requester registration/vtable using original image metadata and saved World/LayerDataSource registration evidence; retain all sessions."
+}

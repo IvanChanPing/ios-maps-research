@@ -1,0 +1,21 @@
+{
+  "native_expected": 77,
+  "native_retrieved": 77,
+  "native_errors": [],
+  "missing": [],
+  "source_count": 9,
+  "snapshot_matches": 5,
+  "real_attribute_rows": 64,
+  "component_probes": 128,
+  "zoom_rows": 3072,
+  "fixture_contains_97th": false,
+  "output": "/mnt/HC_Volume_105518598/agent-work/verification/native-label-density-20261203/road-label-evidence.json",
+  "bytes": 3821736,
+  "sha256": "7680d69d639109615cee70216650c71517a524120dca74f46c0ab31ef9851285",
+  "focused_output": "/mnt/HC_Volume_105518598/agent-work/verification/native-label-density-20261203/road-label-focus.txt",
+  "focused_bytes": 83343,
+  "focused_sha256": "daa98cd9c8e0a99ebb822a63434fdf034deda5184e4181949cd02435f8be2d43",
+  "app_modified": false,
+  "apk_compiled": false,
+  "collector_sha256": "28147a906f4c5697ecf0d780ff10fcb31a51672e25d55a3bbaa037a463400442"
+}

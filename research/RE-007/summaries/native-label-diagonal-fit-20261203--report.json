@@ -1,0 +1,70 @@
+{
+  "results": [
+    {
+      "argv": [
+        "javac",
+        "-cp",
+        "/mnt/HC_Volume_105518598/agent-work/verification/native-label-visibility-20261203/classes",
+        "-d",
+        "/mnt/HC_Volume_105518598/agent-work/verification/native-label-diagonal-fit-20261203/classes",
+        "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-native-colors-codex/renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/NativeMapGeometry.java",
+        "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-native-colors-codex/renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/RoadLabelReadability.java",
+        "/mnt/HC_Volume_105518598/agent-work/verification/native-label-diagonal-fit-20261203/ReadabilityProbe.java",
+        "/mnt/HC_Volume_105518598/agent-work/verification/native-label-visibility-20261203/VisibilityProbe.java",
+        "/mnt/HC_Volume_105518598/agent-work/verification/native-label-density-20261203/size-correction/ParseJava.java"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "java",
+        "-cp",
+        "/mnt/HC_Volume_105518598/agent-work/verification/native-label-diagonal-fit-20261203/classes",
+        "com.iosmaps.renderer.demo.ReadabilityProbe"
+      ],
+      "exit": 0,
+      "stdout": "PASS readability checks=12 diagonal overview hidden/zoom-in admitted;axis labels preserved\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "java",
+        "-cp",
+        "/mnt/HC_Volume_105518598/agent-work/verification/native-label-diagonal-fit-20261203/classes:/mnt/HC_Volume_105518598/agent-work/verification/native-label-visibility-20261203/classes",
+        "com.iosmaps.renderer.demo.VisibilityProbe",
+        "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-native-colors-codex/renderer-core/android-demo/app/src/main/assets",
+        "/mnt/HC_Volume_105518598/agent-work/verification/native-label-visibility-20261203"
+      ],
+      "exit": 0,
+      "stdout": "PASS real attribute sets=64 real labels=227 cacheFormat=5 cacheBytes=320569\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "java",
+        "-cp",
+        "/mnt/HC_Volume_105518598/agent-work/verification/native-label-diagonal-fit-20261203/classes",
+        "ParseJava",
+        "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-native-colors-codex/renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/MapRoadLabels.java",
+        "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-native-colors-codex/renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/RoadLabelReadability.java",
+        "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-native-colors-codex/renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/NativeMapGeometry.java"
+      ],
+      "exit": 0,
+      "stdout": "PARSE PASS: 3 source file\n",
+      "stderr": ""
+    }
+  ],
+  "source_hashes": {
+    "MapRoadLabels.java": "1f71d0decd8ccb52537ec0389a3a792ac774c262e55b0f9c4c969067aab5c54b",
+    "RoadLabelReadability.java": "f1742f535724305eb5f0af2aa4d82355b8d061fddff02632357f390ecdab1f29",
+    "NativeMapGeometry.java": "e6c8cb1a30363463cdf7c2eeb38dc7458c86c8f67e8be46800965ece659dd299"
+  },
+  "averaging_undone": true,
+  "geometry_exact_original": true,
+  "old_helper_removed": true,
+  "rejected_config_key_removed": true,
+  "android_compiled": false,
+  "ui_tested": false
+}

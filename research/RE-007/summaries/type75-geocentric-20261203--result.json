@@ -1,0 +1,35 @@
+{
+  "expected": 2,
+  "retrieved": 2,
+  "missing": 0,
+  "results": [
+    {
+      "request": {
+        "name": "procedure_pseudo_code",
+        "arguments": {
+          "procedure": "0x1b74dc460"
+        },
+        "output": "auto-db359d918cb36ed2-0"
+      },
+      "path": "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-db359d918cb36ed2-0.json",
+      "sha256": "180bcaca8538cd298c55047b4ef6e2c384572256102de526bf84b95283ab8db1"
+    },
+    {
+      "request": {
+        "name": "procedure_callees",
+        "arguments": {
+          "procedure": "0x1b74dc460"
+        },
+        "output": "auto-db359d918cb36ed2-1"
+      },
+      "path": "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-db359d918cb36ed2-1.json",
+      "sha256": "88c90dec92e18d2d540359120b8bf345b995d5cfbb88b2f0c2b1dbbe9c6e44c8"
+    }
+  ],
+  "identity": {
+    "path": "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-db359d918cb36ed2-identity-step.json",
+    "sha256": "d7b43e9deb847f018d78cc5f80fd3cfb6bc7a0473b8223c2f0ba74c711440c88"
+  },
+  "session_retained": true,
+  "boundary": "Planned requests collected; semantic coverage needs review."
+}

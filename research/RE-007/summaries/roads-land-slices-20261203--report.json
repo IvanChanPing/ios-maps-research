@@ -1,0 +1,79 @@
+{
+  "expected": 3,
+  "missing": 0,
+  "retrieved": 3,
+  "runtime_verified": false,
+  "slices": [
+    {
+      "call_boundaries": 28,
+      "data_operations": 300,
+      "direct_call_targets": [
+        "0x1b6559d2c",
+        "0x1b6b8a9f8"
+      ],
+      "evidence_id": "ev_aed666057c34c205a7c71bd9dcf58773831f0359efd5f24aebb9437e3a78ab31",
+      "function": "0x1b65216c8",
+      "memory_boundaries": 46,
+      "missing_edges": 0,
+      "name": "md::getRoadWidths",
+      "predicate_operations": 330,
+      "provider_edges": 521,
+      "provider_known_omitted_edges": 0,
+      "provider_known_omitted_inputs": 0,
+      "provider_omitted_operations_lower_bound": 0,
+      "provider_operations": 458,
+      "provider_truncated": false,
+      "scope": "Intraprocedural exported def-use closure. Predicate envelope is conservative, not a computed control-dependence graph. Calls, aliasing and runtime inputs remain explicit; no argument-to-parameter binding is guessed.",
+      "source_path": "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/label-trace-a0df5496abe62c1aaea6bad2d213deafe1b33cffd0b16b874892a61e59ee3e81.json",
+      "source_sha256": "7704c172e767a44d878d1ecbbc0dde69ec595e84a677871ee553de4dc6f90457"
+    },
+    {
+      "call_boundaries": 6,
+      "data_operations": 239,
+      "direct_call_targets": [
+        "0x1b8101170",
+        "0x1b81260e0",
+        "0x1b8150950"
+      ],
+      "evidence_id": "ev_a20faa17f790ff5b04ec0fa746920b61313a26d214f7c63c0fde5c5e4219cea3",
+      "function": "0x1b724b9cc",
+      "memory_boundaries": 54,
+      "missing_edges": 0,
+      "name": "md::PolygonLayerDataSource::createPolygonTileData",
+      "predicate_operations": 762,
+      "provider_edges": 3765,
+      "provider_known_omitted_edges": 385,
+      "provider_known_omitted_inputs": 0,
+      "provider_omitted_operations_lower_bound": 1,
+      "provider_operations": 3000,
+      "provider_truncated": true,
+      "scope": "Intraprocedural exported def-use closure. Predicate envelope is conservative, not a computed control-dependence graph. Calls, aliasing and runtime inputs remain explicit; no argument-to-parameter binding is guessed.",
+      "source_path": "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/label-trace-4ac4187b17713d91e3bec2ab0382896a702f437e856396211384eb42bcee4a67.json",
+      "source_sha256": "5ab2e0443a5d44251e8c8d43422c021dea4338d905d39a8a366186477120c66d"
+    },
+    {
+      "call_boundaries": 5,
+      "data_operations": 144,
+      "direct_call_targets": [
+        "0x1b64981d4",
+        "0x1b812c4f0",
+        "0x1b812c500"
+      ],
+      "evidence_id": "ev_1664f3744d0c7e604ef41f91d2ba68511bdc0713009849fd48cf0ba9fb3e9fc4",
+      "function": "0x1b724e688",
+      "memory_boundaries": 72,
+      "missing_edges": 0,
+      "name": "____ZNK2md22PolygonLayerDataSource11buildMeshesERKN3geo8QuadTileERNSt3__16vectorINS1_11_retain_ptrIU8__strongP14VKPolygonGroupNS1_16_retain_objc_arcENS1_17_release_objc_arcENS1_10_hash_objcENS1_11_equal_objcEEENS5_9allocatorISF_EEEERNS5_13unordered_mapIySF_NS5_4hashIyEENS5_8equal_toIyEENSG_INS5_4pairIKySF_EEEEEERNS6_INS5_10shared_ptrINS_21GEOVectorTileResourceEEENSG_ISX_EEEERNS_12TriangulatorIfEERKNSV_IN3gss17StylesheetManagerINS14_10PropertyIDEEEEEf_block_invoke",
+      "predicate_operations": 840,
+      "provider_edges": 1606,
+      "provider_known_omitted_edges": 0,
+      "provider_known_omitted_inputs": 0,
+      "provider_omitted_operations_lower_bound": 0,
+      "provider_operations": 1205,
+      "provider_truncated": false,
+      "scope": "Intraprocedural exported def-use closure. Predicate envelope is conservative, not a computed control-dependence graph. Calls, aliasing and runtime inputs remain explicit; no argument-to-parameter binding is guessed.",
+      "source_path": "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/label-trace-bfaef058d5b58a59575a22ade63982f1c6ff5bc2a5327462586df621e29e341b.json",
+      "source_sha256": "46ed4ec17f3a803a150f55c34bc4c8fb9f034cb1e114b53c3ae628e654b55449"
+    }
+  ]
+}

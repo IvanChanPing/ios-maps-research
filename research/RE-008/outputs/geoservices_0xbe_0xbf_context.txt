@@ -1,0 +1,411 @@
+1905f69ac:     	b	0x1905f6c4c <__ZN3geo5codec22initWithVMP4AndLocDataEPhmPKhmPK16GeoCodecsTileKeyRNS0_12PBDataReaderERK28GeoCodecsVMP4DecodingOptions+0x21d0>
+1905f69b0:     	mov	w8, #0xbd               ; =189
+1905f69b4:     	b	0x1905f6c48 <__ZN3geo5codec22initWithVMP4AndLocDataEPhmPKhmPK16GeoCodecsTileKeyRNS0_12PBDataReaderERK28GeoCodecsVMP4DecodingOptions+0x21cc>
+1905f69b8:     	adrp	x8, 0x1e0186000 <_objc_msgSend$zoomsCount+0x4ca67020>
+1905f69bc:     	ldr	x8, [x8, #0x228]
+1905f69c0:     	ldr	x0, [x8]
+1905f69c4:     	mov	w8, #0x153              ; =339
+1905f69c8:     	b	0x1905f5998 <__ZN3geo5codec22initWithVMP4AndLocDataEPhmPKhmPK16GeoCodecsTileKeyRNS0_12PBDataReaderERK28GeoCodecsVMP4DecodingOptions+0xf1c>
+1905f69cc:     	mov	w8, #0xbe               ; =190
+1905f69d0:     	b	0x1905f6c48 <__ZN3geo5codec22initWithVMP4AndLocDataEPhmPKhmPK16GeoCodecsTileKeyRNS0_12PBDataReaderERK28GeoCodecsVMP4DecodingOptions+0x21cc>
+1905f69d4:     	mov	w8, #0x156              ; =342
+1905f69d8:     	adrp	x9, 0x1e0186000 <_objc_msgSend$zoomsCount+0x4ca67020>
+1905f69dc:     	ldr	x9, [x9, #0x228]
+1905f69e0:     	ldr	x0, [x9]
+1905f69e4:     	b	0x1905f5998 <__ZN3geo5codec22initWithVMP4AndLocDataEPhmPKhmPK16GeoCodecsTileKeyRNS0_12PBDataReaderERK28GeoCodecsVMP4DecodingOptions+0xf1c>
+1905f69e8:     	mov	w8, #0xbf               ; =191
+1905f69ec:     	b	0x1905f6c48 <__ZN3geo5codec22initWithVMP4AndLocDataEPhmPKhmPK16GeoCodecsTileKeyRNS0_12PBDataReaderERK28GeoCodecsVMP4DecodingOptions+0x21cc>
+1905f69f0:     	str	x11, [x25, #0x18]
+--
+190dcb65c:     	bl	0x1980fda70 <_objc_msgSend$zoomsCount+0x49dea90>
+190dcb660:     	cbnz	x20, 0x190dcb548 <-[GEODirectionsRequester(Internal) startRequest:traits:auditToken:skipFinalize:useBackgroundURL:requestPriority:callbackQueue:finished:networkActivity:error:]+0x90>
+190dcb664:     	adrp	x8, 0x1e010b000 <_objc_msgSend$zoomsCount+0x4c9ec020>
+190dcb668:     	ldr	x21, [x8, #0xbb8]
+190dcb66c:     	adrp	x16, 0x190413000 <__GEOConfigCallObjCMetadataFn+0x7ce8>
+190dcb670:     	add	x16, x16, #0xebc
+190dcb674:     	paciza	x16
+190dcb678:     	mov	x1, x16
+190dcb67c:     	mov	w0, #0xbf               ; =191
+190dcb680:     	movk	w0, #0x4000, lsl #16
+190dcb684:     	bl	0x19046d2d0 <_GEOConfigGetInteger>
+--
+190e36058:     	tbz	w0, #0x0, 0x190e36080 <-[GEOPDSUserActionMetadataElement _initWithDictionary:isJSON:]+0x2a50>
+190e3605c:     	mov	w23, #0x12f             ; =303
+190e36060:     	b	0x190e3ab34 <-[GEOPDSUserActionMetadataElement _initWithDictionary:isJSON:]+0x7504>
+190e36064:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+190e36068:     	add	x2, x2, #0x150
+190e3606c:     	mov	x0, x23
+190e36070:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+190e36074:     	tbz	w0, #0x0, 0x190e3609c <-[GEOPDSUserActionMetadataElement _initWithDictionary:isJSON:]+0x2a6c>
+190e36078:     	mov	w27, #0xbe              ; =190
+190e3607c:     	b	0x190e336d8 <-[GEOPDSUserActionMetadataElement _initWithDictionary:isJSON:]+0xa8>
+190e36080:     	adrp	x2, 0x1e3532000 <_xpc_user_sessions_get_foreground_uid+0x1e3532000>
+--
+190e36090:     	tbz	w0, #0x0, 0x190e360b8 <-[GEOPDSUserActionMetadataElement _initWithDictionary:isJSON:]+0x2a88>
+190e36094:     	mov	w23, #0x130             ; =304
+190e36098:     	b	0x190e3ab34 <-[GEOPDSUserActionMetadataElement _initWithDictionary:isJSON:]+0x7504>
+190e3609c:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+190e360a0:     	add	x2, x2, #0x170
+190e360a4:     	mov	x0, x23
+190e360a8:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+190e360ac:     	tbz	w0, #0x0, 0x190e360d4 <-[GEOPDSUserActionMetadataElement _initWithDictionary:isJSON:]+0x2aa4>
+190e360b0:     	mov	w27, #0xbf              ; =191
+190e360b4:     	b	0x190e336d8 <-[GEOPDSUserActionMetadataElement _initWithDictionary:isJSON:]+0xa8>
+190e360b8:     	adrp	x2, 0x1e3532000 <_xpc_user_sessions_get_foreground_uid+0x1e3532000>
+--
+190e70320:     	bl	0x1980fc400 <_objc_msgSend$zoomsCount+0x49dd420>
+
+0000000190e70324 <___34-[GEOComposedRoute persistentData]_block_invoke>:
+190e70324:     	pacibsp
+190e70328:     	stp	x29, x30, [sp, #-0x10]!
+190e7032c:     	mov	x29, sp
+190e70330:     	mov	x0, x1
+190e70334:     	bl	0x19803f0d0 <_objc_msgSend$zoomsCount+0x49200f0>
+190e70338:     	cmp	x0, #0xbf
+190e7033c:     	cset	w0, eq
+190e70340:     	ldp	x29, x30, [sp], #0x10
+--
+1912c7940:     	ldr	x0, [sp, #0x8]
+1912c7944:     	bl	0x19803f510 <_objc_msgSend$zoomsCount+0x4920530>
+1912c7948:     	cmp	w0, #0x1
+1912c794c:     	cset	w25, eq
+1912c7950:     	adrp	x16, 0x190413000 <__GEOConfigCallObjCMetadataFn+0x7ce8>
+1912c7954:     	add	x16, x16, #0xebc
+1912c7958:     	paciza	x16
+1912c795c:     	mov	x1, x16
+1912c7960:     	mov	w0, #0xbe               ; =190
+1912c7964:     	movk	w0, #0x4000, lsl #16
+1912c7968:     	bl	0x19041622c <_GEOConfigGetBOOL>
+--
+191977f00:     	mov	w8, #0x1                ; =1
+191977f04:     	str	x8, [x19, #0x88]
+191977f08:     	mov	x8, #-0x4080000000000000 ; =-4647714815446351872
+191977f0c:     	str	x8, [x19, #0x68]
+191977f10:     	adrp	x16, 0x190413000 <__GEOConfigCallObjCMetadataFn+0x7ce8>
+191977f14:     	add	x16, x16, #0xebc
+191977f18:     	paciza	x16
+191977f1c:     	mov	x1, x16
+191977f20:     	mov	w0, #0xbf               ; =191
+191977f24:     	movk	w0, #0x4000, lsl #16
+191977f28:     	bl	0x19046d2d0 <_GEOConfigGetInteger>
+--
+191bd733c:     	adrp	x23, 0x1e35b6000 <_xpc_user_sessions_get_foreground_uid+0x1e35b6000>
+191bd7340:     	add	x23, x23, #0xf90
+191bd7344:     	b	0x191bd749c <-[GEOComposedRouteVisualInfo description]+0x2b0>
+191bd7348:     	mov	w9, #0x63               ; =99
+191bd734c:     	movk	w9, #0x1, lsl #16
+191bd7350:     	cmp	x8, x9
+191bd7354:     	b.gt	0x191bd73bc <-[GEOComposedRouteVisualInfo description]+0x1d0>
+191bd7358:     	cbz	x8, 0x191bd7450 <-[GEOComposedRouteVisualInfo description]+0x264>
+191bd735c:     	cmp	x8, #0xbf
+191bd7360:     	b.eq	0x191bd7468 <-[GEOComposedRouteVisualInfo description]+0x27c>
+191bd7364:     	mov	w9, #0x5e               ; =94
+--
+191c815c8:     	tbz	w0, #0x0, 0x191c815d4 <-[GEODailyUseSummaryUseEvent StringAsEventType:]+0x14e0>
+191c815cc:     	mov	w20, #0xbd              ; =189
+191c815d0:     	b	0x191c822bc <-[GEODailyUseSummaryUseEvent StringAsEventType:]+0x21c8>
+191c815d4:     	adrp	x2, 0x1e35c6000 <_xpc_user_sessions_get_foreground_uid+0x1e35c6000>
+191c815d8:     	add	x2, x2, #0x5d0
+191c815dc:     	mov	x0, x19
+191c815e0:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191c815e4:     	tbz	w0, #0x0, 0x191c815f0 <-[GEODailyUseSummaryUseEvent StringAsEventType:]+0x14fc>
+191c815e8:     	mov	w20, #0xbf              ; =191
+191c815ec:     	b	0x191c822bc <-[GEODailyUseSummaryUseEvent StringAsEventType:]+0x21c8>
+191c815f0:     	adrp	x2, 0x1e35c6000 <_xpc_user_sessions_get_foreground_uid+0x1e35c6000>
+--
+191c84fd4:     	tbz	w0, #0x0, 0x191c84fe0 <-[GEODailyUseSummaryUseEvent _initWithDictionary:isJSON:]+0x157c>
+191c84fd8:     	mov	w24, #0xbd              ; =189
+191c84fdc:     	b	0x191c85cc8 <-[GEODailyUseSummaryUseEvent _initWithDictionary:isJSON:]+0x2264>
+191c84fe0:     	adrp	x2, 0x1e35c6000 <_xpc_user_sessions_get_foreground_uid+0x1e35c6000>
+191c84fe4:     	add	x2, x2, #0x5d0
+191c84fe8:     	mov	x0, x23
+191c84fec:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191c84ff0:     	tbz	w0, #0x0, 0x191c84ffc <-[GEODailyUseSummaryUseEvent _initWithDictionary:isJSON:]+0x1598>
+191c84ff4:     	mov	w24, #0xbf              ; =191
+191c84ff8:     	b	0x191c85cc8 <-[GEODailyUseSummaryUseEvent _initWithDictionary:isJSON:]+0x2264>
+191c84ffc:     	adrp	x2, 0x1e35c6000 <_xpc_user_sessions_get_foreground_uid+0x1e35c6000>
+--
+191cff740:     	tbz	w0, #0x0, 0x191cff74c <-[GEOLogMsgEventDisplayAnalytic StringAsDisplayActionTrigger:]+0x14a0>
+191cff744:     	mov	w20, #0xbd              ; =189
+191cff748:     	b	0x191cfe2dc <-[GEOLogMsgEventDisplayAnalytic StringAsDisplayActionTrigger:]+0x30>
+191cff74c:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191cff750:     	add	x2, x2, #0x150
+191cff754:     	mov	x0, x19
+191cff758:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191cff75c:     	tbz	w0, #0x0, 0x191cff768 <-[GEOLogMsgEventDisplayAnalytic StringAsDisplayActionTrigger:]+0x14bc>
+191cff760:     	mov	w20, #0xbe              ; =190
+191cff764:     	b	0x191cfe2dc <-[GEOLogMsgEventDisplayAnalytic StringAsDisplayActionTrigger:]+0x30>
+191cff768:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191cff76c:     	add	x2, x2, #0x170
+191cff770:     	mov	x0, x19
+191cff774:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191cff778:     	tbz	w0, #0x0, 0x191cff784 <-[GEOLogMsgEventDisplayAnalytic StringAsDisplayActionTrigger:]+0x14d8>
+191cff77c:     	mov	w20, #0xbf              ; =191
+191cff780:     	b	0x191cfe2dc <-[GEOLogMsgEventDisplayAnalytic StringAsDisplayActionTrigger:]+0x30>
+191cff784:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+--
+191d0e2ec:     	tbz	w0, #0x0, 0x191d0e2f8 <-[GEOLogMsgEventDisplayAnalytic _initWithDictionary:isJSON:]+0x1814>
+191d0e2f0:     	mov	w24, #0xbd              ; =189
+191d0e2f4:     	b	0x191d0cb88 <-[GEOLogMsgEventDisplayAnalytic _initWithDictionary:isJSON:]+0xa4>
+191d0e2f8:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191d0e2fc:     	add	x2, x2, #0x150
+191d0e300:     	mov	x0, x23
+191d0e304:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191d0e308:     	tbz	w0, #0x0, 0x191d0e314 <-[GEOLogMsgEventDisplayAnalytic _initWithDictionary:isJSON:]+0x1830>
+191d0e30c:     	mov	w24, #0xbe              ; =190
+191d0e310:     	b	0x191d0cb88 <-[GEOLogMsgEventDisplayAnalytic _initWithDictionary:isJSON:]+0xa4>
+191d0e314:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191d0e318:     	add	x2, x2, #0x170
+191d0e31c:     	mov	x0, x23
+191d0e320:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191d0e324:     	tbz	w0, #0x0, 0x191d0e330 <-[GEOLogMsgEventDisplayAnalytic _initWithDictionary:isJSON:]+0x184c>
+191d0e328:     	mov	w24, #0xbf              ; =191
+191d0e32c:     	b	0x191d0cb88 <-[GEOLogMsgEventDisplayAnalytic _initWithDictionary:isJSON:]+0xa4>
+191d0e330:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+--
+191d8ee14:     	tbz	w0, #0x0, 0x191d8ee20 <-[GEOLogMsgEventUserAction StringAsUserActionEventAction:]+0x14a0>
+191d8ee18:     	mov	w20, #0xbd              ; =189
+191d8ee1c:     	b	0x191d8d9b0 <-[GEOLogMsgEventUserAction StringAsUserActionEventAction:]+0x30>
+191d8ee20:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191d8ee24:     	add	x2, x2, #0x150
+191d8ee28:     	mov	x0, x19
+191d8ee2c:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191d8ee30:     	tbz	w0, #0x0, 0x191d8ee3c <-[GEOLogMsgEventUserAction StringAsUserActionEventAction:]+0x14bc>
+191d8ee34:     	mov	w20, #0xbe              ; =190
+191d8ee38:     	b	0x191d8d9b0 <-[GEOLogMsgEventUserAction StringAsUserActionEventAction:]+0x30>
+191d8ee3c:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191d8ee40:     	add	x2, x2, #0x170
+191d8ee44:     	mov	x0, x19
+191d8ee48:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191d8ee4c:     	tbz	w0, #0x0, 0x191d8ee58 <-[GEOLogMsgEventUserAction StringAsUserActionEventAction:]+0x14d8>
+191d8ee50:     	mov	w20, #0xbf              ; =191
+191d8ee54:     	b	0x191d8d9b0 <-[GEOLogMsgEventUserAction StringAsUserActionEventAction:]+0x30>
+191d8ee58:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+--
+191da2fec:     	tbz	w0, #0x0, 0x191da2ff8 <-[GEOLogMsgEventUserAction _initWithDictionary:isJSON:]+0x53c8>
+191da2ff0:     	mov	w24, #0xbd              ; =189
+191da2ff4:     	b	0x191da17f0 <-[GEOLogMsgEventUserAction _initWithDictionary:isJSON:]+0x3bc0>
+191da2ff8:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191da2ffc:     	add	x2, x2, #0x150
+191da3000:     	mov	x0, x23
+191da3004:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191da3008:     	tbz	w0, #0x0, 0x191da3014 <-[GEOLogMsgEventUserAction _initWithDictionary:isJSON:]+0x53e4>
+191da300c:     	mov	w24, #0xbe              ; =190
+191da3010:     	b	0x191da17f0 <-[GEOLogMsgEventUserAction _initWithDictionary:isJSON:]+0x3bc0>
+191da3014:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191da3018:     	add	x2, x2, #0x170
+191da301c:     	mov	x0, x23
+191da3020:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191da3024:     	tbz	w0, #0x0, 0x191da3030 <-[GEOLogMsgEventUserAction _initWithDictionary:isJSON:]+0x5400>
+191da3028:     	mov	w24, #0xbf              ; =191
+191da302c:     	b	0x191da17f0 <-[GEOLogMsgEventUserAction _initWithDictionary:isJSON:]+0x3bc0>
+191da3030:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+--
+191de73fc:     	tbz	w0, #0x0, 0x191de7408 <-[GEOLogMsgStateAccount StringAsPossibleActions:]+0x14a0>
+191de7400:     	mov	w20, #0xbd              ; =189
+191de7404:     	b	0x191de5f98 <-[GEOLogMsgStateAccount StringAsPossibleActions:]+0x30>
+191de7408:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191de740c:     	add	x2, x2, #0x150
+191de7410:     	mov	x0, x19
+191de7414:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191de7418:     	tbz	w0, #0x0, 0x191de7424 <-[GEOLogMsgStateAccount StringAsPossibleActions:]+0x14bc>
+191de741c:     	mov	w20, #0xbe              ; =190
+191de7420:     	b	0x191de5f98 <-[GEOLogMsgStateAccount StringAsPossibleActions:]+0x30>
+191de7424:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191de7428:     	add	x2, x2, #0x170
+191de742c:     	mov	x0, x19
+191de7430:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191de7434:     	tbz	w0, #0x0, 0x191de7440 <-[GEOLogMsgStateAccount StringAsPossibleActions:]+0x14d8>
+191de7438:     	mov	w20, #0xbf              ; =191
+191de743c:     	b	0x191de5f98 <-[GEOLogMsgStateAccount StringAsPossibleActions:]+0x30>
+191de7440:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+--
+191df55c0:     	tbz	w0, #0x0, 0x191df55cc <-[GEOLogMsgStateAccount _initWithDictionary:isJSON:]+0x1634>
+191df55c4:     	mov	w28, #0xbd              ; =189
+191df55c8:     	b	0x191df412c <-[GEOLogMsgStateAccount _initWithDictionary:isJSON:]+0x194>
+191df55cc:     	mov	x0, x21
+191df55d0:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191df55d4:     	add	x2, x2, #0x150
+191df55d8:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191df55dc:     	tbz	w0, #0x0, 0x191df55e8 <-[GEOLogMsgStateAccount _initWithDictionary:isJSON:]+0x1650>
+191df55e0:     	mov	w28, #0xbe              ; =190
+191df55e4:     	b	0x191df412c <-[GEOLogMsgStateAccount _initWithDictionary:isJSON:]+0x194>
+191df55e8:     	mov	x0, x21
+191df55ec:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191df55f0:     	add	x2, x2, #0x170
+191df55f4:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191df55f8:     	tbz	w0, #0x0, 0x191df5604 <-[GEOLogMsgStateAccount _initWithDictionary:isJSON:]+0x166c>
+191df55fc:     	mov	w28, #0xbf              ; =191
+191df5600:     	b	0x191df412c <-[GEOLogMsgStateAccount _initWithDictionary:isJSON:]+0x194>
+191df5604:     	mov	x0, x21
+--
+191e0e1ac:     	tbz	w0, #0x0, 0x191e0e1b8 <-[GEOLogMsgStateCuratedCollection StringAsPossibleActions:]+0x14a0>
+191e0e1b0:     	mov	w20, #0xbd              ; =189
+191e0e1b4:     	b	0x191e0cd48 <-[GEOLogMsgStateCuratedCollection StringAsPossibleActions:]+0x30>
+191e0e1b8:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e0e1bc:     	add	x2, x2, #0x150
+191e0e1c0:     	mov	x0, x19
+191e0e1c4:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e0e1c8:     	tbz	w0, #0x0, 0x191e0e1d4 <-[GEOLogMsgStateCuratedCollection StringAsPossibleActions:]+0x14bc>
+191e0e1cc:     	mov	w20, #0xbe              ; =190
+191e0e1d0:     	b	0x191e0cd48 <-[GEOLogMsgStateCuratedCollection StringAsPossibleActions:]+0x30>
+191e0e1d4:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e0e1d8:     	add	x2, x2, #0x170
+191e0e1dc:     	mov	x0, x19
+191e0e1e0:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e0e1e4:     	tbz	w0, #0x0, 0x191e0e1f0 <-[GEOLogMsgStateCuratedCollection StringAsPossibleActions:]+0x14d8>
+191e0e1e8:     	mov	w20, #0xbf              ; =191
+191e0e1ec:     	b	0x191e0cd48 <-[GEOLogMsgStateCuratedCollection StringAsPossibleActions:]+0x30>
+191e0e1f0:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+--
+191e20248:     	tbz	w0, #0x0, 0x191e20254 <-[GEOLogMsgStateCuratedCollection StringAsImpossibleActions:]+0x14a0>
+191e2024c:     	mov	w20, #0xbd              ; =189
+191e20250:     	b	0x191e1ede4 <-[GEOLogMsgStateCuratedCollection StringAsImpossibleActions:]+0x30>
+191e20254:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e20258:     	add	x2, x2, #0x150
+191e2025c:     	mov	x0, x19
+191e20260:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e20264:     	tbz	w0, #0x0, 0x191e20270 <-[GEOLogMsgStateCuratedCollection StringAsImpossibleActions:]+0x14bc>
+191e20268:     	mov	w20, #0xbe              ; =190
+191e2026c:     	b	0x191e1ede4 <-[GEOLogMsgStateCuratedCollection StringAsImpossibleActions:]+0x30>
+191e20270:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e20274:     	add	x2, x2, #0x170
+191e20278:     	mov	x0, x19
+191e2027c:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e20280:     	tbz	w0, #0x0, 0x191e2028c <-[GEOLogMsgStateCuratedCollection StringAsImpossibleActions:]+0x14d8>
+191e20284:     	mov	w20, #0xbf              ; =191
+191e20288:     	b	0x191e1ede4 <-[GEOLogMsgStateCuratedCollection StringAsImpossibleActions:]+0x30>
+191e2028c:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+--
+191e332a8:     	tbz	w0, #0x0, 0x191e332b4 <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0x1940>
+191e332ac:     	mov	w22, #0xbd              ; =189
+191e332b0:     	b	0x191e31e14 <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0x4a0>
+191e332b4:     	mov	x0, x21
+191e332b8:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e332bc:     	add	x2, x2, #0x150
+191e332c0:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e332c4:     	tbz	w0, #0x0, 0x191e332d0 <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0x195c>
+191e332c8:     	mov	w22, #0xbe              ; =190
+191e332cc:     	b	0x191e31e14 <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0x4a0>
+191e332d0:     	mov	x0, x21
+191e332d4:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e332d8:     	add	x2, x2, #0x170
+191e332dc:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e332e0:     	tbz	w0, #0x0, 0x191e332ec <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0x1978>
+191e332e4:     	mov	w22, #0xbf              ; =191
+191e332e8:     	b	0x191e31e14 <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0x4a0>
+191e332ec:     	mov	x0, x21
+--
+191e3ca84:     	tbz	w0, #0x0, 0x191e3ca90 <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0xb11c>
+191e3ca88:     	mov	w22, #0xbd              ; =189
+191e3ca8c:     	b	0x191e3b5f0 <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0x9c7c>
+191e3ca90:     	mov	x0, x21
+191e3ca94:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e3ca98:     	add	x2, x2, #0x150
+191e3ca9c:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e3caa0:     	tbz	w0, #0x0, 0x191e3caac <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0xb138>
+191e3caa4:     	mov	w22, #0xbe              ; =190
+191e3caa8:     	b	0x191e3b5f0 <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0x9c7c>
+191e3caac:     	mov	x0, x21
+191e3cab0:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e3cab4:     	add	x2, x2, #0x170
+191e3cab8:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e3cabc:     	tbz	w0, #0x0, 0x191e3cac8 <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0xb154>
+191e3cac0:     	mov	w22, #0xbf              ; =191
+191e3cac4:     	b	0x191e3b5f0 <-[GEOLogMsgStateCuratedCollection _initWithDictionary:isJSON:]+0x9c7c>
+191e3cac8:     	mov	x0, x21
+--
+191e539e8:     	tbz	w0, #0x0, 0x191e539f4 <-[GEOLogMsgStateDetailLookAroundLogRecord StringAsAction:]+0x14a0>
+191e539ec:     	mov	w20, #0xbd              ; =189
+191e539f0:     	b	0x191e52584 <-[GEOLogMsgStateDetailLookAroundLogRecord StringAsAction:]+0x30>
+191e539f4:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e539f8:     	add	x2, x2, #0x150
+191e539fc:     	mov	x0, x19
+191e53a00:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e53a04:     	tbz	w0, #0x0, 0x191e53a10 <-[GEOLogMsgStateDetailLookAroundLogRecord StringAsAction:]+0x14bc>
+191e53a08:     	mov	w20, #0xbe              ; =190
+191e53a0c:     	b	0x191e52584 <-[GEOLogMsgStateDetailLookAroundLogRecord StringAsAction:]+0x30>
+191e53a10:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e53a14:     	add	x2, x2, #0x170
+191e53a18:     	mov	x0, x19
+191e53a1c:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e53a20:     	tbz	w0, #0x0, 0x191e53a2c <-[GEOLogMsgStateDetailLookAroundLogRecord StringAsAction:]+0x14d8>
+191e53a24:     	mov	w20, #0xbf              ; =191
+191e53a28:     	b	0x191e52584 <-[GEOLogMsgStateDetailLookAroundLogRecord StringAsAction:]+0x30>
+191e53a2c:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+--
+191e6b900:     	tbz	w0, #0x0, 0x191e6b928 <-[GEOLogMsgStateDetailLookAroundLogRecord _initWithDictionary:isJSON:]+0x2a14>
+191e6b904:     	mov	w24, #0x12f             ; =303
+191e6b908:     	b	0x191e703dc <-[GEOLogMsgStateDetailLookAroundLogRecord _initWithDictionary:isJSON:]+0x74c8>
+191e6b90c:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e6b910:     	add	x2, x2, #0x150
+191e6b914:     	mov	x0, x23
+191e6b918:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e6b91c:     	tbz	w0, #0x0, 0x191e6b944 <-[GEOLogMsgStateDetailLookAroundLogRecord _initWithDictionary:isJSON:]+0x2a30>
+191e6b920:     	mov	w24, #0xbe              ; =190
+191e6b924:     	b	0x191e68fa8 <-[GEOLogMsgStateDetailLookAroundLogRecord _initWithDictionary:isJSON:]+0x94>
+191e6b928:     	adrp	x2, 0x1e3532000 <_xpc_user_sessions_get_foreground_uid+0x1e3532000>
+--
+191e6b938:     	tbz	w0, #0x0, 0x191e6b960 <-[GEOLogMsgStateDetailLookAroundLogRecord _initWithDictionary:isJSON:]+0x2a4c>
+191e6b93c:     	mov	w24, #0x130             ; =304
+191e6b940:     	b	0x191e703dc <-[GEOLogMsgStateDetailLookAroundLogRecord _initWithDictionary:isJSON:]+0x74c8>
+191e6b944:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191e6b948:     	add	x2, x2, #0x170
+191e6b94c:     	mov	x0, x23
+191e6b950:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191e6b954:     	tbz	w0, #0x0, 0x191e6b97c <-[GEOLogMsgStateDetailLookAroundLogRecord _initWithDictionary:isJSON:]+0x2a68>
+191e6b958:     	mov	w24, #0xbf              ; =191
+191e6b95c:     	b	0x191e68fa8 <-[GEOLogMsgStateDetailLookAroundLogRecord _initWithDictionary:isJSON:]+0x94>
+191e6b960:     	adrp	x2, 0x1e3532000 <_xpc_user_sessions_get_foreground_uid+0x1e3532000>
+--
+191ecbf64:     	tbz	w0, #0x0, 0x191ecbf70 <-[GEOLogMsgStatePlaceCard StringAsPossibleActions:]+0x14a0>
+191ecbf68:     	mov	w20, #0xbd              ; =189
+191ecbf6c:     	b	0x191ecab00 <-[GEOLogMsgStatePlaceCard StringAsPossibleActions:]+0x30>
+191ecbf70:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191ecbf74:     	add	x2, x2, #0x150
+191ecbf78:     	mov	x0, x19
+191ecbf7c:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191ecbf80:     	tbz	w0, #0x0, 0x191ecbf8c <-[GEOLogMsgStatePlaceCard StringAsPossibleActions:]+0x14bc>
+191ecbf84:     	mov	w20, #0xbe              ; =190
+191ecbf88:     	b	0x191ecab00 <-[GEOLogMsgStatePlaceCard StringAsPossibleActions:]+0x30>
+191ecbf8c:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191ecbf90:     	add	x2, x2, #0x170
+191ecbf94:     	mov	x0, x19
+191ecbf98:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191ecbf9c:     	tbz	w0, #0x0, 0x191ecbfa8 <-[GEOLogMsgStatePlaceCard StringAsPossibleActions:]+0x14d8>
+191ecbfa0:     	mov	w20, #0xbf              ; =191
+191ecbfa4:     	b	0x191ecab00 <-[GEOLogMsgStatePlaceCard StringAsPossibleActions:]+0x30>
+191ecbfa8:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+--
+191edbb78:     	tbz	w0, #0x0, 0x191edbb84 <-[GEOLogMsgStatePlaceCard _initWithDictionary:isJSON:]+0x1680>
+191edbb7c:     	mov	w28, #0xbd              ; =189
+191edbb80:     	b	0x191eda6e0 <-[GEOLogMsgStatePlaceCard _initWithDictionary:isJSON:]+0x1dc>
+191edbb84:     	mov	x0, x22
+191edbb88:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191edbb8c:     	add	x2, x2, #0x150
+191edbb90:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191edbb94:     	tbz	w0, #0x0, 0x191edbba0 <-[GEOLogMsgStatePlaceCard _initWithDictionary:isJSON:]+0x169c>
+191edbb98:     	mov	w28, #0xbe              ; =190
+191edbb9c:     	b	0x191eda6e0 <-[GEOLogMsgStatePlaceCard _initWithDictionary:isJSON:]+0x1dc>
+191edbba0:     	mov	x0, x22
+191edbba4:     	adrp	x2, 0x1e3548000 <_xpc_user_sessions_get_foreground_uid+0x1e3548000>
+191edbba8:     	add	x2, x2, #0x170
+191edbbac:     	bl	0x19801eae0 <_objc_msgSend$zoomsCount+0x48ffb00>
+191edbbb0:     	tbz	w0, #0x0, 0x191edbbbc <-[GEOLogMsgStatePlaceCard _initWithDictionary:isJSON:]+0x16b8>
+191edbbb4:     	mov	w28, #0xbf              ; =191
+191edbbb8:     	b	0x191eda6e0 <-[GEOLogMsgStatePlaceCard _initWithDictionary:isJSON:]+0x1dc>
+191edbbbc:     	mov	x0, x22
+--
+192315164:     	mov	w9, #0xb6               ; =182
+192315168:     	b	0x1923150f0 <_get_enum_tag_for_layout_string 11GeoServices10GEOPBFieldOyAA8ProtobufV14LPRVehicleTypeVG+0x2d3c4>
+19231516c:     	mov	w9, #0xaa               ; =170
+192315170:     	b	0x1923150f0 <_get_enum_tag_for_layout_string 11GeoServices10GEOPBFieldOyAA8ProtobufV14LPRVehicleTypeVG+0x2d3c4>
+192315174:     	mov	w9, #0xb7               ; =183
+192315178:     	b	0x1923150f0 <_get_enum_tag_for_layout_string 11GeoServices10GEOPBFieldOyAA8ProtobufV14LPRVehicleTypeVG+0x2d3c4>
+19231517c:     	mov	w9, #0xba               ; =186
+192315180:     	b	0x1923150f0 <_get_enum_tag_for_layout_string 11GeoServices10GEOPBFieldOyAA8ProtobufV14LPRVehicleTypeVG+0x2d3c4>
+192315184:     	mov	w9, #0xbe               ; =190
+192315188:     	b	0x1923150f0 <_get_enum_tag_for_layout_string 11GeoServices10GEOPBFieldOyAA8ProtobufV14LPRVehicleTypeVG+0x2d3c4>
+19231518c:     	mov	w9, #0xbf               ; =191
+192315190:     	b	0x1923150f0 <_get_enum_tag_for_layout_string 11GeoServices10GEOPBFieldOyAA8ProtobufV14LPRVehicleTypeVG+0x2d3c4>
+192315194:     	mov	w9, #0xb9               ; =185

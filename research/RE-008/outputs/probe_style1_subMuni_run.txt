@@ -1,0 +1,47 @@
+STYL (181, 'SubMuni-Oaza.Dark') 1
+STYL (181, 'SubMuni-Oaza.Driving-Dark') 3
+STYL (181, 'SubMuni-Oaza.Driving-Light') 3
+STYL (181, 'SubMuni-Oaza.Light') 1
+STYL (181, 'SubMuni-Oaza.Muted-Dark') 1
+STYL (181, 'SubMuni-Oaza.Muted-Light') 1
+STYL (181, 'SubMuni-Oaza.Nav-Dark') 2
+STYL (181, 'SubMuni-Oaza.Nav-Light') 2
+STYL (181, 'Territory-Generic-Picked.Dark') 1
+STYL (181, 'Territory-Generic-Picked.Light') 1
+STYL (181, 'Territory-Generic-Search.Dark') 1
+STYL (181, 'Territory-Generic-Search.Light') 1
+STYL (182, 'SubMuni-Chome.Dark') 1
+STYL (182, 'SubMuni-Chome.Driving-Dark') 3
+STYL (182, 'SubMuni-Chome.Driving-Light') 3
+STYL (182, 'SubMuni-Chome.Light') 1
+STYL (182, 'SubMuni-Chome.Muted-Dark') 1
+STYL (182, 'SubMuni-Chome.Muted-Light') 1
+STYL (182, 'SubMuni-Chome.Nav-Dark') 2
+STYL (182, 'SubMuni-Chome.Nav-Light') 2
+STYL (182, 'Territory-Generic-Picked.Dark') 1
+STYL (182, 'Territory-Generic-Picked.Light') 1
+STYL (182, 'Territory-Generic-Search.Dark') 1
+STYL (182, 'Territory-Generic-Search.Light') 1
+STYL (189, 'SubMuni-Block.Dark') 1
+STYL (189, 'SubMuni-Block.Driving-Dark') 3
+STYL (189, 'SubMuni-Block.Driving-Light') 3
+STYL (189, 'SubMuni-Block.Light') 1
+STYL (189, 'SubMuni-Block.Muted-Dark') 1
+STYL (189, 'SubMuni-Block.Muted-Light') 1
+STYL (189, 'SubMuni-Block.Nav-Dark') 2
+STYL (189, 'SubMuni-Block.Nav-Light') 2
+STYL (189, 'Territory-Generic-Picked.Dark') 1
+STYL (189, 'Territory-Generic-Picked.Light') 1
+STYL (189, 'Territory-Generic-Search.Dark') 1
+STYL (189, 'Territory-Generic-Search.Light') 1
+style1 coverage [(1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7), (8, 8), (10, 10), (12, 12), (14, 14)]
+shinjuku z 12 3637 1612 93f9f95ce31e pts 87 {181: 75, 182: 2, 189: 0, 190: 0, 191: 0} {181: ['豊玉上', '西落合', '西巣鴨', '向原', '中落合', '高田馬場'], 182: ['6丁目', '7丁目'], 189: []}
+shinjuku z 14 14550 6450 64900ae4c5bd pts 582 {181: 17, 182: 14, 189: 550, 190: 0, 191: 0} {181: ['河田町', '早稲田南町', '市谷仲之町', '歌舞伎町', '早稲田町', '馬場下町'], 182: ['2丁目', '2丁目', '3丁目', '2丁目', '1丁目', '3丁目'], 189: ['11', '31', '27', '18', '14', '1']}
+osaka z 12 3589 1627 091be13463d6 pts 120 {181: 82, 182: 3, 189: 0, 190: 0, 191: 0} {181: ['千本北', '茶臼山町', '難波中', '桃ケ池町', '公園南矢田', '松崎町'], 182: ['1丁目', '2丁目', '2丁目'], 189: []}
+osaka z 14 14358 6508 da12a7405421 pts 689 {181: 24, 182: 62, 189: 598, 190: 0, 191: 0} {181: ['難波千日前', '難波中', '北開', '立葉', '浪速西', '道頓堀'], 182: ['3丁目', '2丁目', '3丁目', '1丁目', '2丁目', '2丁目'], 189: ['3', '2', '5', '2', '4', '8']}
+nyc z 12 1206 1539 fcb126b7747f pts 38 {181: 0, 182: 0, 189: 0, 190: 0, 191: 0} {181: [], 182: [], 189: []}
+nyc z 14 4824 6157 c3813b55bc4c pts 5 {181: 0, 182: 0, 189: 0, 190: 0, 191: 0} {181: [], 182: [], 189: []}
+berlin z 12 2200 1343 0ed8e8de16d7 pts 10 {181: 0, 182: 0, 189: 0, 190: 0, 191: 0} {181: [], 182: [], 189: []}
+berlin z 14 8802 5373 5724edfdde12 pts 3 {181: 0, 182: 0, 189: 0, 190: 0, 191: 0} {181: [], 182: [], 189: []}
+london z 12 2046 1361 b5c0a8a6d294 pts 34 {181: 0, 182: 0, 189: 0, 190: 0, 191: 0} {181: [], 182: [], 189: []}
+london z 14 8185 5447 b7837103b819 pts 4 {181: 0, 182: 0, 189: 0, 190: 0, 191: 0} {181: [], 182: [], 189: []}

@@ -1,0 +1,84 @@
+{
+ "task_id": "RE-008",
+ "target_sha256": "306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749",
+ "base_commit": "264ebb7b7b431100c278a79387088771eec26a99",
+ "criteria": {
+  "C1": {
+   "status": "pass",
+   "evidence": [
+    "outputs/styl_paths.json",
+    "outputs/styl_buildingnumber_paths.py"
+   ]
+  },
+  "C2": {
+   "status": "pass",
+   "evidence": [
+    "outputs/visibility_pid91.json",
+    "outputs/visibility.py"
+   ]
+  },
+  "C3": {
+   "status": "pass",
+   "evidence": [
+    "outputs/probe_tiles_run.txt",
+    "outputs/probe_cities_run.txt",
+    "raw/tile_sha256.txt",
+    "outputs/probe_style1_subMuni_run.txt",
+    "outputs/probe_us_numbers_run.txt",
+    "outputs/tileset_names_24B156.txt"
+   ]
+  },
+  "C4": {
+   "status": "pass",
+   "evidence": [
+    "findings.md",
+    "outputs/vectorkit_0xbd_0xbf_hits.txt",
+    "outputs/geoservices_0xbe_0xbf_context.txt",
+    "outputs/vmp4_chapter_tag_names_24B156.txt"
+   ]
+  }
+ },
+ "commands": [
+  {
+   "command": "python3 -I -B outputs/styl_buildingnumber_paths.py",
+   "exit_status": 0,
+   "output": "outputs/styl_paths.json"
+  },
+  {
+   "command": "python3 -B outputs/visibility.py",
+   "exit_status": 0,
+   "output": "outputs/visibility_pid91.json"
+  },
+  {
+   "command": "python3 -I -B outputs/probe_tiles.py",
+   "exit_status": 0,
+   "output": "outputs/probe_tiles_run.txt"
+  },
+  {
+   "command": "python3 -I -B outputs/probe_cities.py",
+   "exit_status": 0,
+   "output": "outputs/probe_cities_run.txt"
+  },
+  {
+   "command": "python3 -I -B outputs/probe_style1_subMuni.py",
+   "exit_status": 0,
+   "output": "outputs/probe_style1_subMuni_run.txt"
+  },
+  {
+   "command": "python3 -I -B outputs/probe_us_numbers.py",
+   "exit_status": 0,
+   "output": "outputs/probe_us_numbers_run.txt"
+  },
+  {
+   "command": "llvm-objdump-18 -d --no-show-raw-insn VectorKit | grep (mov|cmp) w,#0xbd..0xbf; same for GeoServices",
+   "exit_status": 0,
+   "output": "outputs/geoservices_0xbe_0xbf_context.txt"
+  }
+ ],
+ "remaining": [
+  "which request delivers chapter 90 AddressRanges (or 149/160 annotations) for US areas",
+  "consumer of GEOMultiSectionFeature.addressRange -> map label path (Astra lead #1)",
+  "POI_V2_UPDATE(84)/LIVE_DATA_UPDATES(85) contents at a US block",
+  "PD PoiAtAddressLookup path (Astra lead #3)"
+ ]
+}

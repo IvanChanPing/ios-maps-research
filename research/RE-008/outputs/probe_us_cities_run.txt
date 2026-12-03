@@ -1,0 +1,13 @@
+sf-mission {'pts': 862} []
+la-silverlake {'pts': 91, 'dup': 7} []
+seattle-capitol {'pts': 332, 'dup': 6, 'numeric': 3} [(13, 112, '76'), (68, 112, '76'), (56, 112, '76')]
+chicago-lincolnpark {'pts': 447, 'dup': 1} []
+boston-backbay {'pts': 1910} []
+austin-downtown {'pts': 1805} []
+cupertino {'pts': 384, 'numeric': 2, 'dup': 1} [(13, 112, '76'), (68, 112, '76')]
+manhattan-uws {'pts': 1619} []
+miami-beach {'pts': 1198, 'dup': 2} []
+denver-capitolhill {'pts': 192} []
+dc-dupont {'pts': 1443, 'numeric': 1} [(13, 320, '1223')]
+portland-pearl {'pts': 1045} []
+TOTAL {'pts': 11328, 'dup': 17, 'numeric': 6}

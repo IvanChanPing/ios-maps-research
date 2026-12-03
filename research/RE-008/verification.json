@@ -33,7 +33,8 @@
    "evidence": [
     "findings.md",
     "outputs/vectorkit_0xbd_0xbf_hits.txt",
-    "outputs/geoservices_0xbe_0xbf_context.txt"
+    "outputs/geoservices_0xbe_0xbf_context.txt",
+    "outputs/vmp4_chapter_tag_names_24B156.txt"
    ]
   }
  },
@@ -75,8 +76,9 @@
   }
  ],
  "remaining": [
-  "where iOS builds US house numbers (attr6=190 producer in VectorKit/GeoServices)",
-  "type 190 occurrence region",
-  "cause of intermittent 403 missing accesskey on 13/68"
+  "which request delivers chapter 90 AddressRanges (or 149/160 annotations) for US areas",
+  "consumer of GEOMultiSectionFeature.addressRange -> map label path (Astra lead #1)",
+  "POI_V2_UPDATE(84)/LIVE_DATA_UPDATES(85) contents at a US block",
+  "PD PoiAtAddressLookup path (Astra lead #3)"
  ]
 }

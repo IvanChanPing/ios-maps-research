@@ -10,6 +10,12 @@ UUID: retain source-specific identity in raw evidence; not re-extracted here.
 Tools: Python standard-library tarfile/hashlib, Git, GitHub CLI, repository validator.
 Status: publication package; underlying research remains pending review.
 
+Published checkpoint: 2026-12-03 17:56 UTC —
+[PR #6](https://github.com/IvanChanPing/ios-maps-research/pull/6), evidence-bearing
+commit `75e352cef4b909abf06ff5bdda2f3c5d7a479d7f`. Remote head and findings bytes
+checked; release returned HTTP 200 with matching full SHA-256. Publication
+criteria C1–C4 are complete; independent native semantic review remains pending.
+
 ## Objective and acceptance criteria
 
 Publish existing discoveries requested by the user. C1–C4 are defined in

@@ -25,9 +25,10 @@
       ]
     },
     "C4": {
-      "status": "incomplete",
+      "status": "pass",
       "evidence": [
-        "download-verification.json"
+        "download-verification.json",
+        "publication.json"
       ]
     }
   },
@@ -44,6 +45,6 @@
     }
   ],
   "remaining": [
-    "Contribution branch and PR remote readback pending. Independent native semantic review remains separate from this publication."
+    "Independent native semantic review remains separate from this completed evidence publication."
   ]
 }

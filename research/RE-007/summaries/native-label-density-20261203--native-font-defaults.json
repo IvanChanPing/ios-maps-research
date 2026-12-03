@@ -1,0 +1,37 @@
+{
+  "authority": "VectorKit24B156 iPhone17,1 arm64e",
+  "function": "0x1b664d654",
+  "pid9": {
+    "symbol": "kDefaultLabelHeightMedium",
+    "address": "0x1b7734008",
+    "bytes_hex": "00002041",
+    "float32": 10.0
+  },
+  "pid478": {
+    "symbol": "kDefaultLabelMaxDynamicTextScale",
+    "address": "0x1b7734108",
+    "bytes_hex": "00002041",
+    "float32": 10.0
+  },
+  "evidence_commands": [
+    "chunk7a5752 LLVM disassembly resolves PID9 branch to1b7734008",
+    "chunkdaf172 ipsw dyld dump actual originalcache bytes at both addresses"
+  ],
+  "pending_requests": [
+    {
+      "name": "procedure_callers",
+      "arguments": {
+        "procedure": "0x1b6b709e4"
+      },
+      "output": "codex-roadlabel-external-producer-callers-20261203"
+    },
+    {
+      "name": "procedure_pseudo_code",
+      "arguments": {
+        "procedure": "0x1b67c6e4c"
+      },
+      "output": "codex-roadlabel-size-layout-staging-20261203"
+    }
+  ],
+  "boundary": "Native fallback constants verified; actual road label style/context binding and path fit remain required. Fixed11sp is not native evidence."
+}

@@ -1,0 +1,51 @@
+{
+  "source_files": [
+    {
+      "file": "renderer-core/tile_gpu_jni.cpp",
+      "bytes": 15688,
+      "sha256": "77c40ad7aedac920a70edfe8855fe0f4508931cf4ce5218ed8a8e315a28af819"
+    },
+    {
+      "file": "renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/MapRoadLabels.java",
+      "bytes": 20726,
+      "sha256": "c88cf3dcd740edd7053686ba4c0dff71cb936039cb0b9e8de9d413c39be2c5c6"
+    },
+    {
+      "file": "renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/NativeGpuRenderer.java",
+      "bytes": 42430,
+      "sha256": "e20ce0de436f7f4ad2ea4a96f96600961a10b55ede435b34fe281c723ee9b269"
+    },
+    {
+      "file": "renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/RoadLabelFade.java",
+      "bytes": 6596,
+      "sha256": "9053f116ecac71c98be21c493f6cf494cd1bc5821091da4b90a06b93ce09390f"
+    },
+    {
+      "file": "renderer-core/android-demo/app/src/main/java/com/iosmaps/renderer/demo/RoadLabelOcclusion.java",
+      "bytes": 9369,
+      "sha256": "e54f8ad4a1ebb24d0205e30e3a0102acc51a654efa3a76ab95150315f73df707"
+    }
+  ],
+  "host_pipeline": {
+    "expected": 6,
+    "passed": 6,
+    "missing": 0
+  },
+  "jni_host_syntax": "passed (80389 output)",
+  "gl_real_mesh": {
+    "vertices": 50811,
+    "occluded_probes_hidden": 256,
+    "visible_controls_passed": 104,
+    "scene_colors_unchanged": true
+  },
+  "real_labels": {
+    "count": 227,
+    "fades": "passed",
+    "direction_deadband": "passed"
+  },
+  "remaining": [
+    "APK compilation",
+    "physical-phone UI acceptance"
+  ],
+  "boundary": "normal-road probes use existing map-plane anchors; no new Flyover terrain-height sampler"
+}

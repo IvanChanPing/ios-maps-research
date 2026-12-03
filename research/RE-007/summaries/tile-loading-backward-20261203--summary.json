@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-03 05:16",
+  "target_sha256": "306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749",
+  "operation": "REA trace_native_values plus backward traversal of returned dependency edges",
+  "requester": {
+    "procedure": "0x1b6c16cc0",
+    "evidence_id": "ev_cfb5a51f7df455dea9224fb990b2156edbb13b8744d6b42fa4e8b9e0897de621",
+    "total_nodes": 3003,
+    "total_edges": 4490,
+    "slice_nodes": 15,
+    "slice_edges": 12,
+    "seeds": [
+      "0x1b6c16cc0/0x1b6c16da8#20787",
+      "0x1b6c16cc0/0x1b6c16d90#185",
+      "0x1b6c16cc0/0x1b6c16d9c#200"
+    ],
+    "formula": "bool argument true OR SelectionContext byte +0x52 == 1: packed value 0x100000001; otherwise zero-extended requester uint32 +0x10 OR 0x100000000",
+    "provider_truncated": true
+  },
+  "prefetch": {
+    "procedure": "0x1b6651dd8",
+    "evidence_id": "ev_d42a5a817fdc87997db393d45629a6c6623af0523e1866e878dc0c5dab8893ca",
+    "total_nodes": 1617,
+    "total_edges": 2508,
+    "slice_nodes": 39,
+    "slice_edges": 44,
+    "seeds": [
+      "0x1b6651dd8/0x1b6652394#507"
+    ],
+    "observation": "Indirect requester call at 0x1b6652394 receives constant bool 1. Backward data dependencies reach ResolvedTileSelectionContext pointer and memory reads including +0x80 and +0x148.",
+    "provider_truncated": false
+  },
+  "limitations": [
+    "Static analysis, not observation of tiles downloaded on a device.",
+    "Prefetch target is indirect; graph does not resolve its concrete runtime implementation.",
+    "Backward subsets cover supplied def-use/parameter edges; branch operands explicitly seeded for priority, not a complete control-dependence graph.",
+    "Memory load addresses are tracked, but missing store/alias links are not inferred.",
+    "Requester provider p-code is truncated; final key enqueue sinks are absent. Smaller prefetch local graph has no provider truncation, but callees are depth-limited."
+  ],
+  "next": "Resolve final key enqueue sink through smaller encodeFlyoverKey/addDataKey owners and bind indirect prefetch requester to active source."
+}

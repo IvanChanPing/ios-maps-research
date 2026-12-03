@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-03 17:56 UTC",
+  "pull_request": "https://github.com/IvanChanPing/ios-maps-research/pull/6",
+  "verified_remote_head": "75e352cef4b909abf06ff5bdda2f3c5d7a479d7f",
+  "findings_remote_bytes_equal_local": true,
+  "findings_sha256": "22efe944a21baccf57b37e4e48e1c9e93a349208e447d0df63f4bf3146618911",
+  "release": "https://github.com/IvanChanPing/ios-maps-research/releases/tag/session-evidence-20261203-1754",
+  "evidence_count": 1922,
+  "missing_references": 0,
+  "boundary": "Publication verified; independent native semantic review still required. This receipt identifies the evidence-bearing parent commit."
+}

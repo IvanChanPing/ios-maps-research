@@ -1,0 +1,10 @@
+{
+  "expected": 1922,
+  "retrieved": 1922,
+  "archive_verified": 1922,
+  "missing": [],
+  "collections": 15,
+  "sha256": "a43f665c3e96e8ced6f818b39cdc612f1541ca4652948a5118fe2e22be556738",
+  "bytes": 97895049,
+  "uncompressed_bytes": 2092394135
+}

@@ -1,0 +1,65 @@
+{
+  "coverage": {
+    "direction_graph_edges": 175,
+    "direction_graph_nodes": 154,
+    "direction_graph_truncated": true,
+    "direction_graph_unknowns": 3,
+    "final_matrix_graph_edges": 548,
+    "final_matrix_graph_nodes": 418,
+    "final_matrix_graph_truncated": false,
+    "final_matrix_graph_unknowns": 0,
+    "orientation_conditional_overrides": 0,
+    "road_styles": 2180,
+    "zoom_rows": 52320
+  },
+  "findings": [
+    {
+      "fact": "findLineLayoutDirection samples road hiker over word extent and normalizes combined tangent/chord direction. initializeLayoutDirection chooses direction1 if dot(direction,basis)>=0,2 otherwise. Different2D/3D basis fields are selected by part+0x235.",
+      "topic": "Road-following direction"
+    },
+    {
+      "fact": "updateTextLayoutOptions changes existing direction1 only for signed dot<-0.01 and direction2 only for signed dot>+0.01; otherwise preserves direction. Assembly corroborates float bitsbc23d70a and3c23d70a.",
+      "topic": "Flip stability"
+    },
+    {
+      "fact": "For special flag5a7 only: initial abs(dot)<0.70710677 picks axis2; axis1 switches2 below0.6971068 and axis2 switches1 above0.71710676. Flag5a7 constructor branch depends on orientation32 and text-data type2; it is not every ordinary road.",
+      "topic": "Optional secondary axis"
+    },
+    {
+      "fact": "PID343 maps LabelCoreStyleGroup+0x71 -> LabelStyle+0x105 -> CurvedTextLabelPart+0x56e/+0x56f. Nonzero mode enables world-space flag+0x235. Native fallbackPID343=0 from exact byte read.",
+      "topic": "Tilt mode source"
+    },
+    {
+      "fact": "placeGlyphsOnRoadPath writes3D XYZ glyph positions when flag235=1; ordinary mode0 uses screen-space road layout. Curved layoutForDisplay builds a world matrix only for flag235=1. Mode2 uses uniform diagonal basis; other nonzero modes use the supplied camera-oriented basis. Text generateModelMatrix preserves supplied basis with scale/translation rather than adding an independent road rotation.",
+      "topic": "World/screen rendering"
+    },
+    {
+      "fact": "21 real light-map road style families retain orientation32 and mesh-mode0 throughout integerzoom0..23.",
+      "topic": "Ordinary captured roads"
+    },
+    {
+      "fact": "Full2180 Line-* style audit:729 style definitions switch mesh-mode0 to2;6 atz12,546 atz13,177 atz14. Examples include Line-FreewayControlled-Elevated-Base atz13. These are style-family cutovers, not universal activation proof or pitch-angle thresholds.",
+      "topic": "Elevated roads"
+    }
+  ],
+  "proof_boundary": [
+    "Data-only backward graph does not automatically include controlling branch predicates; initializer and policy assembly were inspected separately.",
+    "Camera basis raw writer is located in LabelManager::layout; exact external trig helper ABI and globe/flat semantic input binding remain separate before exact implementation parity.",
+    "No iOS runtime observation, app modification, or APK compilation was performed."
+  ],
+  "reference": "VectorKit24B156 iPhone17,1 SHA306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749",
+  "scope": "REA-only backward analysis of native ordinary and elevated road-label orientation and mesh-positioning modes; no product edit/build.",
+  "sources": {
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-29792ea51b6bc3b7-0.json": "c1811ea4d08cb440225111f7062f94a7495567b4e48315b7b3a2c9dbed4cc92f",
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-3b0599b7a47a923e-0.json": "d2cf1009d492b5a0524a73d97b5face76456375610a1efdd472d33a2c69e80f7",
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-4ffedd082e6d0fdd-0.json": "3812995858aa5643728e65d634b24a7b0c92cd023cda68e86b0c2a14d01de7a1",
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-4ffedd082e6d0fdd-1.json": "7209c68a8d7ab4335c0ca28496e0f65ea43ac649114504e5bd09d6dfd69d5dd3",
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-4ffedd082e6d0fdd-2.json": "791752044cc0b6c1c807a2cf1f5fb5b0f28172f21770419d0d06962bc85072a7",
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-4ffedd082e6d0fdd-3.json": "02d09499f451ad1c435fc705e2ee0f810de66627d020815797261e9fb7ff58ef",
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-78bebc4af4e6cd36-0.json": "b666325678592cc8a491bbf9714698c2f43b8cb6b93183fd34e30e1cb4b90b39",
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-78bebc4af4e6cd36-1.json": "2599f37c63d4af2092656b281b65e9c1dc995c57efc49a1558bbdf154691d328",
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-c552f5c88bcb718c-0.json": "2432114245ca3db9d3ca98ca3b82fef4354fe36184d6572b3b1df6c3b3761270",
+    "/mnt/HC_Volume_105518598/agent-work/worktrees/iosmaps-token-free/.work/automation/rea-session/evidence/auto-c552f5c88bcb718c-1.json": "0451c63336e818b114b7a6acd842124cd7f7b5ce6a0a3520f98f4e91a70cc4a3"
+  },
+  "timestamp": "2026-12-03 05:47"
+}

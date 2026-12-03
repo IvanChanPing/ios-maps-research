@@ -22,7 +22,8 @@
    "evidence": [
     "outputs/probe_tiles_run.txt",
     "outputs/probe_cities_run.txt",
-    "raw/tile_sha256.txt"
+    "raw/tile_sha256.txt",
+    "outputs/probe_style1_subMuni_run.txt"
    ]
   },
   "C4": {
@@ -52,6 +53,11 @@
    "command": "python3 -I -B outputs/probe_cities.py",
    "exit_status": 0,
    "output": "outputs/probe_cities_run.txt"
+  },
+  {
+   "command": "python3 -I -B outputs/probe_style1_subMuni.py",
+   "exit_status": 0,
+   "output": "outputs/probe_style1_subMuni_run.txt"
   }
  ],
  "remaining": [

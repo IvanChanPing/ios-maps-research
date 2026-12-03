@@ -16,4 +16,4 @@ See [findings.md](findings.md).
 PR #6 (RE-007) preserves Codex's building-address summaries: it searched only US tiles (style 56/68/67/11/13 at z14–17) and only point type 190, and found none. This task corrects the search key (190 OR 191) and the region.
 
 ## Exact next action
-App side: admit point type 191 (as well as 190) to the existing BuildingNumber label path in iosmaps-native-test; no new data source is needed for Japan, and none exists in sampled US/EU tiles.
+App side (iosmaps-native-test): Japanese addresses need no new download — admit tileset-1 point types 181/182/189 in tile_wire.cpp place_labels (+ the two Java cache type whitelists) and style them with SubMuni-Oaza/Chome/Block appearance. Type 191 building names would need tilesets 13/68 at z17, which the app does not fetch. No vector source exists for US/EU house numbers in the samples.

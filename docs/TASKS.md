@@ -11,6 +11,7 @@ a task; acceptance-dependent follow-ups remain waiting until the prerequisite me
 | [RE-001](tasks/RE-001.md) | Establish the precise remaining POI reader frontier using prior evidence and original bytes | Bootstrap smoke and research pack | Ready |
 | [RE-002](tasks/RE-002.md) | Recover POI record field/label linkage for one real retained tile | RE-001 accepted | Waiting |
 | [RE-003](tasks/RE-003.md) | Resolve lane pattern texture provenance and remaining unit/order claims | Existing lane evidence read | Ready after RE-001 or explicit independent scope |
+| [RE-006](tasks/RE-006.md) | Flyover R3D texture decode and GPU upload path (decoder, pixel formats, zero-copy) | None | In review (draft PR) |
 
 Within equal priority choose the lowest task ID your environment can perform.
 Do not duplicate a claimed task. A bounded, verified partial finding is useful;

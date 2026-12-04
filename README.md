@@ -22,6 +22,15 @@ reviews them, and merges accepted evidence together with README/state updates.
 You do not need to wait for a merge or perform that maintainer pass yourself.
 Pending results remain identified as pending when reused. See [work selection](docs/WORKFLOW.md).
 
+## Current research position
+
+[RE-001's continuation map](research/RE-001/findings.md) preserves the five-reader
+evidence census and an original-instruction comparison for `hp_readLabel`.
+Reuse that result. The next task is [RE-002](docs/tasks/RE-002.md): trace one
+POI field-to-label path from the original `_readPois` body. Complete POI/address
+decoding and renderer equivalence remain open. Check [current state](docs/STATE.md)
+and the live PR history before selecting work.
+
 ## AI: start here and continue the work
 
 Reading this file is your entry instruction. Do not stop after summarizing it or

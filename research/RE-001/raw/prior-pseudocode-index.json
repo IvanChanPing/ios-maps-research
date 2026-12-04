@@ -1,0 +1,29 @@
+[
+  {
+    "path": ".research/project/codex-review/engine-stage123/geoservices/post-oom.snapshot.json",
+    "evidence_id": "ev_842547768b0db5a46988e7a55bdc25c25f97f0a5ada1830c4ffe1d7a6a2c3821",
+    "parameters": {
+      "procedure": "0x1905ac334"
+    },
+    "sha256": "c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373",
+    "length": 2247
+  },
+  {
+    "path": ".research/project/codex-review/engine-stage123/geoservices/post-oom-evidence-bundle.json",
+    "evidence_id": "ev_842547768b0db5a46988e7a55bdc25c25f97f0a5ada1830c4ffe1d7a6a2c3821",
+    "parameters": {
+      "procedure": "0x1905ac334"
+    },
+    "sha256": "c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373",
+    "length": 2247
+  },
+  {
+    "path": ".research/project/codex-review/engine-stage123/geoservices/evidence/native-feature-label-record.json",
+    "evidence_id": "ev_842547768b0db5a46988e7a55bdc25c25f97f0a5ada1830c4ffe1d7a6a2c3821",
+    "parameters": {
+      "procedure": "0x1905ac334"
+    },
+    "sha256": "c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373",
+    "length": 2247
+  }
+]

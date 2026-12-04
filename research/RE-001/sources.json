@@ -1,0 +1,236 @@
+[
+  {
+    "path": ".research/comparisons/vmp4-dump/src/disasm/23B5067a/_readLabels.c",
+    "pack": "comparisons",
+    "bytes": 51842,
+    "sha256": "c294a2a8ca099ab0e7d8b8735e0cd6a4b414e22e57b41d97dc59f25e042c0daa"
+  },
+  {
+    "path": ".research/comparisons/vmp4-dump/src/disasm/23B5067a/_readPois.c",
+    "pack": "comparisons",
+    "bytes": 47272,
+    "sha256": "6dc3f3dca3c26fea7451f90acd614a41d5b45bf8960828b475d2e3796fccc9ca"
+  },
+  {
+    "path": ".research/comparisons/vmp4-dump/src/disasm/23B5067a/_readPoisAddendum.c",
+    "pack": "comparisons",
+    "bytes": 39475,
+    "sha256": "782bee4e8425af015105914c16069a9d583068c5a0c356945409f246a7dcc8bf"
+  },
+  {
+    "path": ".research/comparisons/vmp4-dump/src/disasm/23B5067a/_readPolygonsofType.c",
+    "pack": "comparisons",
+    "bytes": 40714,
+    "sha256": "c016ab1b49d3362b2fba785d3ab9cd17f25182814716209f9def262317c0bfb2"
+  },
+  {
+    "path": ".research/comparisons/vmp4-dump/src/disasm/23B5067a/hp_readLabel.c",
+    "pack": "comparisons",
+    "bytes": 2186,
+    "sha256": "f1b1129ff4e11f76081bd18aba8c9ae76c1386fffdbc006de24eef12fc3d05bd"
+  },
+  {
+    "path": ".research/comparisons/vmp4-dump/src/disasm/23B5067a/initWithVMP4AndLocData.c",
+    "pack": "comparisons",
+    "bytes": 50101,
+    "sha256": "967a59f7b8110c423a700a2489d18df4670e4281e8c5195cf8c3ec8ab32e7c59"
+  },
+  {
+    "path": ".research/comparisons/vmp4-dump/src/disasm/old/initWithVMP4AndLocData.c",
+    "pack": "comparisons",
+    "bytes": 1324732,
+    "sha256": "82b5c519487258f5fdef0e7bfd384cce6629828e4a70f270d86098f64eb8252a"
+  },
+  {
+    "path": ".research/comparisons/vmp4-original-source/disasm/23B5067a/_readLabels.c",
+    "pack": "comparisons",
+    "bytes": 51842,
+    "sha256": "c294a2a8ca099ab0e7d8b8735e0cd6a4b414e22e57b41d97dc59f25e042c0daa"
+  },
+  {
+    "path": ".research/comparisons/vmp4-original-source/disasm/23B5067a/_readPois.c",
+    "pack": "comparisons",
+    "bytes": 47272,
+    "sha256": "6dc3f3dca3c26fea7451f90acd614a41d5b45bf8960828b475d2e3796fccc9ca"
+  },
+  {
+    "path": ".research/comparisons/vmp4-original-source/disasm/23B5067a/_readPoisAddendum.c",
+    "pack": "comparisons",
+    "bytes": 39475,
+    "sha256": "782bee4e8425af015105914c16069a9d583068c5a0c356945409f246a7dcc8bf"
+  },
+  {
+    "path": ".research/comparisons/vmp4-original-source/disasm/23B5067a/_readPolygonsofType.c",
+    "pack": "comparisons",
+    "bytes": 40714,
+    "sha256": "c016ab1b49d3362b2fba785d3ab9cd17f25182814716209f9def262317c0bfb2"
+  },
+  {
+    "path": ".research/comparisons/vmp4-original-source/disasm/23B5067a/hp_readLabel.c",
+    "pack": "comparisons",
+    "bytes": 2186,
+    "sha256": "f1b1129ff4e11f76081bd18aba8c9ae76c1386fffdbc006de24eef12fc3d05bd"
+  },
+  {
+    "path": ".research/comparisons/vmp4-original-source/disasm/23B5067a/initWithVMP4AndLocData.c",
+    "pack": "comparisons",
+    "bytes": 50101,
+    "sha256": "967a59f7b8110c423a700a2489d18df4670e4281e8c5195cf8c3ec8ab32e7c59"
+  },
+  {
+    "path": ".research/comparisons/vmp4-original-source/disasm/old/initWithVMP4AndLocData.c",
+    "pack": "comparisons",
+    "bytes": 1324732,
+    "sha256": "82b5c519487258f5fdef0e7bfd384cce6629828e4a70f270d86098f64eb8252a"
+  },
+  {
+    "path": ".research/comparisons/vmp4cmp/cmp.out",
+    "pack": "comparisons",
+    "bytes": 48641,
+    "sha256": "0ec6e9d1ac71890acf0cf5441a79f9bbc8bffd3a1063613e03d10bb6d85a1cd6"
+  },
+  {
+    "path": ".research/comparisons/vmp4cmp/cmp.py",
+    "pack": "comparisons",
+    "bytes": 2292,
+    "sha256": "8ae983d1c5933b4a435923b01203a3a085576a23bc2b959501f6be883f75183e"
+  },
+  {
+    "path": ".research/project/codex-review/engine-locations/complete-function-locations.jsonl",
+    "pack": "research",
+    "bytes": 20935175,
+    "sha256": "74b04ab84c0617a3025b0ba016ad20f54c9247eebcb8e546ee1ac9b84de45090"
+  },
+  {
+    "path": ".research/project/codex-review/engine-locations/complete-symbol-locations.jsonl",
+    "pack": "research",
+    "bytes": 172687468,
+    "sha256": "434ec36db496a2955f0aef1f1a7e43aea40ccef2ca6cfbd18c0ce422b5d4fe90"
+  },
+  {
+    "path": ".research/project/codex-review/engine-stage123/geoservices/evidence/native-feature-label-owners.json",
+    "pack": "research",
+    "bytes": 20479,
+    "sha256": "e7a5fde4bd5685d3e59671cd039d002c05e19653ea1efbc29ca61719dac9c8c9"
+  },
+  {
+    "path": ".research/project/codex-review/engine-stage123/geoservices/evidence/native-feature-label-record.json",
+    "pack": "research",
+    "bytes": 15619,
+    "sha256": "287dd8056cbab9ddd412649306c8582f7bc70595e30a0e056c86adca7826ad6f"
+  },
+  {
+    "path": ".research/project/codex-review/engine-stage123/geoservices/evidence/native-polygon-features.json",
+    "pack": "research",
+    "bytes": 81299,
+    "sha256": "f6cc115b7674380474c7b851ef3980d8dc17974dd114a833f9c296b54c795b43"
+  },
+  {
+    "path": ".research/project/codex-review/engine-stage123/geoservices/evidence/native-polygon-helper-owners.json",
+    "pack": "research",
+    "bytes": 21955,
+    "sha256": "159047b3a4131b38478cd3c9e992644c4ba12849b635c0f7379355988c3a0264"
+  },
+  {
+    "path": ".research/project/codex-review/engine-stage123/geoservices/evidence/native-vmp4-entry.json",
+    "pack": "research",
+    "bytes": 188491,
+    "sha256": "66106f60b46722261f92271ec00c3be014e1c85e9e5c3e041e5fe98fbabcc36e"
+  },
+  {
+    "path": ".research/project/codex-review/engine-stage123/geoservices/post-oom-evidence-bundle.json",
+    "pack": "research",
+    "bytes": 415305,
+    "sha256": "52b46c0acb431ff127a632e5d7fd0a4efa0ec5fd71806d14dcfb939528df7e09"
+  },
+  {
+    "path": ".research/project/codex-review/engine-stage123/geoservices/post-oom.snapshot.json",
+    "pack": "research",
+    "bytes": 417116,
+    "sha256": "f69c534d5f0489873e6a17266e11f570f02ddbdefb05978fd6c175ac15cedcd1"
+  },
+  {
+    "path": ".research/project/docs/IOS26_SCREEN_SPEC.md",
+    "pack": "research",
+    "bytes": 6109,
+    "sha256": "bfc60c3518201a408dc8c4ec7ed08871d68ea47f3cbd70f09bfecbc9cb14b927"
+  },
+  {
+    "path": ".research/project/docs/IOSMAPS_ENGINE_BUILD_INSTRUCTIONS.md",
+    "pack": "research",
+    "bytes": 29043,
+    "sha256": "d9fb4f952f2fef8a9d6bea915145ca9326d77f5e1e05493a9b55ecb81ecb61c8"
+  },
+  {
+    "path": ".research/project/docs/IOSMAPS_ENGINE_LOCATIONS.md",
+    "pack": "research",
+    "bytes": 15325,
+    "sha256": "2f749abb6d2e720ce992b2f8c3d08fc02902a355f349cdd83e0ed43d901b8855"
+  },
+  {
+    "path": ".research/project/docs/IOSMAPS_REA_JOURNAL.md",
+    "pack": "research",
+    "bytes": 158052,
+    "sha256": "d65f44785429edcc12d47cf1f39cbeb374e9ef0ef718bd8a6011a207c818e139"
+  },
+  {
+    "path": ".research/project/docs/IOSMAPS_RENDERER_CONTRACTS.md",
+    "pack": "research",
+    "bytes": 11900,
+    "sha256": "b92141df66432a00c8c6412e60f4a9d27ff6e1090f925c89974cc6712ac75318"
+  },
+  {
+    "path": ".research/project/docs/IOSMAPS_RENDERER_IOS_LOOK_PLAN_CLAUDE.md",
+    "pack": "research",
+    "bytes": 35265,
+    "sha256": "0a5a065c8acbe1ab571732748c838ccfffd646256137a1d4ed242ceae86d89ed"
+  },
+  {
+    "path": ".research/scratch/claude/ev-native-feature-label-record-0.c",
+    "pack": "claude-scratch",
+    "bytes": 2247,
+    "sha256": "eb4306df62b0cfe2f2ac4fdd796036d8f90cd680602dcf9bf91eb885794a83f6"
+  },
+  {
+    "path": ".research/scratch/claude/fetchlab/s13z16.bin",
+    "pack": "claude-scratch",
+    "bytes": 10007,
+    "sha256": "a246e786f3051736ff8d5a011981a7f93018ac15ba88e93c5f00e49a3306f215"
+  },
+  {
+    "path": ".research/scratch/claude/readPois.err",
+    "pack": "claude-scratch",
+    "bytes": 14232,
+    "sha256": "0d2348667d0aeea8205f2195d9331eba038a68c2e2657cee65b4906a37c9412e"
+  },
+  {
+    "path": ".research/scratch/claude/readPois.s",
+    "pack": "claude-scratch",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": ".research/scratch/claude/gs-syms.txt",
+    "pack": "claude-scratch",
+    "bytes": 23110209,
+    "sha256": "c6e5f126dcdb0fa53b7ce30809cac46987ed06c2ea3f10715d903a9495e49178"
+  },
+  {
+    "path": ".research/project/codex-review/engine-locations/GeoServices-symbols.txt",
+    "pack": "research",
+    "bytes": 23110209,
+    "sha256": "c6e5f126dcdb0fa53b7ce30809cac46987ed06c2ea3f10715d903a9495e49178"
+  },
+  {
+    "path": ".research/project/codex-review/engine-locations/all-symbol-locations.tsv",
+    "pack": "research",
+    "bytes": 51113966,
+    "sha256": "8c1d34536ec75afc3516f8d04790f5a3041d1c1d0c2322f0e13574152d095365"
+  },
+  {
+    "path": ".research/project/codex-review/engine-locations/symbols-canonical.jsonl",
+    "pack": "research",
+    "bytes": 139572975,
+    "sha256": "829841ea2b5864fee12f4ec1d9ee1a10f3af4e56756e7787d6ca2ff45da9daed"
+  }
+]

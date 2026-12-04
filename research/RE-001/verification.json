@@ -1,0 +1,173 @@
+{
+  "task_id": "RE-001",
+  "target_sha256": "c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373",
+  "base_commit": "cd7c519ea1399af667a4e25a8771e2a8db8e4bf3",
+  "criteria": {
+    "C1": {
+      "status": "pass",
+      "evidence": [
+        "raw/identities.json",
+        "raw/image-info.txt",
+        "raw/pack-receipts.json"
+      ]
+    },
+    "C2": {
+      "status": "pass",
+      "evidence": [
+        "findings.md",
+        "sources.json",
+        "raw/pr-search.json",
+        "raw/pr-list.json",
+        "raw/issue-search.json",
+        "raw/prior-pseudocode-index.json",
+        "raw/complete-symbol-locations.jsonl",
+        "raw/anchor-search-files.txt",
+        "raw/anchor-search-all-files.txt"
+      ]
+    },
+    "C3": {
+      "status": "pass",
+      "evidence": [
+        "raw/hp_readLabel.s",
+        "raw/native-feature-label-record.json",
+        "raw/saved-hp_readLabel.c",
+        "raw/comparison-check.json",
+        "raw/replay-commands.json"
+      ]
+    },
+    "C4": {
+      "status": "pass",
+      "evidence": [
+        "findings.md",
+        "raw/hp_readLabel.s"
+      ]
+    },
+    "C5": {
+      "status": "pass",
+      "evidence": [
+        "findings.md",
+        "task.md",
+        "raw/anchor-ranges.json",
+        "raw/identities.json"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "command": ".research/toolchain/bin/ipsw version",
+      "exit_status": 0,
+      "output": "raw/ipsw-version.txt"
+    },
+    {
+      "command": ".research/toolchain/bin/ipsw --no-color macho info .research/project/codex-review/engine-stage123/targets/GeoServices --header --loads",
+      "exit_status": 0,
+      "output": "raw/image-info.txt"
+    },
+    {
+      "command": ".research/toolchain/bin/ipsw --no-color macho disass .research/project/codex-review/engine-stage123/targets/GeoServices --vaddr 0x1905ac334 --count 110 --quiet",
+      "exit_status": 0,
+      "output": "raw/hp_readLabel.s"
+    },
+    {
+      "command": "python3 scripts/research.py doctor",
+      "exit_status": 0,
+      "output": "raw/doctor.json"
+    },
+    {
+      "command": "python3 scripts/research.py smoke",
+      "exit_status": 0,
+      "output": "raw/smoke.txt"
+    },
+    {
+      "command": "gh pr list --repo IvanChanPing/ios-maps-research --state all --limit 1000 --json number,title,state,isDraft,url",
+      "exit_status": 0,
+      "output": "raw/pr-list.json"
+    },
+    {
+      "command": "gh search issues RE-001 --repo IvanChanPing/ios-maps-research --include-prs --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/issue-search.json"
+    },
+    {
+      "command": "python3 scripts/research.py smoke (premature attempt during extraction)",
+      "exit_status": 1,
+      "output": "raw/smoke-premature.txt"
+    },
+    {
+      "command": "gh search prs hp_readLabel --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/pr-search.json"
+    },
+    {
+      "command": "gh search prs _readPois --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/pr-search.json"
+    },
+    {
+      "command": "gh search prs _readLabels --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/pr-search.json"
+    },
+    {
+      "command": "gh search prs _readPoisAddendum --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/pr-search.json"
+    },
+    {
+      "command": "gh search prs decodeLocalizations --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/pr-search.json"
+    },
+    {
+      "command": "gh search prs GeoServices --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/pr-search.json"
+    },
+    {
+      "command": "gh search prs 1905c95f4 --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/pr-search.json"
+    },
+    {
+      "command": "gh search prs 192f9a70c --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/pr-search.json"
+    },
+    {
+      "command": "gh search prs 1905ac334 --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/pr-search.json"
+    },
+    {
+      "command": "gh search prs 192f9bcfc --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/pr-search.json"
+    },
+    {
+      "command": "gh search prs 192f9748c --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url",
+      "exit_status": 0,
+      "output": "raw/pr-search.json"
+    },
+    {
+      "command": "gh search prs combined OR query (full command in raw/failed-routes.txt)",
+      "exit_status": 1,
+      "output": "raw/failed-routes.txt"
+    },
+    {
+      "command": "rg -l 'hp_readLabel|_readPois|_readLabels|_readPoisAddendum|decodeLocalizations|1905c95f4|192f9a70c|1905ac334|192f9bcfc|192f9748c' .research/project .research/scratch/claude .research/comparisons",
+      "exit_status": 0,
+      "output": "raw/anchor-search-all-files.txt"
+    },
+    {
+      "command": "python3 scripts/research.py validate research/RE-001 (self-referencing output receipt attempt)",
+      "exit_status": 1,
+      "output": "raw/validation-self-reference.txt"
+    }
+  ],
+  "remaining": [
+    "Independent evidence/correctness and task-completeness review required.",
+    "Current _readPois, _readLabels, _readPoisAddendum owning bodies absent from searched exports; decodeLocalizations anchor is callback.",
+    "No POI fixture linkage, address labels, runtime/oracle equivalence, live PR or merge verified.",
+    "External writes prohibited by IOSMAPS_EVALUATION_READONLY=1; local package only."
+  ]
+}

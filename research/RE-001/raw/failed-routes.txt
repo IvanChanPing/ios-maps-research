@@ -1,0 +1,28 @@
+Session failures recorded 2026-11-30 (transcribed from tool outputs):
+
+1. gh search prs 'hp_readLabel OR _readPois OR _readLabels OR _readPoisAddendum OR decodeLocalizations OR GeoServices OR 1905c95f4 OR 192f9a70c OR 1905ac334 OR 192f9bcfc OR 192f9748c' --repo IvanChanPing/ios-maps-research --limit 1000 --json number,title,state,url
+Exit 1: Invalid search query. More than five AND / OR / NOT operators were used.
+Recovery: eleven individual successful queries, raw/pr-search.json.
+
+2. Initial index script filtered d.get('container') == 'GeoServices'.
+It printed empty lists, exit 0. Actual index schema uses owner.
+Recovery: corrected owner filter retrieved all six requested symbol/function starts.
+Empty intermediate lists were overwritten only after identifying the query error;
+this record preserves the failed route. No missing-function claim was made.
+
+3. Initial broad rg output printed JSON bodies and was truncated (284202 tokens).
+Recovery: retrieve matching file paths with rg -l, preserve 23 paths for the chosen
+extensions, then inspect the specific normalized body; broader all-file search
+recorded separately. Truncated output was not counted as read evidence.
+
+4. python3 scripts/research.py smoke ran before research extraction completed.
+Exit 1; traceback preserved in smoke-premature.txt. C++ compile subprocess failed
+because required restored source paths were not yet available. No compiler fix
+was applied; extraction completed and later smoke passed on retained data.
+The actual compiler stderr was not copied into this first traceback; its cause
+is inferred from the contemporaneous incomplete restoration, not from that
+traceback alone.
+
+Historical failure: scratch readPois.s has 0 bytes and readPois.err has 14232 bytes.
+Original export exit status is unknown. Do not infer success from file existence
+or infer root cause from warnings alone. Copies and hashes retained.

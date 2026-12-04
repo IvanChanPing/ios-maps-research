@@ -29,6 +29,22 @@ names and addresses. It identifies `_readPois`, `_readLabels`, `hp_readLabel`,
 by that note. Lane texture/pattern and some ordering/unit claims also remain
 qualified. Read the full chronological handoff, not only its older top block.
 
-Start with [task RE-001](tasks/RE-001.md), after checking live PRs. Follow-on work
-is listed in [TASKS.md](TASKS.md). Contributions should improve original-source
-understanding; production renderer changes belong in separately scoped work.
+## Accepted continuation map
+
+[RE-001](../research/RE-001/findings.md) locates all five anchors for GeoServices
+SHA-256 `c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373`.
+It reuses the saved `hp_readLabel` pseudocode and compares its calls, branches,
+field stores and 24-byte record stride against original instructions. The
+`0x192f9748c` anchor is a nested `decodeLocalizations` callback, not the parent
+decoder entry. This supersedes those specific shorthand/coverage statements in
+the historical handoff; the original notes remain unchanged.
+
+The contribution files preserve their authoring-time pending/evaluation wording.
+Acceptance is recorded by the merged PR and this main-branch state, not by those
+older local-status statements. Read the [task record](../research/RE-001/task.md),
+[evidence](../research/RE-001/verification.json), and live PR review before reuse.
+
+Start with [RE-002](tasks/RE-002.md), after checking live PRs. Recover the complete
+current `_readPois` path and settle the helper's effective argument convention
+before assigning fields to a real retained POI tile. Follow-on work is listed in
+[TASKS.md](TASKS.md). Production renderer changes remain separately scoped work.

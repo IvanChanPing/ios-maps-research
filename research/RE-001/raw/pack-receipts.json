@@ -1,0 +1,132 @@
+[
+  {
+    "pack": "research",
+    "expected": 134812,
+    "retrieved": 134812,
+    "missing": 0,
+    "sha256": "d6abb96fec6dd7cc6b290d4fd648a49ab0662cca0a28e602b2e4a860f353331c",
+    "receipt_origin": "Transcribed from successful research.py fetch tool output this session; fetch checks archive and every member",
+    "catalog": {
+      "name": "research",
+      "file": "research.tar.zst",
+      "bytes": 996648470,
+      "sha256": "d6abb96fec6dd7cc6b290d4fd648a49ab0662cca0a28e602b2e4a860f353331c",
+      "members": 134812,
+      "source_bytes": 2127839747,
+      "inventory": "research.inventory.json",
+      "inventory_sha256": "6f16705e3fcd28859041a269ccade97fd6a5638a3451fec19f648390dd70c44c",
+      "exclusions": 1279,
+      "parts": [
+        {
+          "file": "research.tar.zst",
+          "bytes": 996648470,
+          "sha256": "d6abb96fec6dd7cc6b290d4fd648a49ab0662cca0a28e602b2e4a860f353331c"
+        }
+      ]
+    }
+  },
+  {
+    "pack": "claude-scratch",
+    "expected": 313,
+    "retrieved": 313,
+    "missing": 0,
+    "sha256": "dda1219bb053d95de3332b33626f2f839d7f89949a65c60549e2ac099bcb79d0",
+    "receipt_origin": "Transcribed from successful research.py fetch tool output this session; fetch checks archive and every member",
+    "catalog": {
+      "name": "claude-scratch",
+      "file": "claude-scratch.tar.zst",
+      "bytes": 7701796,
+      "sha256": "dda1219bb053d95de3332b33626f2f839d7f89949a65c60549e2ac099bcb79d0",
+      "members": 313,
+      "source_bytes": 59993982,
+      "inventory": "claude-scratch.inventory.json",
+      "inventory_sha256": "f4d3dd25891fec8576260546f9cad3ef05971b936223a73927fb59883d5759f0",
+      "exclusions": 3,
+      "parts": [
+        {
+          "file": "claude-scratch.tar.zst",
+          "bytes": 7701796,
+          "sha256": "dda1219bb053d95de3332b33626f2f839d7f89949a65c60549e2ac099bcb79d0"
+        }
+      ]
+    }
+  },
+  {
+    "pack": "supplement",
+    "expected": 48,
+    "retrieved": 48,
+    "missing": 0,
+    "sha256": "961ae4ce00b595c2088cc438865c3706f660c73ef3d62e0e48ceadd945540fb8",
+    "receipt_origin": "Transcribed from successful research.py fetch tool output this session; fetch checks archive and every member",
+    "catalog": {
+      "name": "supplement",
+      "file": "supplement.tar.zst",
+      "bytes": 2079661,
+      "sha256": "961ae4ce00b595c2088cc438865c3706f660c73ef3d62e0e48ceadd945540fb8",
+      "members": 48,
+      "source_bytes": 4606552,
+      "inventory": "supplement.inventory.json",
+      "inventory_sha256": "fe91fbc236a591e565114c2f8c865eaeed3b2faf3de7a7452048b5e85ae48e3d",
+      "exclusions": 0,
+      "parts": [
+        {
+          "file": "supplement.tar.zst",
+          "bytes": 2079661,
+          "sha256": "961ae4ce00b595c2088cc438865c3706f660c73ef3d62e0e48ceadd945540fb8"
+        }
+      ]
+    }
+  },
+  {
+    "pack": "comparisons",
+    "expected": 373,
+    "retrieved": 373,
+    "missing": 0,
+    "sha256": "6f81e36977a9f3bdf9a8b3a6023e990c9109e8c8c29b24c6851508c91d629430",
+    "receipt_origin": "Transcribed from successful research.py fetch tool output this session; fetch checks archive and every member",
+    "catalog": {
+      "name": "comparisons",
+      "file": "comparisons.tar.zst",
+      "bytes": 3129004,
+      "sha256": "6f81e36977a9f3bdf9a8b3a6023e990c9109e8c8c29b24c6851508c91d629430",
+      "members": 373,
+      "source_bytes": 11630777,
+      "inventory": "comparisons.inventory.json",
+      "inventory_sha256": "91e566b299419069284281a2cd23e3b2f38fb88dbe966b0d964bb1dffeaafb06",
+      "exclusions": 2,
+      "parts": [
+        {
+          "file": "comparisons.tar.zst",
+          "bytes": 3129004,
+          "sha256": "6f81e36977a9f3bdf9a8b3a6023e990c9109e8c8c29b24c6851508c91d629430"
+        }
+      ]
+    }
+  },
+  {
+    "pack": "tools-linux-x64",
+    "expected": 18207,
+    "retrieved": 18207,
+    "missing": 0,
+    "sha256": "91cf994a98fb7c837a39bc429f38eca8a6348436a25351cd7b332eac4704bf6a",
+    "receipt_origin": "Transcribed from successful research.py fetch tool output this session; fetch checks archive and every member",
+    "catalog": {
+      "name": "tools-linux-x64",
+      "file": "tools-linux-x64.tar.zst",
+      "bytes": 887477586,
+      "sha256": "91cf994a98fb7c837a39bc429f38eca8a6348436a25351cd7b332eac4704bf6a",
+      "members": 18207,
+      "source_bytes": 1698957033,
+      "inventory": "tools-linux-x64.inventory.json",
+      "inventory_sha256": "fb2f95f720c941a7970a62c38e7e341ec8057f7d78ce849ee17cac15366caacc",
+      "exclusions": 1,
+      "parts": [
+        {
+          "file": "tools-linux-x64.tar.zst",
+          "bytes": 887477586,
+          "sha256": "91cf994a98fb7c837a39bc429f38eca8a6348436a25351cd7b332eac4704bf6a"
+        }
+      ]
+    }
+  }
+]

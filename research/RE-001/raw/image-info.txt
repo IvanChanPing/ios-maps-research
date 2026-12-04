@@ -1,0 +1,133 @@
+Magic         = 64-bit MachO
+Type          = DYLIB
+CPU           = AARCH64, ARM64e caps: USR00
+Commands      = 56 (Size: 8688)
+Flags         = NoUndefs, DyldLink, TwoLevel, BindsToWeak, AppExtensionSafe, NlistOutofsyncWithDyldinfo
+000: LC_SEGMENT_64 sz=0x0329c000 off=0x00000000-0x0329c000 addr=0x190404000-0x1936a0000 r-x/r-x   __TEXT            
+	sz=0x02bd38e4 off=0x00002300-0x02bd5be4 addr=0x190406300-0x192fd9be4               __TEXT.__text            PureInstructions|SomeInstructions 
+	sz=0x000e5b3c off=0x02bd5be8-0x02cbb724 addr=0x192fd9be8-0x1930bf724               __TEXT.__objc_methlist    
+	sz=0x001f896c off=0x02cbb740-0x02eb40ac addr=0x1930bf740-0x1932b80ac               __TEXT.__const            
+	sz=0x000bb1b5 off=0x02eb40b0-0x02f6f265 addr=0x1932b80b0-0x193373265               __TEXT.__cstring          (CstringLiterals)
+	sz=0x0009a1c4 off=0x02f6f268-0x0300942c addr=0x193373268-0x19340d42c               __TEXT.__gcc_except_tab   
+	sz=0x00000289 off=0x0300942c-0x030096b5 addr=0x19340d42c-0x19340d6b5               __TEXT.__dlopen_cstrs     (CstringLiterals)
+	sz=0x0002e842 off=0x030096b6-0x03037ef8 addr=0x19340d6b6-0x19343bef8               __TEXT.__swift5_typeref   
+	sz=0x0001e4bc off=0x03037ef8-0x030563b4 addr=0x19343bef8-0x19345a3b4               __TEXT.__swift5_capture   
+	sz=0x0002d2f0 off=0x030563b4-0x030836a4 addr=0x19345a3b4-0x1934876a4               __TEXT.__constg_swiftt    
+	sz=0x000501dd off=0x030836b0-0x030d388d addr=0x1934876b0-0x1934d788d               __TEXT.__swift5_reflstr   
+	sz=0x0004e70c off=0x030d3890-0x03121f9c addr=0x1934d7890-0x193525f9c               __TEXT.__swift5_fieldmd   
+	sz=0x000009ec off=0x03121f9c-0x03122988 addr=0x193525f9c-0x193526988               __TEXT.__swift5_builtin   
+	sz=0x0000b5a0 off=0x03122988-0x0312df28 addr=0x193526988-0x193531f28               __TEXT.__swift5_assocty   
+	sz=0x0000edb0 off=0x0312df28-0x0313ccd8 addr=0x193531f28-0x193540cd8               __TEXT.__swift5_proto     
+	sz=0x00005284 off=0x0313ccd8-0x03141f5c addr=0x193540cd8-0x193545f5c               __TEXT.__swift5_types     
+	sz=0x000007dc off=0x03141f5c-0x03142738 addr=0x193545f5c-0x193546738               __TEXT.__swift_as_entry   
+	sz=0x00000724 off=0x03142738-0x03142e5c addr=0x193546738-0x193546e5c               __TEXT.__swift_as_ret     
+	sz=0x0000110c off=0x03142e5c-0x03143f68 addr=0x193546e5c-0x193547f68               __TEXT.__swift_as_cont    
+	sz=0x00000214 off=0x03143f68-0x0314417c addr=0x193547f68-0x19354817c               __TEXT.__swift5_protos    
+	sz=0x00028057 off=0x03144180-0x0316c1d7 addr=0x193548180-0x1935701d7               __TEXT.__oslogstring      (CstringLiterals)
+	sz=0x00000150 off=0x0316c1d8-0x0316c328 addr=0x1935701d8-0x193570328               __TEXT.__swift5_mpenum    
+	sz=0x00000028 off=0x0316c328-0x0316c350 addr=0x193570328-0x193570350               __TEXT.__swift5_types2    
+	sz=0x00000152 off=0x0316c350-0x0316c4a2 addr=0x193570350-0x1935704a2               __TEXT.__ustring          
+	sz=0x000a2630 off=0x0316c4a4-0x0320ead4 addr=0x1935704a4-0x193612ad4               __TEXT.__unwind_info      
+	sz=0x0008c714 off=0x0320ead8-0x0329b1ec addr=0x193612ad8-0x19369f1ec               __TEXT.__eh_frame        NoToc|StripStaticSyms|LiveSupport (Coalesced)
+	sz=0x00000000 off=0x00000000-0x00000000 addr=0x19369f1ec-0x19369f1ec               __TEXT.__objc_stubs      PureInstructions|SomeInstructions 
+	sz=0x00000000 off=0x00000000-0x00000000 addr=0x19369f1ec-0x19369f1ec               __TEXT.__auth_stubs      PureInstructions|SomeInstructions (SymbolStubs)
+	sz=0x00000000 off=0x00000000-0x00000000 addr=0x19369f1ec-0x19369f1ec               __TEXT.__objc_classname   (CstringLiterals)
+	sz=0x00000000 off=0x00000000-0x00000000 addr=0x19369f1ec-0x19369f1ec               __TEXT.__objc_methname    (CstringLiterals)
+	sz=0x00000000 off=0x00000000-0x00000000 addr=0x19369f1ec-0x19369f1ec               __TEXT.__objc_methtype    (CstringLiterals)
+001: LC_SEGMENT_64 sz=0x00068000 off=0x0329c000-0x03304000 addr=0x1e0aa6708-0x1e0b0e708 rw-/rw-   __DATA_CONST      
+	sz=0x0001aed8 off=0x0329c000-0x032b6ed8 addr=0x1e0aa6708-0x1e0ac15e0         __DATA_CONST.__const            
+	sz=0x000066b0 off=0x032b6ed8-0x032bd588 addr=0x1e0ac15e0-0x1e0ac7c90         __DATA_CONST.__objc_classlist  NoDeadStrip 
+	sz=0x000000c8 off=0x032bd588-0x032bd650 addr=0x1e0ac7c90-0x1e0ac7d58         __DATA_CONST.__objc_catlist    NoDeadStrip 
+	sz=0x00000960 off=0x032bd650-0x032bdfb0 addr=0x1e0ac7d58-0x1e0ac86b8         __DATA_CONST.__objc_protolist   
+	sz=0x00000008 off=0x032bdfb0-0x032bdfb8 addr=0x1e0ac86b8-0x1e0ac86c0         __DATA_CONST.__objc_imageinfo   
+	sz=0x00000018 off=0x032bdfb8-0x032bdfd0 addr=0x1e0ac86c0-0x1e0ac86d8         __DATA_CONST.__weak_got         (NonLazySymbolPointers)
+	sz=0x000380e0 off=0x032bdfd0-0x032f60b0 addr=0x1e0ac86d8-0x1e0b007b8         __DATA_CONST.__objc_selrefs     
+	sz=0x00000280 off=0x032f60b0-0x032f6330 addr=0x1e0b007b8-0x1e0b00a38         __DATA_CONST.__objc_protorefs   
+	sz=0x00005d68 off=0x032f6330-0x032fc098 addr=0x1e0b00a38-0x1e0b067a0         __DATA_CONST.__objc_superrefs   
+	sz=0x00001cc8 off=0x032fc098-0x032fdd60 addr=0x1e0b067a0-0x1e0b08468         __DATA_CONST.__objc_arraydata   
+	sz=0x00006208 off=0x032fdd60-0x03303f68 addr=0x1e0b08468-0x1e0b0e670         __DATA_CONST.__got              
+002: LC_SEGMENT_64 sz=0x00368000 off=0x03304000-0x0366c000 addr=0x1e3404f30-0x1e376cf30 rw-/rw-   __AUTH_CONST      
+	sz=0x00118f40 off=0x03304000-0x0341cf40 addr=0x1e3404f30-0x1e351de70         __AUTH_CONST.__const            
+	sz=0x000b1700 off=0x0341cf40-0x034ce640 addr=0x1e351de70-0x1e35cf570         __AUTH_CONST.__cfstring         
+	sz=0x0018f530 off=0x034ce640-0x0365db70 addr=0x1e35cf570-0x1e375eaa0         __AUTH_CONST.__objc_const       
+	sz=0x00000040 off=0x0365db70-0x0365dbb0 addr=0x1e375eaa0-0x1e375eae0         __AUTH_CONST.__weak_auth_got    (NonLazySymbolPointers)
+	sz=0x00000d68 off=0x0365dbb0-0x0365e918 addr=0x1e375eae0-0x1e375f848         __AUTH_CONST.__objc_intobj      
+	sz=0x00000570 off=0x0365e918-0x0365ee88 addr=0x1e375f848-0x1e375fdb8         __AUTH_CONST.__objc_arrayobj    
+	sz=0x00000078 off=0x0365ee88-0x0365ef00 addr=0x1e375fdb8-0x1e375fe30         __AUTH_CONST.__objc_dictobj     
+	sz=0x00000010 off=0x0365ef00-0x0365ef10 addr=0x1e375fe30-0x1e375fe40         __AUTH_CONST.__objc_doubleobj   
+	sz=0x000039e0 off=0x0365ef10-0x036628f0 addr=0x1e375fe40-0x1e3763820         __AUTH_CONST.__auth_got         
+	sz=0x00007c98 off=0x036628f0-0x0366a588 addr=0x1e3763820-0x1e376b4b8         __AUTH_CONST.__auth_ptr         
+003: LC_SEGMENT_64 sz=0x00050000 off=0x0366c000-0x036bc000 addr=0x1ef2e3c30-0x1ef333c30 rw-/rw-   __AUTH            
+	sz=0x000372c0 off=0x0366c000-0x036a32c0 addr=0x1ef2e3c30-0x1ef31aef0               __AUTH.__objc_data        
+	sz=0x00015ba8 off=0x036a32c0-0x036b8e68 addr=0x1ef31aef0-0x1ef330a98               __AUTH.__data             
+004: LC_SEGMENT_64 sz=0x00228000 off=0x036bc000-0x038e4000 addr=0x1eb610fd0-0x1eb838fd0 rw-/rw-   __DATA            
+	sz=0x00014c68 off=0x036bc000-0x036d0c68 addr=0x1eb610fd0-0x1eb625c38               __DATA.__objc_ivar        
+	sz=0x0003d2c8 off=0x036d0c70-0x0370df38 addr=0x1eb625c40-0x1eb662f08               __DATA.__data             
+	sz=0x001d3590 off=0x00000000-0x001d3590 addr=0x1eb662f10-0x1eb8364a0               __DATA.__bss              (Zerofill)
+	sz=0x00000438 off=0x00000000-0x00000438 addr=0x1eb8364a0-0x1eb8368d8               __DATA.__common           (Zerofill)
+005: LC_SEGMENT_64 sz=0x00014000 off=0x038e4000-0x038f8000 addr=0x1edeb5650-0x1edec9650 rw-/rw-   __DATA_DIRTY      
+	sz=0x00008408 off=0x038e4000-0x038ec408 addr=0x1edeb5650-0x1edebda58         __DATA_DIRTY.__objc_data        
+	sz=0x00004e68 off=0x038ec410-0x038f1278 addr=0x1edebda60-0x1edec28c8         __DATA_DIRTY.__data             
+	sz=0x00006948 off=0x00000000-0x00006948 addr=0x1edec28d0-0x1edec9218         __DATA_DIRTY.__bss              (Zerofill)
+	sz=0x000000b0 off=0x00000000-0x000000b0 addr=0x1edec9218-0x1edec92c8         __DATA_DIRTY.__common           (Zerofill)
+006: LC_SEGMENT_64 sz=0x00ef4110 off=0x038f8000-0x047ec110 addr=0x2e66d0000-0x2e75c8000 r--/r--   __LINKEDIT        
+007: LC_ID_DYLIB                 /System/Library/PrivateFrameworks/GeoServices.framework/GeoServices (2076.31.9)
+008: LC_DYLD_EXPORTS_TRIE        offset=0x0038f8000 size=0x7ece8
+009: LC_SYMTAB                   Symbol offset=0x039B42E8, Num Syms: 221252, String offset=0x03D1B250-0x047EC110
+010: LC_DYSYMTAB                 
+	             Local Syms: 208734 at 0
+	          External Syms: 11217 at 208734
+	         Undefined Syms: 1301 at 219951
+	                    TOC: No
+	                 Modtab: No
+	External symtab Entries: None
+	Indirect symtab Entries: 6857 at 0x03d14728
+	 External Reloc Entries: None
+	    Local Reloc Entries: None
+011: LC_UUID                     277B0F69-F812-34EC-BBE7-E73C8B714413
+012: LC_BUILD_VERSION            Platform: iOS, MinOS: 27.2, SDK: 27.2, Tool: ld (27106)
+013: LC_SOURCE_VERSION           2076.31.9.18.8
+014: LC_REEXPORT_DYLIB           /System/Library/PrivateFrameworks/GeoServicesCore.framework/GeoServicesCore (2076.31.9)
+015: LC_LOAD_DYLIB               /System/Library/PrivateFrameworks/ProtocolBuffer.framework/ProtocolBuffer (326.31.9)
+016: LC_LOAD_DYLIB               /System/Library/Frameworks/Security.framework/Security (62460.40.78)
+017: LC_LOAD_DYLIB               /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit (275)
+018: LC_LOAD_DYLIB               /System/Library/PrivateFrameworks/SoftLinking.framework/SoftLinking (72)
+019: LC_LOAD_DYLIB               /usr/lib/liblzma.5.dylib (6.3)
+020: LC_LOAD_DYLIB               /usr/lib/libcompression.dylib (1)
+021: LC_LOAD_WEAK_DYLIB          /System/Library/PrivateFrameworks/PhoneNumbers.framework/PhoneNumbers (1)
+022: LC_LOAD_DYLIB               /System/Library/Frameworks/CoreServices.framework/CoreServices (1226)
+023: LC_LOAD_DYLIB               /usr/lib/libc++.1.dylib (2200.32)
+024: LC_LOAD_DYLIB               /usr/lib/libMobileGestalt.dylib (1)
+025: LC_LOAD_DYLIB               /usr/lib/libbsm.0.dylib (1)
+026: LC_LOAD_DYLIB               /System/Library/PrivateFrameworks/MobileKeyBag.framework/MobileKeyBag (1)
+027: LC_LOAD_DYLIB               /System/Library/PrivateFrameworks/PowerLog.framework/PowerLog (1)
+028: LC_LOAD_WEAK_DYLIB          /System/Library/PrivateFrameworks/ManagedConfiguration.framework/ManagedConfiguration (1)
+029: LC_LOAD_DYLIB               /usr/lib/libarchive.2.dylib (9.2)
+030: LC_LOAD_DYLIB               /usr/lib/libbz2.1.0.dylib (1)
+031: LC_LOAD_DYLIB               /usr/lib/libz.1.dylib (1.2.12)
+032: LC_LOAD_DYLIB               /System/Library/Frameworks/Foundation.framework/Foundation (5027.1.8)
+033: LC_LOAD_DYLIB               /usr/lib/libsqlite3.dylib (408)
+034: LC_LOAD_DYLIB               /System/Library/Frameworks/CFNetwork.framework/CFNetwork (3896.200.61)
+035: LC_LOAD_DYLIB               /System/Library/Frameworks/Network.framework/Network (6681.42.2)
+036: LC_LOAD_DYLIB               /usr/lib/libobjc.A.dylib (228)
+037: LC_LOAD_DYLIB               /usr/lib/libSystem.B.dylib (1359.40.3)
+038: LC_LOAD_DYLIB               /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation (5027.1.8)
+039: LC_LOAD_DYLIB               /System/Library/PrivateFrameworks/CollectionsInternal.framework/CollectionsInternal (5027.1.6)
+040: LC_LOAD_DYLIB               /System/Library/PrivateFrameworks/FeatureFlags.framework/FeatureFlags (111)
+041: LC_LOAD_WEAK_DYLIB          /usr/lib/swift/libswiftCompression.dylib (18)
+042: LC_LOAD_DYLIB               /usr/lib/swift/libswiftCore.dylib (0)
+043: LC_LOAD_WEAK_DYLIB          /usr/lib/swift/libswiftCoreFoundation.dylib (120.100)
+044: LC_LOAD_DYLIB               /usr/lib/swift/libswiftDispatch.dylib (1605.40.4)
+045: LC_LOAD_WEAK_DYLIB          /usr/lib/swift/libswiftOSLog.dylib (10)
+046: LC_LOAD_DYLIB               /usr/lib/swift/libswiftObjectiveC.dylib (973.1)
+047: LC_LOAD_DYLIB               /usr/lib/swift/libswiftSynchronization.dylib (0)
+048: LC_LOAD_DYLIB               /usr/lib/swift/libswiftXPC.dylib (167)
+049: LC_LOAD_WEAK_DYLIB          /usr/lib/swift/libswift_Builtin_float.dylib (0)
+050: LC_LOAD_DYLIB               /usr/lib/swift/libswift_Concurrency.dylib (0)
+051: LC_LOAD_DYLIB               /usr/lib/swift/libswift_DarwinFoundation1.dylib (428.40.1)
+052: LC_LOAD_DYLIB               /usr/lib/swift/libswift_StringProcessing.dylib (0)
+053: LC_LOAD_DYLIB               /usr/lib/swift/libswiftos.dylib (1090.40.3)
+054: LC_FUNCTION_STARTS          offset=0x003976ce8 size=0x3d600
+055: LC_DATA_IN_CODE             offset=0x039b42e8-0x039b42e8 size=    0 entries=0
+
+

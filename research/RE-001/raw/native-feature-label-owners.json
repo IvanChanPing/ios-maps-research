@@ -1,0 +1,279 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"evidence_id\":\"ev_74534ccc206a957fa8426ed9007c13f70fc7287bb0a091449cce176e6ee43e7a\",\"evidence_format\":2,\"subject\":{\"identity\":{\"kind\":\"file\",\"sha256\":\"c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373\",\"selection\":null,\"format\":\"mach-o\",\"architecture\":\"arm64\"},\"name\":\"GeoServices\",\"local_path\":\"/mnt/HC_Volume_105518598/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/GeoServices\"},\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.2\"},\"analysis_profile\":{\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.2\"},\"parameters\":{\"target_kind\":\"executable\",\"target_format\":\"mach-o\",\"architecture\":\"arm64\",\"available_architectures\":[\"arm64\"],\"import_mode\":\"ephemeral-source-immutable\",\"producer\":{\"rea_version\":\"6.10.1\",\"sources_sha256\":\"2acc01df6e538ba5171b72dc8d8b1752a57b3dacd670979ea84a07661bd7ef1f\"},\"annotation_policy\":\"atomic-function-entry-metadata\",\"loader_relocation_semantics\":\"volatile-unapplied-relocation-destinations\",\"no_return_repair\":\"returning-imports-decoded-return\",\"process_launch\":\"inspected-jvm-launch-support\",\"decompiler_jump_loads\":true,\"loader\":\"auto-from-header\",\"language_id\":\"auto-from-header\",\"compiler_spec_id\":\"auto-default\",\"analyzer_preset\":\"ghidra-default\",\"function_coordinate_context\":{\"kind\":\"native-function-coordinate-context-v1\",\"selected_image\":null,\"mapping_sha256\":\"55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198\"},\"owned_checkpoint\":{\"directory\":\"/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/geoservices/checkpoint/e70f20dd501c5ede7e6805f4ab177fd636b0b4559141770bb9084dcd49ef2ec6\",\"key\":\"e70f20dd501c5ede7e6805f4ab177fd636b0b4559141770bb9084dcd49ef2ec6\",\"target_sha256\":\"c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373\",\"base_profile_digest\":\"00918456b074268cb425b84c5446081331ecd041b98130236b745a82ffcbafd6\",\"state\":{\"kind\":\"initial-analysis\"}}},\"digest\":\"add68e30026dc7b0cd4ef0483d48705fd9a3bd53873ca3fb173a883f3512609b\"},\"predicate_type\":\"rea.analysis\",\"operation\":\"search_procedures\",\"parameters\":{\"pattern\":\"vertexPoolForFeature|_readLabels\",\"mode\":\"regex\"},\"caller_input_path\":\"/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/GeoServices\",\"raw_result\":null,\"normalized_result\":[{\"address\":\"0x1905f00a0\",\"value\":\"geo::codec::vertexPoolForFeature\",\"symbol\":{\"primary\":true,\"dynamic\":false,\"external\":false,\"type\":\"function\",\"source\":\"analysis\"},\"procedure\":{\"external\":false,\"thunk\":false,\"thunk_target\":null},\"matched_aliases\":[\"__ZN3geo5codec20vertexPoolForFeatureEPK28GeoCodecsMultiSectionFeature\"]},{\"address\":\"0x1905f0420\",\"value\":\"std::__stable_sort<std::_ClassicAlgPolicy,geo::codec::_readLabels(VMP4Tile*,std::shared_ptr<geo::codec::VectorTile>const&)::$_0&,GeoCodecsLabelLanguageLocale*>\",\"symbol\":{\"primary\":true,\"dynamic\":false,\"external\":false,\"type\":\"function\",\"source\":\"analysis\"},\"procedure\":{\"external\":false,\"thunk\":false,\"thunk_target\":null},\"matched_aliases\":[\"__ZNSt3__113__stable_sortINS_17_ClassicAlgPolicyERZN3geo5codec11_readLabelsEP8VMP4TileRKNS_10shared_ptrINS3_10VectorTileEEEE3$_0P28GeoCodecsLabelLanguageLocaleEEvT1_SF_T0_NS_15iterator_traitsISF_E15difference_typeEPNSI_10value_typeEl\"]},{\"address\":\"0x19106f8d8\",\"value\":\"-[GEOLabelInfo__readLabelStyleAttributes]\",\"symbol\":{\"primary\":true,\"dynamic\":false,\"external\":false,\"type\":\"function\",\"source\":\"imported\"},\"procedure\":{\"external\":false,\"thunk\":false,\"thunk_target\":null}},{\"address\":\"0x1913a2fe4\",\"value\":\"-[GEOPDDepartureSequenceContainer__readLabels]\",\"symbol\":{\"primary\":true,\"dynamic\":false,\"external\":false,\"type\":\"function\",\"source\":\"imported\"},\"procedure\":{\"external\":false,\"thunk\":false,\"thunk_target\":null}},{\"address\":\"0x1914aae08\",\"value\":\"-[GEOPDTransitInfo__readLabels]\",\"symbol\":{\"primary\":true,\"dynamic\":false,\"external\":false,\"type\":\"function\",\"source\":\"imported\"},\"procedure\":{\"external\":false,\"thunk\":false,\"thunk_target\":null}},{\"address\":\"0x1914af1c8\",\"value\":\"-[GEOPDTransitInfoSnippet__readLabels]\",\"symbol\":{\"primary\":true,\"dynamic\":false,\"external\":false,\"type\":\"function\",\"source\":\"imported\"},\"procedure\":{\"external\":false,\"thunk\":false,\"thunk_target\":null}},{\"address\":\"0x1919e2530\",\"value\":\"-[GEOPDFlyover__readLabels]\",\"symbol\":{\"primary\":true,\"dynamic\":false,\"external\":false,\"type\":\"function\",\"source\":\"imported\"},\"procedure\":{\"external\":false,\"thunk\":false,\"thunk_target\":null}},{\"address\":\"0x192f9a70c\",\"value\":\"geo::codec::_readLabels\",\"symbol\":{\"primary\":true,\"dynamic\":false,\"external\":false,\"type\":\"function\",\"source\":\"analysis\"},\"procedure\":{\"external\":false,\"thunk\":false,\"thunk_target\":null},\"matched_aliases\":[\"__ZN3geo5codec11_readLabelsEP8VMP4TileRKNSt3__110shared_ptrINS0_10VectorTileEEE\"]},{\"address\":\"0x192fbcdc0\",\"value\":\"std::__stable_sort_move<std::_ClassicAlgPolicy,geo::codec::_readLabels(VMP4Tile*,std::shared_ptr<geo::codec::VectorTile>const&)::$_0&,GeoCodecsLabelLanguageLocale*>\",\"symbol\":{\"primary\":true,\"dynamic\":false,\"external\":false,\"type\":\"function\",\"source\":\"analysis\"},\"procedure\":{\"external\":false,\"thunk\":false,\"thunk_target\":null},\"matched_aliases\":[\"__ZNSt3__118__stable_sort_moveINS_17_ClassicAlgPolicyERZN3geo5codec11_readLabelsEP8VMP4TileRKNS_10shared_ptrINS3_10VectorTileEEEE3$_0P28GeoCodecsLabelLanguageLocaleEEvT1_SF_T0_NS_15iterator_traitsISF_E15difference_typeEPNSI_10value_typeE\"]},{\"address\":\"0x192fbd00c\",\"value\":\"std::__inplace_merge<std::_ClassicAlgPolicy,geo::codec::_readLabels(VMP4Tile*,std::shared_ptr<geo::codec::VectorTile>const&)::$_0&,GeoCodecsLabelLanguageLocale*>\",\"symbol\":{\"primary\":true,\"dynamic\":false,\"external\":false,\"type\":\"function\",\"source\":\"analysis\"},\"procedure\":{\"external\":false,\"thunk\":false,\"thunk_target\":null},\"matched_aliases\":[\"__ZNSt3__115__inplace_mergeINS_17_ClassicAlgPolicyERZN3geo5codec11_readLabelsEP8VMP4TileRKNS_10shared_ptrINS3_10VectorTileEEEE3$_0P28GeoCodecsLabelLanguageLocaleEEvT1_SF_SF_OT0_NS_15iterator_traitsISF_E15difference_typeESK_PNSJ_10value_typeEl\"]}],\"confidence\":\"observed\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.\",\"REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.\",\"The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.\",\"Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.\",\"Regex mode uses Java Pattern semantics. Matcher or compiler stack exhaustion returns a resource constraint without closing the session; literal mode avoids regex recursion and returns complete matching values.\",\"Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.\",\"Known provider defect ghidra-9996 (jump-table-flow-references-omitted): Ghidra 12.2 can omit jump-table flow references and emit incorrect decompiler output for clang -O0 x86-64 switches whose case labels start above zero. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/9996 is closed by c93917a622211349998f641de54cfdbe0e0e5bee, milestone 12.2.1, which is not yet released. This limitation is recorded for parsed 12.2 releases whose patch is below 12.2.1, including a zero patch and a suffix, and clears on 12.2.1. REA's verified switch lane compiles with -O2 and does not cover this shape.\",\"Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.\"],\"relationship_coverage\":null,\"locations\":[],\"evidence_links\":[]}"
+    }
+  ],
+  "structuredContent": {
+    "evidence_id": "ev_74534ccc206a957fa8426ed9007c13f70fc7287bb0a091449cce176e6ee43e7a",
+    "evidence_format": 2,
+    "subject": {
+      "identity": {
+        "kind": "file",
+        "sha256": "c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373",
+        "selection": null,
+        "format": "mach-o",
+        "architecture": "arm64"
+      },
+      "name": "GeoServices",
+      "local_path": "/mnt/HC_Volume_105518598/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/GeoServices"
+    },
+    "provider": {
+      "id": "ghidra",
+      "name": "Ghidra",
+      "version": "12.2"
+    },
+    "analysis_profile": {
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.2"
+      },
+      "parameters": {
+        "target_kind": "executable",
+        "target_format": "mach-o",
+        "architecture": "arm64",
+        "available_architectures": [
+          "arm64"
+        ],
+        "import_mode": "ephemeral-source-immutable",
+        "producer": {
+          "rea_version": "6.10.1",
+          "sources_sha256": "2acc01df6e538ba5171b72dc8d8b1752a57b3dacd670979ea84a07661bd7ef1f"
+        },
+        "annotation_policy": "atomic-function-entry-metadata",
+        "loader_relocation_semantics": "volatile-unapplied-relocation-destinations",
+        "no_return_repair": "returning-imports-decoded-return",
+        "process_launch": "inspected-jvm-launch-support",
+        "decompiler_jump_loads": true,
+        "loader": "auto-from-header",
+        "language_id": "auto-from-header",
+        "compiler_spec_id": "auto-default",
+        "analyzer_preset": "ghidra-default",
+        "function_coordinate_context": {
+          "kind": "native-function-coordinate-context-v1",
+          "selected_image": null,
+          "mapping_sha256": "55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198"
+        },
+        "owned_checkpoint": {
+          "directory": "/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/geoservices/checkpoint/e70f20dd501c5ede7e6805f4ab177fd636b0b4559141770bb9084dcd49ef2ec6",
+          "key": "e70f20dd501c5ede7e6805f4ab177fd636b0b4559141770bb9084dcd49ef2ec6",
+          "target_sha256": "c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373",
+          "base_profile_digest": "00918456b074268cb425b84c5446081331ecd041b98130236b745a82ffcbafd6",
+          "state": {
+            "kind": "initial-analysis"
+          }
+        }
+      },
+      "digest": "add68e30026dc7b0cd4ef0483d48705fd9a3bd53873ca3fb173a883f3512609b"
+    },
+    "predicate_type": "rea.analysis",
+    "operation": "search_procedures",
+    "parameters": {
+      "pattern": "vertexPoolForFeature|_readLabels",
+      "mode": "regex"
+    },
+    "caller_input_path": "/root/agent-work/projects/iosmaps-rea/codex-review/engine-stage123/targets/GeoServices",
+    "raw_result": null,
+    "normalized_result": [
+      {
+        "address": "0x1905f00a0",
+        "value": "geo::codec::vertexPoolForFeature",
+        "symbol": {
+          "primary": true,
+          "dynamic": false,
+          "external": false,
+          "type": "function",
+          "source": "analysis"
+        },
+        "procedure": {
+          "external": false,
+          "thunk": false,
+          "thunk_target": null
+        },
+        "matched_aliases": [
+          "__ZN3geo5codec20vertexPoolForFeatureEPK28GeoCodecsMultiSectionFeature"
+        ]
+      },
+      {
+        "address": "0x1905f0420",
+        "value": "std::__stable_sort<std::_ClassicAlgPolicy,geo::codec::_readLabels(VMP4Tile*,std::shared_ptr<geo::codec::VectorTile>const&)::$_0&,GeoCodecsLabelLanguageLocale*>",
+        "symbol": {
+          "primary": true,
+          "dynamic": false,
+          "external": false,
+          "type": "function",
+          "source": "analysis"
+        },
+        "procedure": {
+          "external": false,
+          "thunk": false,
+          "thunk_target": null
+        },
+        "matched_aliases": [
+          "__ZNSt3__113__stable_sortINS_17_ClassicAlgPolicyERZN3geo5codec11_readLabelsEP8VMP4TileRKNS_10shared_ptrINS3_10VectorTileEEEE3$_0P28GeoCodecsLabelLanguageLocaleEEvT1_SF_T0_NS_15iterator_traitsISF_E15difference_typeEPNSI_10value_typeEl"
+        ]
+      },
+      {
+        "address": "0x19106f8d8",
+        "value": "-[GEOLabelInfo__readLabelStyleAttributes]",
+        "symbol": {
+          "primary": true,
+          "dynamic": false,
+          "external": false,
+          "type": "function",
+          "source": "imported"
+        },
+        "procedure": {
+          "external": false,
+          "thunk": false,
+          "thunk_target": null
+        }
+      },
+      {
+        "address": "0x1913a2fe4",
+        "value": "-[GEOPDDepartureSequenceContainer__readLabels]",
+        "symbol": {
+          "primary": true,
+          "dynamic": false,
+          "external": false,
+          "type": "function",
+          "source": "imported"
+        },
+        "procedure": {
+          "external": false,
+          "thunk": false,
+          "thunk_target": null
+        }
+      },
+      {
+        "address": "0x1914aae08",
+        "value": "-[GEOPDTransitInfo__readLabels]",
+        "symbol": {
+          "primary": true,
+          "dynamic": false,
+          "external": false,
+          "type": "function",
+          "source": "imported"
+        },
+        "procedure": {
+          "external": false,
+          "thunk": false,
+          "thunk_target": null
+        }
+      },
+      {
+        "address": "0x1914af1c8",
+        "value": "-[GEOPDTransitInfoSnippet__readLabels]",
+        "symbol": {
+          "primary": true,
+          "dynamic": false,
+          "external": false,
+          "type": "function",
+          "source": "imported"
+        },
+        "procedure": {
+          "external": false,
+          "thunk": false,
+          "thunk_target": null
+        }
+      },
+      {
+        "address": "0x1919e2530",
+        "value": "-[GEOPDFlyover__readLabels]",
+        "symbol": {
+          "primary": true,
+          "dynamic": false,
+          "external": false,
+          "type": "function",
+          "source": "imported"
+        },
+        "procedure": {
+          "external": false,
+          "thunk": false,
+          "thunk_target": null
+        }
+      },
+      {
+        "address": "0x192f9a70c",
+        "value": "geo::codec::_readLabels",
+        "symbol": {
+          "primary": true,
+          "dynamic": false,
+          "external": false,
+          "type": "function",
+          "source": "analysis"
+        },
+        "procedure": {
+          "external": false,
+          "thunk": false,
+          "thunk_target": null
+        },
+        "matched_aliases": [
+          "__ZN3geo5codec11_readLabelsEP8VMP4TileRKNSt3__110shared_ptrINS0_10VectorTileEEE"
+        ]
+      },
+      {
+        "address": "0x192fbcdc0",
+        "value": "std::__stable_sort_move<std::_ClassicAlgPolicy,geo::codec::_readLabels(VMP4Tile*,std::shared_ptr<geo::codec::VectorTile>const&)::$_0&,GeoCodecsLabelLanguageLocale*>",
+        "symbol": {
+          "primary": true,
+          "dynamic": false,
+          "external": false,
+          "type": "function",
+          "source": "analysis"
+        },
+        "procedure": {
+          "external": false,
+          "thunk": false,
+          "thunk_target": null
+        },
+        "matched_aliases": [
+          "__ZNSt3__118__stable_sort_moveINS_17_ClassicAlgPolicyERZN3geo5codec11_readLabelsEP8VMP4TileRKNS_10shared_ptrINS3_10VectorTileEEEE3$_0P28GeoCodecsLabelLanguageLocaleEEvT1_SF_T0_NS_15iterator_traitsISF_E15difference_typeEPNSI_10value_typeE"
+        ]
+      },
+      {
+        "address": "0x192fbd00c",
+        "value": "std::__inplace_merge<std::_ClassicAlgPolicy,geo::codec::_readLabels(VMP4Tile*,std::shared_ptr<geo::codec::VectorTile>const&)::$_0&,GeoCodecsLabelLanguageLocale*>",
+        "symbol": {
+          "primary": true,
+          "dynamic": false,
+          "external": false,
+          "type": "function",
+          "source": "analysis"
+        },
+        "procedure": {
+          "external": false,
+          "thunk": false,
+          "thunk_target": null
+        },
+        "matched_aliases": [
+          "__ZNSt3__115__inplace_mergeINS_17_ClassicAlgPolicyERZN3geo5codec11_readLabelsEP8VMP4TileRKNS_10shared_ptrINS3_10VectorTileEEEE3$_0P28GeoCodecsLabelLanguageLocaleEEvT1_SF_SF_OT0_NS_15iterator_traitsISF_E15difference_typeESK_PNSJ_10value_typeEl"
+        ]
+      }
+    ],
+    "confidence": "observed",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.",
+      "REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.",
+      "The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.",
+      "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "Regex mode uses Java Pattern semantics. Matcher or compiler stack exhaustion returns a resource constraint without closing the session; literal mode avoids regex recursion and returns complete matching values.",
+      "Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.",
+      "Known provider defect ghidra-9996 (jump-table-flow-references-omitted): Ghidra 12.2 can omit jump-table flow references and emit incorrect decompiler output for clang -O0 x86-64 switches whose case labels start above zero. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/9996 is closed by c93917a622211349998f641de54cfdbe0e0e5bee, milestone 12.2.1, which is not yet released. This limitation is recorded for parsed 12.2 releases whose patch is below 12.2.1, including a zero patch and a suffix, and clears on 12.2.1. REA's verified switch lane compiles with -O2 and does not cover this shape.",
+      "Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it."
+    ],
+    "relationship_coverage": null,
+    "locations": [],
+    "evidence_links": []
+  }
+}

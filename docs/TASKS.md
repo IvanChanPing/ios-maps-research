@@ -8,8 +8,8 @@ a task; acceptance-dependent follow-ups remain waiting until the prerequisite me
 
 | Task | Question | Prerequisite | State |
 |---|---|---|---|
-| [RE-001](tasks/RE-001.md) | Establish the precise remaining POI reader frontier using prior evidence and original bytes | Bootstrap smoke and research pack | Ready |
-| [RE-002](tasks/RE-002.md) | Recover POI record field/label linkage for one real retained tile | RE-001 accepted | Waiting |
+| [RE-001](tasks/RE-001.md) | Establish the precise remaining POI reader frontier using prior evidence and original bytes | Bootstrap smoke and research pack | Accepted; reuse [findings](../research/RE-001/findings.md) |
+| [RE-002](tasks/RE-002.md) | Recover POI record field/label linkage for one real retained tile | RE-001 accepted | Ready |
 | [RE-003](tasks/RE-003.md) | Resolve lane pattern texture provenance and remaining unit/order claims | Existing lane evidence read | Ready after RE-001 or explicit independent scope |
 
 Within equal priority choose the lowest task ID your environment can perform.

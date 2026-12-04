@@ -1,0 +1,7 @@
+{
+  "saved_pseudocode_equals_normalized_result": true,
+  "unique_hp_evidence_id": "ev_842547768b0db5a46988e7a55bdc25c25f97f0a5ada1830c4ffe1d7a6a2c3821",
+  "target_sha256": "c74f894bdaefaa2ce5fe8f25ed83c84ece02cc1b234842b96aa1052704f86373",
+  "assembly_words": 110,
+  "expected_words": 110
+}

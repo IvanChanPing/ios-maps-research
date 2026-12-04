@@ -1,0 +1,111 @@
+{
+  "task_id": "RE-004",
+  "target_sha256": "306f85474974832f7fcae2c2593cfc463c231f68ec8c204f7711096c3c8a1749",
+  "base_commit": "d32e77f86505195e6eac3c87179c66dbf350f95a",
+  "criteria": {
+    "C1": {
+      "status": "pass",
+      "evidence": [
+        "outputs/input_hashes.txt",
+        "outputs/prior_pr_search.txt"
+      ]
+    },
+    "C2": {
+      "status": "pass",
+      "evidence": [
+        "raw/disasm/prepare_splats_lambda0_0x1b7186194.s",
+        "raw/rea/claude-splatconst-lambda0-20261201.json",
+        "raw/rea/claude-splatinst-caller1-20261201.json",
+        "raw/rea/claude-splatsrenderable-build-20261201.json",
+        "raw/rea/codex-splat-soup-constructor-pseudo-20261201.json",
+        "outputs/stub_resolution.txt",
+        "outputs/check_tile_constants.txt"
+      ]
+    },
+    "C3": {
+      "status": "pass",
+      "evidence": [
+        "raw/air/Flyover__splat_vertex.ll",
+        "raw/air/Flyover__splat_fragment.ll",
+        "raw/air/Flyover__intermediate_resolve_tile.ll",
+        "raw/air/Flyover__final_resolve_color.ll",
+        "outputs/mtlb_extract.txt",
+        "outputs/llvm_dis.txt",
+        "raw/disasm/sortbucket_0x1b715bf34.s",
+        "raw/rea/codex-splat-sorttask-20261201.json",
+        "raw/rea/claude-precompute-sortdata-lambda-20261201.json",
+        "raw/rea/codex-splat-updatelate-lambda2-20261201.json",
+        "raw/rea/claude-sortbucket-sort5-20261201.json"
+      ]
+    },
+    "C4": {
+      "status": "incomplete",
+      "evidence": [
+        "raw/rea/claude-dbg-init-20261201.json",
+        "raw/rea/claude-dbg-pbrsplat-getter-20261201.json",
+        "raw/rea/claude-cfstr-pbr-20261201.json",
+        "raw/rea/claude-splat-str-splat.json",
+        "outputs/stub_resolution.txt",
+        "raw/rea/claude-splatshared-lambda0-20261201.json",
+        "raw/disasm/prepare_splats_shared_0x1b7185618.s",
+        "raw/disasm/vkdebugsettings_coloradjust_getters_0x1b72751b4.s"
+      ]
+    },
+    "C5": {
+      "status": "pass",
+      "evidence": [
+        "scripts/check_tile_constants.py",
+        "scripts/mtlb.py",
+        "hostcheck/splatcheck.cpp",
+        "outputs/hostcheck_run.txt",
+        "hostcheck/compare_old_left_new_right.png"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "command": "python3 scripts/check_tile_constants.py <3 tile .bin> raw/oracle/<3 json>",
+      "exit_status": 0,
+      "output": "outputs/check_tile_constants.txt"
+    },
+    {
+      "command": "python3 scripts/mtlb.py default.metallib /tmp/re004bc 'Flyover::(splat|clear_tile|intermediate_resolve|final_resolve)'",
+      "exit_status": 0,
+      "output": "outputs/mtlb_extract.txt"
+    },
+    {
+      "command": "llvm-dis-18 <each .bc>; diff vs earlier disassembly ignoring line 1",
+      "exit_status": 0,
+      "output": "outputs/llvm_dis.txt"
+    },
+    {
+      "command": "python3 res.py <24B156 dsc dir> . 0x1b812c3f0 0x1b8001720 0x1b80043f0 0x1b80fe6b0 0x1b80fe6c0 0x1b80fe6a0",
+      "exit_status": 0,
+      "output": "outputs/stub_resolution.txt"
+    },
+    {
+      "command": "hostcheck/splatcheck <decoded tile s98_z20_x188823_y411348_h1> . old.ppm new.ppm 10 40",
+      "exit_status": 0,
+      "output": "outputs/hostcheck_run.txt"
+    },
+    {
+      "command": "gh search prs/issues {splat,Flyover,metallib,R3D,alphaPreFactor} + gh pr list --state all",
+      "exit_status": 0,
+      "output": "outputs/prior_pr_search.txt"
+    },
+    {
+      "command": "sha256sum VectorKit default.metallib tiles",
+      "exit_status": 0,
+      "output": "outputs/input_hashes.txt"
+    }
+  ],
+  "remaining": [
+    "C4: trace _flyoverPbrSplatRendering (+0x4d2) to the Flyover::usePbrRendering function constant at pipeline creation",
+    "second SplatsInstance constructor caller 0x1b756c5b0 not analysed",
+    "no iOS frame capture: equations are transcribed from AIR, not pixel-compared to an iOS render",
+    "enableFlyoverColorAdjustment -> colorAdjustmentEnabled function-constant link not traced (defaults are identity anyway)",
+    "C3MM table holding getEntryV2 elevation floats (needed for exact vertical box of each height layer)",
+    "updateSplatsOrdersLate camera-snapshot refresh trigger",
+    "computeGeocentricBoundsFromOctile y/z axis = east/north assignment (render-equivalent)"
+  ]
+}

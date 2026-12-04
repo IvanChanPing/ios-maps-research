@@ -1,0 +1,6 @@
+0x1b812c3f0 _powf
+0x1b8001720 objc_msgSend$boolForKey:
+0x1b80043f0 objc_msgSend$standardUserDefaults
+0x1b80fe6b0 objc_msgSend$colorAdjustmentHue
+0x1b80fe6c0 objc_msgSend$colorAdjustmentSaturation
+0x1b80fe6a0 objc_msgSend$colorAdjustmentBrightness
